@@ -1,0 +1,687 @@
+{
+ "nota": "Figuras de FIG (figs.js, mapas.js, taboa.js, figs_extra.js). Uso nunha pregunta: \"fig\":\"nome\",\"fo\":{opcións}. Os ids son os data-id tocables; o nome (gl) vén de LBL. Para «que está marcado?» usa un test con \"fo\":{hl:\"id\"}.",
+ "figuras": {
+  "liñas": {
+   "descricion": "(sen descrición)",
+   "ids": {
+    "horiz": "Horizontal: calma",
+    "vert": "Vertical: elevación",
+    "obli": "Oblicua: movemento",
+    "curva": "Curva: suavidade"
+   }
+  },
+  "rodacor": {
+   "descricion": "Círculo cromático tradicional de 6 cores",
+   "ids": {
+    "amarelo": "Amarelo",
+    "laranxa": "Laranxa",
+    "vermello": "Vermello",
+    "violeta": "Violeta",
+    "azul": "Azul",
+    "verde": "Verde"
+   }
+  },
+  "xeo1": {
+   "descricion": "Trazados: mediatriz, perpendicular, oblicua, paralela",
+   "ids": {
+    "para": "Paralela",
+    "perp": "Perpendicular",
+    "obli": "Oblicua: movemento",
+    "mediatriz": "Mediatriz"
+   }
+  },
+  "angulo": {
+   "descricion": "Ángulo e bisectriz",
+   "ids": {
+    "r1": "Outra recta",
+    "bisectriz": "Bisectriz",
+    "r2": "Outra recta"
+   }
+  },
+  "circ": {
+   "descricion": "Circunferencia: radio, diámetro, corda, tanxente",
+   "ids": {
+    "diametro": "Diámetro",
+    "radio": "Radio",
+    "corda": "Corda",
+    "tanxente": "Tanxente"
+   }
+  },
+  "poligonos": {
+   "descricion": "Polígonos",
+   "ids": {
+    "pentagono": "Pentágono (5)",
+    "cadrado": "Cadrado (4)",
+    "octogono": "Octógono (8)",
+    "hexagono": "Hexágono (6)"
+   }
+  },
+  "simetria": {
+   "descricion": "Simetría",
+   "ids": {
+    "a1": "Asimétrica",
+    "sim": "Simétrica",
+    "a2": "Asimétrica",
+    "a3": "Asimétrica"
+   }
+  },
+  "comic": {
+   "descricion": "Recursos do cómic: bocadillo, pensamento, cartela, onomatopea",
+   "ids": {
+    "bocadillo": "Bocadillo",
+    "pensamento": "Bocadillo de pensamento",
+    "cartela": "Cartela",
+    "onomatopea": "Onomatopea"
+   }
+  },
+  "planos": {
+   "descricion": "Planos de imaxe: xeral, medio, primeiro, detalle",
+   "ids": {
+    "medio": "Plano medio",
+    "detalle": "Plano detalle",
+    "xeral": "Plano xeral",
+    "primeiro": "Primeiro plano"
+   }
+  },
+  "angcam": {
+   "descricion": "Ángulos de cámara",
+   "ids": {
+    "contrapicado": "Contrapicado",
+    "picado": "Picado",
+    "normal": "Normal"
+   }
+  },
+  "sistema": {
+   "descricion": "Sistema solar: Sol e planetas",
+   "ids": {
+    "mercurio": "Mercurio",
+    "venus": "Venus",
+    "terra": "Terra",
+    "marte": "Marte",
+    "xupiter": "Xúpiter",
+    "saturno": "Saturno",
+    "urano": "Urano",
+    "neptuno": "Neptuno"
+   }
+  },
+  "terra": {
+   "descricion": "Capas da Terra (corte)",
+   "ids": {
+    "atm": "Atmosfera",
+    "codia": "Codia",
+    "manto": "Manto",
+    "next": "Núcleo externo",
+    "nint": "Núcleo interno"
+   }
+  },
+  "celula": {
+   "descricion": "Célula (partes)",
+   "ids": {
+    "vexetal": "Célula vexetal",
+    "parede": "Parede celular",
+    "vacuolo": "Vacúolo",
+    "cloroplasto": "Cloroplasto",
+    "nucleo": "Núcleo",
+    "animal": "Célula animal",
+    "mitocondria": "Mitocondria"
+   }
+  },
+  "planta": {
+   "descricion": "Planta (partes)",
+   "ids": {
+    "raiz": "Raíz",
+    "talo": "Talo",
+    "folla": "Folla",
+    "flor": "Flor"
+   }
+  },
+  "iberia": {
+   "descricion": "Mapa esquemático da Península con ríos (antigo; mellor esrios)",
+   "ids": {
+    "pireneos": "Pireneos",
+    "mulhacen": "Mulhacén",
+    "mino": "Miño",
+    "douro": "Douro",
+    "texo": "Texo",
+    "guadiana": "Guadiana",
+    "guadalquivir": "Guadalquivir",
+    "ebro": "Ebro"
+   }
+  },
+  "globo": {
+   "descricion": "Globo con paralelos, meridianos, polos e trópicos",
+   "ids": {
+    "cancer": "Trópico de Cáncer",
+    "capricornio": "Trópico de Capricornio",
+    "ecuador": "Ecuador",
+    "greenwich": "Meridiano de Greenwich",
+    "pn": "Polo norte",
+    "ps": "Polo sur"
+   }
+  },
+  "esprov": {
+   "descricion": "España: provincias (pNN). o.hl marca unha; o.lbl nomes",
+   "ids": {
+    "p02": "Albacete",
+    "p03": "Alacante",
+    "p04": "Almería",
+    "p05": "Ávila",
+    "p06": "Badaxoz",
+    "p07": "Illas Baleares",
+    "p08": "Barcelona",
+    "p09": "Burgos",
+    "p10": "Cáceres",
+    "p11": "Cádiz",
+    "p12": "Castelló",
+    "p13": "Cidade Real",
+    "p14": "Córdoba",
+    "p15": "A Coruña",
+    "p16": "Cuenca",
+    "p17": "Xirona",
+    "p18": "Granada",
+    "p19": "Guadalaxara",
+    "p20": "Guipúscoa",
+    "p21": "Huelva",
+    "p22": "Huesca",
+    "p23": "Xaén",
+    "p24": "León",
+    "p25": "Lleida",
+    "p26": "A Rioxa",
+    "p27": "Lugo",
+    "p28": "Madrid",
+    "p29": "Málaga",
+    "p30": "Murcia",
+    "p31": "Navarra",
+    "p32": "Ourense",
+    "p33": "Asturias",
+    "p34": "Palencia",
+    "p36": "Pontevedra",
+    "p37": "Salamanca",
+    "p39": "Cantabria",
+    "p40": "Segovia",
+    "p41": "Sevilla",
+    "p42": "Soria",
+    "p43": "Tarragona",
+    "p44": "Teruel",
+    "p45": "Toledo",
+    "p46": "Valencia",
+    "p47": "Valladolid",
+    "p48": "Biscaia",
+    "p49": "Zamora",
+    "p50": "Zaragoza",
+    "p51": "Ceuta",
+    "p52": "Melilla",
+    "p01": "Álava",
+    "p35": "Las Palmas",
+    "p38": "Santa Cruz de Tenerife"
+   }
+  },
+  "esccaa": {
+   "descricion": "España: comunidades autónomas (aNN). o.hl, o.num",
+   "ids": {
+    "a08": "Castela-A Mancha",
+    "a10": "Comunidade Valenciana",
+    "a01": "Andalucía",
+    "a07": "Castela e León",
+    "a11": "Estremadura",
+    "a04": "Illas Baleares",
+    "a09": "Cataluña",
+    "a12": "Galicia",
+    "a16": "País Vasco",
+    "a02": "Aragón",
+    "a17": "A Rioxa",
+    "a13": "Comunidade de Madrid",
+    "a14": "Rexión de Murcia",
+    "a15": "Navarra",
+    "a03": "Asturias",
+    "a06": "Cantabria",
+    "a18": "Ceuta",
+    "a19": "Melilla",
+    "a05": "Canarias"
+   }
+  },
+  "escap": {
+   "descricion": "España: capitais de provincia como puntos (cNN)",
+   "ids": {
+    "c10": "Cáceres",
+    "c11": "Cádiz",
+    "c12": "Castelló de la Plana",
+    "c13": "Cidade Real",
+    "c14": "Córdoba",
+    "c15": "A Coruña",
+    "c16": "Cuenca",
+    "c17": "Xirona",
+    "c18": "Granada",
+    "c19": "Guadalaxara",
+    "c20": "Donostia",
+    "c21": "Huelva",
+    "c22": "Huesca",
+    "c23": "Xaén",
+    "c24": "León",
+    "c25": "Lleida",
+    "c26": "Logroño",
+    "c27": "Lugo",
+    "c28": "Madrid",
+    "c29": "Málaga",
+    "c30": "Murcia",
+    "c31": "Pamplona",
+    "c32": "Ourense",
+    "c33": "Oviedo",
+    "c34": "Palencia",
+    "c35": "Las Palmas de Gran Canaria",
+    "c36": "Pontevedra",
+    "c37": "Salamanca",
+    "c38": "Santa Cruz de Tenerife",
+    "c39": "Santander",
+    "c40": "Segovia",
+    "c41": "Sevilla",
+    "c42": "Soria",
+    "c43": "Tarragona",
+    "c44": "Teruel",
+    "c45": "Toledo",
+    "c46": "Valencia",
+    "c47": "Valladolid",
+    "c48": "Bilbao",
+    "c49": "Zamora",
+    "c50": "Zaragoza",
+    "c51": "Ceuta",
+    "c52": "Melilla",
+    "c02": "Albacete",
+    "c03": "Alacante",
+    "c04": "Almería",
+    "c05": "Ávila",
+    "c06": "Badaxoz",
+    "c07": "Palma",
+    "c08": "Barcelona",
+    "c09": "Burgos",
+    "c01": "Vitoria"
+   }
+  },
+  "esrios": {
+   "descricion": "España: ríos principais (mino, douro, texo, guadiana, guadalquivir, ebro, xucar, segura). o.lbl",
+   "ids": {
+    "mino": "Miño",
+    "douro": "Douro",
+    "texo": "Texo",
+    "guadiana": "Guadiana",
+    "guadalquivir": "Guadalquivir",
+    "ebro": "Ebro",
+    "xucar": "Xúcar",
+    "segura": "Segura"
+   }
+  },
+  "esmontes": {
+   "descricion": "España: sistemas montañosos (m-…) e picos (pk-…). o.pk:0 oculta os picos",
+   "ids": {
+    "m-pireneos": "Pireneos",
+    "m-cantabrica": "Cordilleira Cantábrica",
+    "m-galaico": "Macizo Galaico",
+    "m-central": "Sistema Central",
+    "m-iberico": "Sistema Ibérico",
+    "m-toledo": "Montes de Toledo",
+    "m-morena": "Serra Morena",
+    "m-beticos": "Sistemas Béticos",
+    "pk-mulhacen": "Mulhacén",
+    "pk-aneto": "Aneto",
+    "pk-teide": "Teide",
+    "pk-almanzor": "Almanzor",
+    "pk-moncayo": "Moncayo",
+    "pk-cerredo": "Torre Cerredo"
+   }
+  },
+  "esfis": {
+   "descricion": "España física con etiquetas (só chuleta)",
+   "ids": {}
+  },
+  "galicia": {
+   "descricion": "Galicia: provincias (pNN); o.cid:1 cidades (cNN, stg, vig, fer); o.rh:1 ríos tocables (mino, sil, ulla, tambre); o.hl; o.lbl",
+   "ids": {
+    "p15": "A Coruña",
+    "p27": "Lugo",
+    "p32": "Ourense",
+    "p36": "Pontevedra",
+    "c15": "A Coruña",
+    "c27": "Lugo",
+    "c32": "Ourense",
+    "c36": "Pontevedra",
+    "stg": "Santiago de Compostela",
+    "vig": "Vigo",
+    "fer": "Ferrol",
+    "mino": "Miño",
+    "sil": "Sil",
+    "ulla": "Ulla",
+    "tambre": "Tambre"
+   }
+  },
+  "europa": {
+   "descricion": "Europa: países (e-xx). o.hl; o.ue colorea a UE; o.cod siglas",
+   "ids": {
+    "e-gb": "Reino Unido",
+    "e-ua": "Ucraína",
+    "e-tr": "Turquía",
+    "e-ch": "Suíza",
+    "e-se": "Suecia",
+    "e-es": "España",
+    "e-sk": "Eslovaquia",
+    "e-si": "Eslovenia",
+    "e-rs": "Serbia",
+    "e-ru": "Rusia",
+    "e-ro": "Romanía",
+    "e-pt": "Portugal",
+    "e-pl": "Polonia",
+    "e-no": "Noruega",
+    "e-nl": "Países Baixos",
+    "e-me": "Montenegro",
+    "e-md": "Moldavia",
+    "e-mt": "Malta",
+    "e-mk": "Macedonia do Norte",
+    "e-lu": "Luxemburgo",
+    "e-lt": "Lituania",
+    "e-lv": "Letonia",
+    "e-xk": "Kosovo",
+    "e-it": "Italia",
+    "e-ie": "Irlanda",
+    "e-is": "Islandia",
+    "e-hu": "Hungría",
+    "e-gr": "Grecia",
+    "e-de": "Alemaña",
+    "e-fr": "Francia",
+    "e-fi": "Finlandia",
+    "e-ee": "Estonia",
+    "e-dk": "Dinamarca",
+    "e-cz": "Chequia",
+    "e-cy": "Chipre",
+    "e-hr": "Croacia",
+    "e-bg": "Bulgaria",
+    "e-ba": "Bosnia e Hercegovina",
+    "e-be": "Bélxica",
+    "e-by": "Bielorrusia",
+    "e-at": "Austria",
+    "e-al": "Albania"
+   }
+  },
+  "eucap": {
+   "descricion": "Europa: capitais como puntos (k-xx)",
+   "ids": {
+    "k-pt": "Lisboa",
+    "k-es": "Madrid",
+    "k-fr": "París",
+    "k-it": "Roma",
+    "k-de": "Berlín",
+    "k-gb": "Londres",
+    "k-ie": "Dublín",
+    "k-be": "Bruxelas",
+    "k-nl": "Ámsterdam",
+    "k-lu": "Luxemburgo",
+    "k-ch": "Berna",
+    "k-at": "Viena",
+    "k-pl": "Varsovia",
+    "k-cz": "Praga",
+    "k-sk": "Bratislava",
+    "k-hu": "Budapest",
+    "k-si": "Liubliana",
+    "k-hr": "Zagreb",
+    "k-ba": "Saraxevo",
+    "k-rs": "Belgrado",
+    "k-me": "Podgorica",
+    "k-al": "Tirana",
+    "k-mk": "Skopje",
+    "k-gr": "Atenas",
+    "k-bg": "Sofía",
+    "k-ro": "Bucarest",
+    "k-md": "Chisinau",
+    "k-ua": "Kiev",
+    "k-by": "Minsk",
+    "k-lt": "Vilnius",
+    "k-lv": "Riga",
+    "k-ee": "Tallinn",
+    "k-fi": "Helsinqui",
+    "k-se": "Estocolmo",
+    "k-no": "Oslo",
+    "k-dk": "Copenhague",
+    "k-is": "Reiquiavik",
+    "k-ru": "Moscova",
+    "k-tr": "Ancara",
+    "k-cy": "Nicosia",
+    "k-mt": "A Valletta"
+   }
+  },
+  "bandeira": {
+   "descricion": "Unha bandeira grande: o.id = \"fr\" (país) ou \"fa12\" (comunidade)",
+   "ids": {}
+  },
+  "bandeiras": {
+   "descricion": "Catro bandeiras tocables: o.ids = [\"fe-fr\",\"fa12\",…]",
+   "ids": {}
+  },
+  "mundo": {
+   "descricion": "Mundo. o.m: \"cont\" continentes (ct-…), \"oc\" océanos (oc-…), \"lin\" liñas imaxinarias (ln-…), \"pais\" países (w-…). o.hl marca; o.lbl etiquetas; o.lin engade liñas",
+   "ids": {
+    "ct-oc": "Oceanía",
+    "ct-af": "África",
+    "ct-na": "América do Norte",
+    "ct-as": "Asia",
+    "ct-sa": "América do Sur",
+    "ct-eu": "Europa",
+    "ct-an": "Antártida",
+    "oc-atlantico": "Océano Atlántico",
+    "oc-pacifico": "Océano Pacífico",
+    "oc-indico": "Océano Índico",
+    "oc-artico": "Océano Glacial Ártico",
+    "oc-antartico": "Océano Glacial Antártico",
+    "ln-ecuador": "Ecuador",
+    "ln-cancer": "Trópico de Cancro",
+    "ln-capricornio": "Trópico de Capricornio",
+    "ln-artico_c": "Círculo polar ártico",
+    "ln-antartico_c": "Círculo polar antártico",
+    "ln-greenwich": "Meridiano de Greenwich",
+    "w-au": "Australia",
+    "w-za": "Suráfrica",
+    "w-ng": "Nixeria",
+    "w-ma": "Marrocos",
+    "w-eg": "Exipto",
+    "w-ca": "Canadá",
+    "w-us": "Estados Unidos",
+    "w-mx": "México",
+    "w-id": "Indonesia",
+    "w-in": "India",
+    "w-tr": "Turquía",
+    "w-cn": "China",
+    "w-jp": "Xapón",
+    "w-sa": "Arabia Saudí",
+    "w-ar": "Arxentina",
+    "w-cl": "Chile",
+    "w-br": "Brasil",
+    "w-pe": "Perú",
+    "w-co": "Colombia",
+    "w-ru": "Rusia",
+    "w-fr": "Francia",
+    "w-de": "Alemaña",
+    "w-pt": "Portugal",
+    "w-es": "España",
+    "w-it": "Italia",
+    "w-gb": "Reino Unido"
+   }
+  },
+  "taboa": {
+   "descricion": "Táboa periódica (el-Símbolo). o.cat cores por familia; o.lbl números de grupo/período e lenda; o.hl marca un elemento",
+   "ids": {
+    "el-H": "Hidróxeno",
+    "el-He": "Helio",
+    "el-Li": "Litio",
+    "el-Be": "Berilio",
+    "el-B": "Boro",
+    "el-C": "Carbono",
+    "el-N": "Nitróxeno",
+    "el-O": "Osíxeno",
+    "el-F": "Flúor",
+    "el-Ne": "Neon",
+    "el-Na": "Sodio",
+    "el-Mg": "Magnesio",
+    "el-Al": "Aluminio",
+    "el-Si": "Silicio",
+    "el-P": "Fósforo",
+    "el-S": "Xofre",
+    "el-Cl": "Cloro",
+    "el-Ar": "Argon",
+    "el-K": "Potasio",
+    "el-Ca": "Calcio",
+    "el-Ti": "Titanio",
+    "el-Cr": "Cromo",
+    "el-Mn": "Manganeso",
+    "el-Fe": "Ferro",
+    "el-Co": "Cobalto",
+    "el-Ni": "Níquel",
+    "el-Cu": "Cobre",
+    "el-Zn": "Cinc",
+    "el-Ge": "Xermanio",
+    "el-As": "Arsénico",
+    "el-Se": "Selenio",
+    "el-Br": "Bromo",
+    "el-Kr": "Crípton",
+    "el-Rb": "Rubidio",
+    "el-Sr": "Estroncio",
+    "el-Ag": "Prata",
+    "el-Sn": "Estaño",
+    "el-I": "Iodo",
+    "el-Xe": "Xenon",
+    "el-Cs": "Cesio",
+    "el-Ba": "Bario",
+    "el-W": "Wolframio",
+    "el-Pt": "Platino",
+    "el-Au": "Ouro",
+    "el-Hg": "Mercurio",
+    "el-Pb": "Chumbo",
+    "el-Rn": "Radon",
+    "el-Ra": "Radio"
+   }
+  },
+  "labo": {
+   "descricion": "Material de laboratorio: 8 tarxetas (vaso, probeta, matraz, tubo, pipeta, bureta, mecheiro, balanza). o.hl marca unha; o.labels:1 nomes",
+   "ids": {
+    "lab-vaso": "Vaso de precipitados",
+    "lab-probeta": "Probeta",
+    "lab-matraz": "Matraz Erlenmeyer",
+    "lab-tubo": "Tubo de ensaio",
+    "lab-pipeta": "Pipeta",
+    "lab-bureta": "Bureta",
+    "lab-mecheiro": "Mecheiro Bunsen",
+    "lab-balanza": "Balanza"
+   }
+  },
+  "recta": {
+   "descricion": "Recta numérica de −6 a 6 (zN, z-N). o.hl marca un punto; o.lbl mostra todos os números; o.num=[n,…] mostra só eses (o 0 sempre)",
+   "ids": {
+    "z-6": "−6",
+    "z-5": "−5",
+    "z-4": "−4",
+    "z-3": "−3",
+    "z-2": "−2",
+    "z-1": "−1",
+    "z0": "0",
+    "z1": "1",
+    "z2": "2",
+    "z3": "3",
+    "z4": "4",
+    "z5": "5",
+    "z6": "6"
+   }
+  },
+  "ondas": {
+   "descricion": "Calidades do son en ondas: 8 tarxetas (agudo, grave, forte, suave, longo, curto, onda complexa/timbre, ruído). o.hl marca unha; o.lbl nomes; o.ids=[…] mostra só esas",
+   "ids": {
+    "on-agudo": "Son agudo",
+    "on-grave": "Son grave",
+    "on-forte": "Son forte",
+    "on-piano": "Son suave",
+    "on-longo": "Son longo",
+    "on-curto": "Son curto",
+    "on-timbre": "Onda complexa",
+    "on-ruido": "Ruído"
+   }
+  },
+  "resinas": {
+   "descricion": "Códigos de identificación de plásticos 1-7 (triángulo de frechas co número). Sen o.lbl só se ve o número; o.lbl mostra a sigla (PET, PEAD…). o.hl marca un; o.ids=[…] mostra só eses",
+   "ids": {
+    "rc-1": "PET (1)",
+    "rc-2": "PEAD (2)",
+    "rc-3": "PVC (3)",
+    "rc-4": "PEBD (4)",
+    "rc-5": "PP (5)",
+    "rc-6": "PS (6)",
+    "rc-7": "Outros (7)"
+   }
+  },
+  "estamentos": {
+   "descricion": "Pirámide social feudal (rei, nobreza, clero, campesiñado). Serve tamén para Antigo Réxime. o.hl marca un; o.lbl nomes",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "es-rei": "Rei",
+    "es-nobreza": "Nobreza",
+    "es-clero": "Clero",
+    "es-campesinado": "Campesiñado (servos e vilás)"
+   }
+  },
+  "senorio": {
+   "descricion": "Plano dun señorío feudal: castelo, igrexa, aldea, reserva, mansos, bosque comunal, muíño e río. o.hl marca unha zona; o.lbl nomes",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "sn-castelo": "Castelo do señor",
+    "sn-igrexa": "Igrexa",
+    "sn-aldea": "Aldea dos campesiños",
+    "sn-reserva": "Reserva señorial",
+    "sn-mansos": "Mansos (parcelas campesiñas)",
+    "sn-bosque": "Bosque e pastos comunais",
+    "sn-muino": "Muíño do señor"
+   }
+  },
+  "prato": {
+   "descricion": "Prato saudable: catro sectores (verduras ~½, froitas, cereais integrais ¼, proteínas ¼) + auga, aceite de oliva e refresco azucrado. Serve para EF e Bioloxía (nutrición). o.hl marca un; o.lbl nomes",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "pr-verduras": "Verduras e hortalizas",
+    "pr-froitas": "Froitas",
+    "pr-cereais": "Cereais integrais",
+    "pr-proteinas": "Proteínas saudables",
+    "pr-auga": "Auga",
+    "pr-aceite": "Aceite de oliva",
+    "pr-refresco": "Refresco azucrado"
+   }
+  },
+  "instrum": {
+   "descricion": "Instrumentos de medida: 6 tarxetas (regra, termómetro, cronómetro, dinamómetro, báscula dixital, velocímetro). Serve para magnitudes, forzas, calor, movemento. o.hl marca un; o.lbl nomes",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "md-regra": "Regra",
+    "md-termometro": "Termómetro",
+    "md-cronometro": "Cronómetro",
+    "md-dinamometro": "Dinamómetro",
+    "md-bascula": "Báscula dixital",
+    "md-velocimetro": "Velocímetro"
+   }
+  },
+  "sintagmas": {
+   "descricion": "Tipos de sintagma: 4 tarxetas (SN, SAdx, SAdv, SPrep) coa sigla e o nome. Serve para lingua galega e castelá (sintaxe). o.hl marca unha; o.lbl mostra a estrutura (det + N + CN…) para a chuleta",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "sx-sn": "Sintagma nominal",
+    "sx-sadx": "Sintagma adxectival",
+    "sx-sadv": "Sintagma adverbial",
+    "sx-sprep": "Sintagma preposicional"
+   }
+  },
+  "tempos": {
+   "descricion": "Tempos verbais de inglés como liñas do tempo: 6 tarxetas (past simple, past continuous, past continuous interrompido por past simple, present perfect, present continuous, future will) cunha marca de «agora». Serve para todos os temas de tempos verbais (le). o.hl marca unha; o.lbl mostra un exemplo; o.ids=[…] mostra só esas",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "tm-pastsimple": "Past simple",
+    "tm-pastcont": "Past continuous",
+    "tm-interrupt": "Past cont. + past simple",
+    "tm-presperf": "Present perfect",
+    "tm-prescont": "Present continuous",
+    "tm-future": "Future (will)"
+   }
+  }
+ },
+ "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
+}
