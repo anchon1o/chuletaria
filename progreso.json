@@ -1,5 +1,5 @@
 {
- "nota": "Cola de temas para encher. Cada execución colle o primeiro de cola, engade preguntas en extra.js e móveo a feito.",
+ "nota": "Cola de temas para encher. Cada execución colle o primeiro de cola, engade preguntas en extra.js e móveo a feito. Os primeiros (prioridade) son para que cada curso teña polo menos 5 materias xogables o 1 de xaneiro.",
  "feito": [
   {
    "k": "2eso/ef",
@@ -108,6 +108,124 @@
   }
  ],
  "cola": [
+  {
+   "k": "1bac/fq",
+   "a": 0,
+   "t": 0,
+   "titulo": "Formulación",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 0,
+   "t": 0,
+   "titulo": "Hispania romana, Al-Ándalus e reinos cristiáns",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "4eso/bx",
+   "a": 0,
+   "t": 0,
+   "titulo": "Célula e ciclo celular",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "3eso/bx",
+   "a": 0,
+   "t": 0,
+   "titulo": "Células e tecidos",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "1bac/mat1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Reais e complexos",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "2bac/mat2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Matrices e determinantes",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "4eso/xh",
+   "a": 0,
+   "t": 0,
+   "titulo": "A Ilustración",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "3eso/mat",
+   "a": 0,
+   "t": 0,
+   "titulo": "Racionais e reais",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Texto e discurso",
+   "prioridade": "estrea 1 xan",
+   "lingua": "gl"
+  },
+  {
+   "k": "2bac/lgl2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Comentario de texto",
+   "prioridade": "estrea 1 xan",
+   "lingua": "gl"
+  },
+  {
+   "k": "4eso/mata",
+   "a": 0,
+   "t": 0,
+   "titulo": "Números reais e porcentaxes",
+   "prioridade": "estrea 1 xan"
+  },
+  {
+   "k": "3eso/lgl",
+   "a": 0,
+   "t": 0,
+   "titulo": "Formación de palabras",
+   "prioridade": "estrea 1 xan",
+   "lingua": "gl"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Tenses review",
+   "prioridade": "estrea 1 xan",
+   "lingua": "en"
+  },
+  {
+   "k": "2bac/le2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Advanced grammar",
+   "prioridade": "estrea 1 xan",
+   "lingua": "en"
+  },
+  {
+   "k": "4eso/lgl",
+   "a": 0,
+   "t": 0,
+   "titulo": "Oración composta",
+   "prioridade": "estrea 1 xan",
+   "lingua": "gl"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 0,
+   "t": 0,
+   "titulo": "Antigo Réxime e revolucións liberais",
+   "prioridade": "estrea 1 xan"
+  },
   {
    "k": "2eso/le2",
    "a": 0,
@@ -451,12 +569,6 @@
    "titulo": "Poesía e teatro"
   },
   {
-   "k": "3eso/bx",
-   "a": 0,
-   "t": 0,
-   "titulo": "Células e tecidos"
-  },
-  {
    "k": "3eso/evce",
    "a": 0,
    "t": 0,
@@ -487,22 +599,10 @@
    "titulo": "Formación de palabras"
   },
   {
-   "k": "3eso/lgl",
-   "a": 0,
-   "t": 0,
-   "titulo": "Formación de palabras"
-  },
-  {
    "k": "3eso/le",
    "a": 0,
    "t": 0,
    "titulo": "Present perfect vs past simple"
-  },
-  {
-   "k": "3eso/mat",
-   "a": 0,
-   "t": 0,
-   "titulo": "Racionais e reais"
   },
   {
    "k": "3eso/mus",
@@ -913,40 +1013,16 @@
    "titulo": "Relaciones semánticas"
   },
   {
-   "k": "4eso/lgl",
-   "a": 0,
-   "t": 0,
-   "titulo": "Oración composta"
-  },
-  {
    "k": "4eso/le",
    "a": 0,
    "t": 0,
    "titulo": "Narrative tenses"
   },
   {
-   "k": "4eso/mata",
-   "a": 0,
-   "t": 0,
-   "titulo": "Números reais e porcentaxes"
-  },
-  {
    "k": "4eso/matb",
    "a": 0,
    "t": 0,
    "titulo": "Reais e radicais"
-  },
-  {
-   "k": "4eso/xh",
-   "a": 0,
-   "t": 0,
-   "titulo": "A Ilustración"
-  },
-  {
-   "k": "4eso/bx",
-   "a": 0,
-   "t": 0,
-   "titulo": "Célula e ciclo celular"
   },
   {
    "k": "4eso/dixi",
@@ -1453,18 +1529,6 @@
    "titulo": "Comunicación y texto"
   },
   {
-   "k": "1bac/lgl1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Texto e discurso"
-  },
-  {
-   "k": "1bac/le1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Tenses review"
-  },
-  {
    "k": "1bac/filo",
    "a": 0,
    "t": 0,
@@ -1489,12 +1553,6 @@
    "titulo": "Economía e emprendemento"
   },
   {
-   "k": "1bac/mat1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Reais e complexos"
-  },
-  {
    "k": "1bac/bxca",
    "a": 0,
    "t": 0,
@@ -1505,12 +1563,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Trazados fundamentais"
-  },
-  {
-   "k": "1bac/fq",
-   "a": 0,
-   "t": 0,
-   "titulo": "Formulación"
   },
   {
    "k": "1bac/te1",
@@ -1541,12 +1593,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Alfabeto grego"
-  },
-  {
-   "k": "1bac/hmc",
-   "a": 0,
-   "t": 0,
-   "titulo": "Antigo Réxime e revolucións liberais"
   },
   {
    "k": "1bac/lun",
@@ -2209,24 +2255,6 @@
    "titulo": "El texto argumentativo"
   },
   {
-   "k": "2bac/lgl2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Comentario de texto"
-  },
-  {
-   "k": "2bac/le2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Advanced grammar"
-  },
-  {
-   "k": "2bac/hesp",
-   "a": 0,
-   "t": 0,
-   "titulo": "Hispania romana, Al-Ándalus e reinos cristiáns"
-  },
-  {
    "k": "2bac/hfil",
    "a": 0,
    "t": 0,
@@ -2243,12 +2271,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Movementos do século XIX"
-  },
-  {
-   "k": "2bac/mat2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Matrices e determinantes"
   },
   {
    "k": "2bac/bio",

@@ -546,6 +546,7 @@ h1,h2{font-family:Lexend,sans-serif;font-weight:800;letter-spacing:-.01em}
 #zoomO .fig svg{height:100%;width:auto;max-width:100%}
 #zoomO .zx{position:absolute;right:6px;top:4px;width:32px;height:32px;border:0;border-radius:10px;background:#f4ecdd;font-size:20px;cursor:pointer}
 #cards{align-content:start;grid-auto-rows:max-content}
+#courses .soon{font-style:normal;color:var(--coral,#e76f51);font-weight:700}
 </style>
 <div id="flash"></div>
 <div id="rot"><span data-t="rotate"></span></div>
@@ -627,22 +628,22 @@ eu:{tag:"Lagundu kopiatzen… eta ikasten bukatuko duzu.",choose:"Aukeratu ikasg
 const T2={
 gl:{choose:"Escolle curso",sample:"Estrutura do currículo galego (LOMLOE). Banco de preguntas en construción.",obr:"Obrigatorias",opc:"De opción (escolle {n})",opt:"Optativas (escolle {n})",com:"Comúns",mob:"Obrigatoria de modalidade",mobOne:"Obrigatoria de modalidade (escolle unha)",
  or:"ou",any:"…ou calquera materia de modalidade do curso",matAB:"Matemáticas: A ou B",optAny:"…ou unha de opción non escollida",aval:"{n}ª avaliación",recup:"Recuperación",extra:"Extraordinaria",final:"Nota final",
- pend:"Pendente para o curso seguinte",prep:"En preparación ({n} preguntas)",noTopics:"Temario por definir",passed:"Aprobada",failed:"Suspensa",backSubj:"Volver á materia",
+ soon:"Moi pronto",pend:"Pendente para o curso seguinte",prep:"En preparación ({n} preguntas)",noTopics:"Temario por definir",passed:"Aprobada",failed:"Suspensa",backSubj:"Volver á materia",
  noExtra:"Na ESO non hai extraordinaria: o que non recuperes queda pendente.",bacExtra:"Se a nota final non chega a 5, tes a extraordinaria de xuño (entra toda a materia).",
  topicsNote:"Temas orientativos: cada centro repárteos na súa programación.",legend:"● con preguntas · ○ en preparación",mod:"Modalidade",pause:"Pausa",resume:"Continuar",deliver:"Entregar",deliverQ:"Entregar o exame? Xa non poderás cambiar as respostas.",cancel:"Cancelar",delivered:"Exame entregado. Segues axudando aos compañeiros?",keep:"Seguir axudando",finish:"Rematar",deliveredTag:"Entregado",bookNoPass:"Co libro aberto non podes pasar nada",noUse:"Isto non me serve…",chuLost:"Quedaches sen chuleta",studyHint:"Fai a túa chuleta: escolle un tema do libro. O resto, ao libro.",clsHint:"Toca unha ficha para cambiala de grupo",chuNone:"sen chuleta"},
 es:{choose:"Elige curso",sample:"Estructura del currículo gallego (LOMLOE). Banco de preguntas en construcción.",obr:"Obligatorias",opc:"De opción (elige {n})",opt:"Optativas (elige {n})",com:"Comunes",mob:"Obligatoria de modalidad",mobOne:"Obligatoria de modalidad (elige una)",
  or:"o",any:"…o cualquier materia de modalidad del curso",matAB:"Matemáticas: A o B",optAny:"…o una de opción no elegida",aval:"{n}ª evaluación",recup:"Recuperación",extra:"Extraordinaria",final:"Nota final",
- pend:"Pendiente para el curso siguiente",prep:"En preparación ({n} preguntas)",noTopics:"Temario por definir",passed:"Aprobada",failed:"Suspensa",backSubj:"Volver a la asignatura",
+ soon:"Muy pronto",pend:"Pendiente para el curso siguiente",prep:"En preparación ({n} preguntas)",noTopics:"Temario por definir",passed:"Aprobada",failed:"Suspensa",backSubj:"Volver a la asignatura",
  noExtra:"En la ESO no hay extraordinaria: lo que no recuperes queda pendiente.",bacExtra:"Si la nota final no llega a 5, tienes la extraordinaria de junio (entra toda la materia).",
  topicsNote:"Temas orientativos: cada centro los reparte en su programación.",legend:"● con preguntas · ○ en preparación",mod:"Modalidad",pause:"Pausa",resume:"Continuar",deliver:"Entregar",deliverQ:"¿Entregar el examen? Ya no podrás cambiar las respuestas.",cancel:"Cancelar",delivered:"Examen entregado. ¿Sigues ayudando a tus compañeros?",keep:"Seguir ayudando",finish:"Terminar",deliveredTag:"Entregado",bookNoPass:"Con el libro abierto no puedes pasar nada",noUse:"Esto no me sirve…",chuLost:"Te has quedado sin chuleta",studyHint:"Haz tu chuleta: elige un tema del libro. El resto, al libro.",clsHint:"Toca una ficha para cambiarla de grupo",chuNone:"sin chuleta"},
 ca:{choose:"Tria curs",sample:"Estructura del currículum gallec (LOMLOE). Banc de preguntes en construcció.",obr:"Obligatòries",opc:"D'opció (tria'n {n})",opt:"Optatives (tria'n {n})",com:"Comunes",mob:"Obligatòria de modalitat",mobOne:"Obligatòria de modalitat (tria'n una)",
  or:"o",any:"…o qualsevol matèria de modalitat del curs",matAB:"Matemàtiques: A o B",optAny:"…o una d'opció no triada",aval:"{n}a avaluació",recup:"Recuperació",extra:"Extraordinària",final:"Nota final",
- pend:"Pendent per al curs següent",prep:"En preparació ({n} preguntes)",noTopics:"Temari per definir",passed:"Aprovada",failed:"Suspesa",backSubj:"Tornar a l'assignatura",
+ soon:"Molt aviat",pend:"Pendent per al curs següent",prep:"En preparació ({n} preguntes)",noTopics:"Temari per definir",passed:"Aprovada",failed:"Suspesa",backSubj:"Tornar a l'assignatura",
  noExtra:"A l'ESO no hi ha extraordinària: el que no recuperis queda pendent.",bacExtra:"Si la nota final no arriba a 5, tens l'extraordinària de juny (hi entra tota la matèria).",
  topicsNote:"Temes orientatius: cada centre els reparteix en la seva programació.",legend:"● amb preguntes · ○ en preparació",mod:"Modalitat",pause:"Pausa",resume:"Continua",deliver:"Lliurar",deliverQ:"Lliurar l'examen? Ja no podràs canviar les respostes.",cancel:"Cancel·la",delivered:"Examen lliurat. Continues ajudant els companys?",keep:"Continuar ajudant",finish:"Acabar",deliveredTag:"Lliurat",bookNoPass:"Amb el llibre obert no pots passar res",noUse:"Això no em serveix…",chuLost:"T'has quedat sense xuleta",studyHint:"Fes la teva xuleta: tria un tema del llibre. La resta, al llibre.",clsHint:"Toca una fitxa per canviar-la de grup",chuNone:"sense xuleta"},
 eu:{choose:"Aukeratu maila",sample:"Galiziako curriculumaren egitura (LOMLOE). Galdera-bankua eraikitzen.",obr:"Derrigorrezkoak",opc:"Aukerakoak (aukeratu {n})",opt:"Hautazkoak (aukeratu {n})",com:"Komunak",mob:"Modalitateko derrigorrezkoa",mobOne:"Modalitateko derrigorrezkoa (aukeratu bat)",
  or:"edo",any:"…edo mailako modalitateko edozein ikasgai",matAB:"Matematika: A edo B",optAny:"…edo aukeratu gabeko aukerako bat",aval:"{n}. ebaluazioa",recup:"Berreskurapena",extra:"Ezohikoa",final:"Azken nota",
- pend:"Hurrengo ikasturterako gainditu gabe",prep:"Prestatzen ({n} galdera)",noTopics:"Gaiak zehazteke",passed:"Gaindituta",failed:"Gainditu gabe",backSubj:"Ikasgaira itzuli",
+ soon:"Laster",pend:"Hurrengo ikasturterako gainditu gabe",prep:"Prestatzen ({n} galdera)",noTopics:"Gaiak zehazteke",passed:"Gaindituta",failed:"Gainditu gabe",backSubj:"Ikasgaira itzuli",
  noExtra:"DBHn ez dago ezohikorik: berreskuratzen ez duzuna gainditu gabe geratzen da.",bacExtra:"Azken nota 5era iristen ez bada, ekaineko ezohikoa duzu (ikasgai osoa sartzen da).",
  topicsNote:"Gai orientagarriak: ikastetxe bakoitzak bere programazioan banatzen ditu.",legend:"● galderekin · ○ prestatzen",mod:"Modalitatea",pause:"Pausa",resume:"Jarraitu",deliver:"Entregatu",deliverQ:"Azterketa entregatu? Ezingo dituzu erantzunak aldatu.",cancel:"Utzi",delivered:"Azterketa entregatuta. Lagunei laguntzen jarraituko duzu?",keep:"Laguntzen jarraitu",finish:"Amaitu",deliveredTag:"Entregatuta",bookNoPass:"Liburua irekita ezin duzu ezer pasatu",noUse:"Honek ez dit balio…",chuLost:"Txuletarik gabe geratu zara",studyHint:"Egin zure txuleta: aukeratu liburuko gai bat. Gainerakoa, liburura.",clsHint:"Ukitu fitxa bat taldez aldatzeko",chuNone:"txuletarik gabe"}};
 for(const l in T2)Object.assign(T[l],T2[l]);
@@ -688,7 +689,7 @@ const nQ=(k,a)=>BANK[k]?(a==null?BANK[k].flat().length:BANK[k][a].length):0;
 const MINQ=4;
 function countC(c){const ks=new Set();const add=s=>ks.add(keyOf(c.id,s));
  if(c.bac){c.common.forEach(add);Object.values(c.mods).forEach(m=>{m.mob.forEach(add);m.opc.forEach(add)});c.opt.forEach(add)}else c.groups.forEach(g=>g.s.forEach(add));
- return [...ks].filter(k=>nQ(k)>0).length+'/'+ks.size}
+ const n=[...ks].filter(k=>[0,1,2].some(i=>nQ(k,i)>=MINQ)).length;return n>=5?n+'/'+ks.size:`<i class="soon">${t('soon')}</i>`}
 // notas gardadas: {a:[3], r:[3], x}
 let G={};try{G=JSON.parse(store.get('notas')||'{}')}catch(e){G={}}
 const saveG=()=>store.set('notas',JSON.stringify(G));
