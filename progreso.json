@@ -1495,80 +1495,502 @@
    "titulo": "El Barroco: Cervantes",
    "data": "2027-01-01T13:29:43.140Z",
    "arquivo": "extra4.js"
-  }
- ],
- "cola": [
+  },
   {
    "k": "1bac/fq",
    "a": 0,
    "t": 1,
-   "titulo": "Leis ponderais e mol"
+   "titulo": "Leis ponderais e mol",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "2bac/hesp",
    "a": 0,
    "t": 1,
-   "titulo": "Monarquía Hispánica"
-  },
-  {
-   "k": "1eso/xh",
-   "a": 0,
-   "t": 0,
-   "titulo": "Mapas e representación da Terra"
+   "titulo": "Monarquía Hispánica",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "1bac/hmc",
    "a": 0,
    "t": 1,
-   "titulo": "Revolución Industrial"
+   "titulo": "Revolución Industrial",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "2bac/le2",
    "a": 1,
    "t": 0,
-   "titulo": "Opinion essays"
+   "titulo": "Opinion essays",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "1bac/le1",
    "a": 0,
    "t": 1,
-   "titulo": "Modal perfects"
+   "titulo": "Modal perfects",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "2bac/lgl2",
    "a": 0,
    "t": 1,
-   "titulo": "Sociolingüística"
+   "titulo": "Sociolingüística",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "1bac/lgl1",
    "a": 0,
    "t": 1,
-   "titulo": "Sociolingüística"
+   "titulo": "Sociolingüística",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "2bac/mat2",
    "a": 0,
    "t": 1,
-   "titulo": "Sistemas de ecuacións"
+   "titulo": "Sistemas de ecuacións",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "1bac/mat1",
    "a": 0,
    "t": 1,
-   "titulo": "Trigonometría"
+   "titulo": "Trigonometría",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "1bac/fq",
    "a": 1,
    "t": 0,
-   "titulo": "Termoquímica"
+   "titulo": "Termoquímica",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
   },
   {
    "k": "2bac/hesp",
    "a": 1,
    "t": 0,
-   "titulo": "Crise do Antigo Réxime"
+   "titulo": "Crise do Antigo Réxime",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 1,
+   "t": 0,
+   "titulo": "Imperialismo e Primeira Guerra Mundial",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/le2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Reading and exam practice",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Conditionals and wishes",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/lgl2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Literatura galega de posguerra",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Historia da lingua",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/mat2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Xeometría no espazo",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/mat1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Vectores e xeometría analítica",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/fq",
+   "a": 1,
+   "t": 1,
+   "titulo": "Química do carbono",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 1,
+   "t": 1,
+   "titulo": "Estado liberal",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 1,
+   "t": 1,
+   "titulo": "Totalitarismos",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Passive voice",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/lgl2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Literatura galega actual",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Literatura medieval",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/mat2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Derivadas e integrais",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/mat1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Funcións e límites",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/fq",
+   "a": 2,
+   "t": 0,
+   "titulo": "Cinemática",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 1,
+   "t": 2,
+   "titulo": "Restauración",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 2,
+   "t": 0,
+   "titulo": "Segunda Guerra Mundial",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Reported speech",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Séculos Escuros e Rexurdimento",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/mat2",
+   "a": 2,
+   "t": 1,
+   "titulo": "Probabilidade",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/mat1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Derivadas",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/fq",
+   "a": 2,
+   "t": 1,
+   "titulo": "Dinámica e enerxía",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 2,
+   "t": 0,
+   "titulo": "II República e Guerra Civil",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 2,
+   "t": 1,
+   "titulo": "Guerra Fría e mundo actual",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Essay writing",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Comezos do século XX",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/mat1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Estatística bidimensional",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 2,
+   "t": 1,
+   "titulo": "Franquismo",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 2,
+   "t": 2,
+   "titulo": "Transición e democracia",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 0,
+   "t": 0,
+   "titulo": "Que é a filosofía",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Comunicación y texto",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hfil",
+   "a": 0,
+   "t": 0,
+   "titulo": "Platón e Aristóteles",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/lcl2",
+   "a": 0,
+   "t": 0,
+   "titulo": "El texto argumentativo",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/xeo",
+   "a": 1,
+   "t": 0,
+   "titulo": "Poboación, espazo rural e industria",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 0,
+   "t": 1,
+   "titulo": "Coñecemento e verdade",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Morfología",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hfil",
+   "a": 1,
+   "t": 0,
+   "titulo": "Descartes, Hume e Kant",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/lcl2",
+   "a": 0,
+   "t": 1,
+   "titulo": "Sintaxis",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 1,
+   "t": 0,
+   "titulo": "Metafísica",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Oración compuesta",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/hfil",
+   "a": 2,
+   "t": 0,
+   "titulo": "Marx, Nietzsche e Ortega",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/lcl2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Novela española del siglo XX",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 1,
+   "t": 1,
+   "titulo": "O ser humano",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Literatura medieval y renacentista",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "2bac/lcl2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Poesía y teatro del siglo XX y actuales",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 2,
+   "t": 0,
+   "titulo": "Ética",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Barroco",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 2,
+   "t": 1,
+   "titulo": "Política e sociedade",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Siglos XVIII y XIX",
+   "data": "2027-01-01T13:46:56.000Z",
+   "arquivo": "extra5.js"
+  }
+ ],
+ "cola": [
+  {
+   "k": "1eso/xh",
+   "a": 0,
+   "t": 0,
+   "titulo": "Mapas e representación da Terra"
   },
   {
    "k": "1eso/xh",
@@ -1577,112 +1999,10 @@
    "titulo": "Climas e paisaxes"
   },
   {
-   "k": "1bac/hmc",
-   "a": 1,
-   "t": 0,
-   "titulo": "Imperialismo e Primeira Guerra Mundial"
-  },
-  {
-   "k": "2bac/le2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Reading and exam practice"
-  },
-  {
-   "k": "1bac/le1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Conditionals and wishes"
-  },
-  {
-   "k": "2bac/lgl2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Literatura galega de posguerra"
-  },
-  {
-   "k": "1bac/lgl1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Historia da lingua"
-  },
-  {
-   "k": "2bac/mat2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Xeometría no espazo"
-  },
-  {
-   "k": "1bac/mat1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Vectores e xeometría analítica"
-  },
-  {
-   "k": "1bac/fq",
-   "a": 1,
-   "t": 1,
-   "titulo": "Química do carbono"
-  },
-  {
-   "k": "2bac/hesp",
-   "a": 1,
-   "t": 1,
-   "titulo": "Estado liberal"
-  },
-  {
    "k": "1eso/xh",
    "a": 1,
    "t": 0,
    "titulo": "A Prehistoria"
-  },
-  {
-   "k": "1bac/hmc",
-   "a": 1,
-   "t": 1,
-   "titulo": "Totalitarismos"
-  },
-  {
-   "k": "1bac/le1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Passive voice"
-  },
-  {
-   "k": "2bac/lgl2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Literatura galega actual"
-  },
-  {
-   "k": "1bac/lgl1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Literatura medieval"
-  },
-  {
-   "k": "2bac/mat2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Derivadas e integrais"
-  },
-  {
-   "k": "1bac/mat1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Funcións e límites"
-  },
-  {
-   "k": "1bac/fq",
-   "a": 2,
-   "t": 0,
-   "titulo": "Cinemática"
-  },
-  {
-   "k": "2bac/hesp",
-   "a": 1,
-   "t": 2,
-   "titulo": "Restauración"
   },
   {
    "k": "1eso/xh",
@@ -1691,94 +2011,16 @@
    "titulo": "Mesopotamia e Exipto"
   },
   {
-   "k": "1bac/hmc",
-   "a": 2,
-   "t": 0,
-   "titulo": "Segunda Guerra Mundial"
-  },
-  {
-   "k": "1bac/le1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Reported speech"
-  },
-  {
-   "k": "1bac/lgl1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Séculos Escuros e Rexurdimento"
-  },
-  {
-   "k": "2bac/mat2",
-   "a": 2,
-   "t": 1,
-   "titulo": "Probabilidade"
-  },
-  {
-   "k": "1bac/mat1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Derivadas"
-  },
-  {
-   "k": "1bac/fq",
-   "a": 2,
-   "t": 1,
-   "titulo": "Dinámica e enerxía"
-  },
-  {
-   "k": "2bac/hesp",
-   "a": 2,
-   "t": 0,
-   "titulo": "II República e Guerra Civil"
-  },
-  {
    "k": "1eso/xh",
    "a": 2,
    "t": 0,
    "titulo": "Grecia"
   },
   {
-   "k": "1bac/hmc",
-   "a": 2,
-   "t": 1,
-   "titulo": "Guerra Fría e mundo actual"
-  },
-  {
-   "k": "1bac/le1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Essay writing"
-  },
-  {
-   "k": "1bac/lgl1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Comezos do século XX"
-  },
-  {
-   "k": "1bac/mat1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Estatística bidimensional"
-  },
-  {
-   "k": "2bac/hesp",
-   "a": 2,
-   "t": 1,
-   "titulo": "Franquismo"
-  },
-  {
    "k": "1eso/xh",
    "a": 2,
    "t": 1,
    "titulo": "Roma"
-  },
-  {
-   "k": "2bac/hesp",
-   "a": 2,
-   "t": 2,
-   "titulo": "Transición e democracia"
   },
   {
    "k": "1eso/xh",
@@ -2039,12 +2281,6 @@
    "titulo": "Arte antiga e medieval"
   },
   {
-   "k": "1bac/filo",
-   "a": 0,
-   "t": 0,
-   "titulo": "Que é a filosofía"
-  },
-  {
    "k": "2bac/fis",
    "a": 0,
    "t": 0,
@@ -2081,18 +2317,6 @@
    "titulo": "Arte grega, romana e medieval"
   },
   {
-   "k": "1bac/lcl1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Comunicación y texto"
-  },
-  {
-   "k": "2bac/hfil",
-   "a": 0,
-   "t": 0,
-   "titulo": "Platón e Aristóteles"
-  },
-  {
    "k": "1bac/lpm",
    "a": 0,
    "t": 0,
@@ -2121,12 +2345,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Matemática financeira"
-  },
-  {
-   "k": "2bac/lcl2",
-   "a": 0,
-   "t": 0,
-   "titulo": "El texto argumentativo"
   },
   {
    "k": "1bac/mxer",
@@ -2193,12 +2411,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Minerais, rochas e tectónica"
-  },
-  {
-   "k": "2bac/xeo",
-   "a": 1,
-   "t": 0,
-   "titulo": "Poboación, espazo rural e industria"
   },
   {
    "k": "3eso/ef",
@@ -2453,12 +2665,6 @@
    "titulo": "Arte moderna"
   },
   {
-   "k": "1bac/filo",
-   "a": 0,
-   "t": 1,
-   "titulo": "Coñecemento e verdade"
-  },
-  {
    "k": "2bac/fis",
    "a": 1,
    "t": 0,
@@ -2495,18 +2701,6 @@
    "titulo": "Renacemento, Barroco e século XIX"
   },
   {
-   "k": "1bac/lcl1",
-   "a": 0,
-   "t": 1,
-   "titulo": "Morfología"
-  },
-  {
-   "k": "2bac/hfil",
-   "a": 1,
-   "t": 0,
-   "titulo": "Descartes, Hume e Kant"
-  },
-  {
    "k": "1bac/lpm",
    "a": 0,
    "t": 1,
@@ -2535,12 +2729,6 @@
    "a": 0,
    "t": 1,
    "titulo": "Ecuacións e sistemas"
-  },
-  {
-   "k": "2bac/lcl2",
-   "a": 0,
-   "t": 1,
-   "titulo": "Sintaxis"
   },
   {
    "k": "1bac/mxer",
@@ -2861,12 +3049,6 @@
    "titulo": "Arte contemporánea"
   },
   {
-   "k": "1bac/filo",
-   "a": 1,
-   "t": 0,
-   "titulo": "Metafísica"
-  },
-  {
    "k": "2bac/fis",
    "a": 1,
    "t": 1,
@@ -2903,18 +3085,6 @@
    "titulo": "Vangardas e arte actual"
   },
   {
-   "k": "1bac/lcl1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Oración compuesta"
-  },
-  {
-   "k": "2bac/hfil",
-   "a": 2,
-   "t": 0,
-   "titulo": "Marx, Nietzsche e Ortega"
-  },
-  {
    "k": "1bac/lpm",
    "a": 1,
    "t": 0,
@@ -2943,12 +3113,6 @@
    "a": 1,
    "t": 0,
    "titulo": "Funcións"
-  },
-  {
-   "k": "2bac/lcl2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Novela española del siglo XX"
   },
   {
    "k": "1bac/mxer",
@@ -3137,12 +3301,6 @@
    "titulo": "Expresión"
   },
   {
-   "k": "1bac/filo",
-   "a": 1,
-   "t": 1,
-   "titulo": "O ser humano"
-  },
-  {
    "k": "2bac/fis",
    "a": 2,
    "t": 0,
@@ -3167,12 +3325,6 @@
    "titulo": "Tradución"
   },
   {
-   "k": "1bac/lcl1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Literatura medieval y renacentista"
-  },
-  {
    "k": "1bac/lpm",
    "a": 2,
    "t": 0,
@@ -3183,12 +3335,6 @@
    "a": 1,
    "t": 1,
    "titulo": "Límites e continuidade"
-  },
-  {
-   "k": "2bac/lcl2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Poesía y teatro del siglo XX y actuales"
   },
   {
    "k": "1bac/te1",
@@ -3317,12 +3463,6 @@
    "titulo": "Medio natural"
   },
   {
-   "k": "1bac/filo",
-   "a": 2,
-   "t": 0,
-   "titulo": "Ética"
-  },
-  {
    "k": "2bac/fis",
    "a": 2,
    "t": 1,
@@ -3339,12 +3479,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Historia e cultura de Roma"
-  },
-  {
-   "k": "1bac/lcl1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Barroco"
   },
   {
    "k": "1bac/macs1",
@@ -3443,12 +3577,6 @@
    "titulo": "Xeometría analítica"
   },
   {
-   "k": "1bac/filo",
-   "a": 2,
-   "t": 1,
-   "titulo": "Política e sociedade"
-  },
-  {
    "k": "1bac/gre1",
    "a": 2,
    "t": 1,
@@ -3459,12 +3587,6 @@
    "a": 2,
    "t": 1,
    "titulo": "Etimoloxía"
-  },
-  {
-   "k": "1bac/lcl1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Siglos XVIII y XIX"
   },
   {
    "k": "1bac/macs1",

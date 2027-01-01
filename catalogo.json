@@ -1117,6 +1117,69 @@
     "ad-esq": "Esqueleto: azucre e fosfato"
    },
    "arquivo": "extra4.js"
+  },
+  "unidade": {
+   "descricion": "Circunferencia goniométrica con dez ángulos",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ug-0": "0º",
+    "ug-30": "30º",
+    "ug-45": "45º",
+    "ug-60": "60º",
+    "ug-90": "90º",
+    "ug-120": "120º",
+    "ug-180": "180º",
+    "ug-225": "225º",
+    "ug-270": "270º",
+    "ug-330": "330º"
+   },
+   "arquivo": "extra5.js"
+  },
+  "curva": {
+   "descricion": "Gráfica dunha función con máximo, mínimo, inflexión e cortes",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "cv-max": "Máximo",
+    "cv-min": "Mínimo",
+    "cv-inf": "Inflexión",
+    "cv-cero": "Corte co eixe X"
+   },
+   "arquivo": "extra5.js"
+  },
+  "entalpia": {
+   "descricion": "Diagrama entálpico dunha reacción",
+   "opcions": "o.endo (endotérmica), o.hl, o.lbl",
+   "ids": {
+    "et-reac": "Reactivos",
+    "et-prod": "Produtos",
+    "et-act": "Enerxía de activación",
+    "et-dh": "ΔH",
+    "et-compl": "Complexo activado"
+   },
+   "arquivo": "extra5.js"
+  },
+  "caverna": {
+   "descricion": "Mito da caverna de Platón",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "pc-pris": "Prisioneiros",
+    "pc-sombras": "Sombras",
+    "pc-lume": "Lume",
+    "pc-obx": "Obxectos",
+    "pc-saida": "Saída",
+    "pc-sol": "Sol"
+   },
+   "arquivo": "extra5.js"
+  },
+  "normal": {
+   "descricion": "Campá de Gauss con zonas de 1σ e 2σ",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "gn-1": "μ ± σ",
+    "gn-2": "Entre σ e 2σ",
+    "gn-3": "Máis alá de 2σ"
+   },
+   "arquivo": "extra5.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
