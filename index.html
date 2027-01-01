@@ -484,6 +484,7 @@ h1,h2{font-family:Lexend,sans-serif;font-weight:800;letter-spacing:-.01em}
 <script src="xeo.js"></script>
 <script src="figq.js"></script>
 <script src="extra.js"></script>
+<script src="extra2.js"></script>
 <script src="chuletas2.js"></script>
 <script src="aula.js"></script>
 <script>
@@ -633,7 +634,9 @@ function drawSubject(){const k=CUR.key,c=COURSES.find(x=>x.id===CUR.c),tp=TOP[k]
  h+=`<span class="legend" style="flex-basis:100%">${c.bac?t('bacExtra'):t('noExtra')}</span>`;$('fin').innerHTML=h}
 function examFrom(e){const b=e.target.closest('button[data-kind]');if(!b)return;ac();const a=+b.dataset.a,kind=b.dataset.kind;
  EX={key:CUR.key,a,kind,pool:pickPool(a)};startStudy()}
-function pickPool(a){const pool=a<0?BANK[CUR.key].flat():BANK[CUR.key][a];const V_=['hot','ord','rel','mix','cls'],vis=shuffle(pool.filter(o=>V_.includes(o.ty))).slice(0,6);return shuffle(vis.concat(shuffle(pool.filter(o=>!V_.includes(o.ty))).slice(0,8-vis.length)))}
+// 8 preguntas repartidas entre os temas da avaliación, e como moito 6 visuais
+function pickPool(a){const pool=shuffle(a<0?BANK[CUR.key].flat():BANK[CUR.key][a]),g={},out=[];let vis=0;pool.forEach(o=>{const k=o.a+'|'+(o.t||0);(g[k]=g[k]||[]).push(o)});
+ const ks=shuffle(Object.keys(g));while(out.length<8&&ks.some(k=>g[k].length))for(const k of ks){if(out.length>=8)break;const L=g[k];if(!L.length)continue;let i=vis>=6?L.findIndex(o=>!VIS.includes(o.ty)):0;if(i<0)i=0;const o=L.splice(i,1)[0];if(VIS.includes(o.ty))vis++;out.push(o)}return shuffle(out)}
 $('avals').addEventListener('click',examFrom);$('fin').addEventListener('click',examFrom);
 let EX=null;
 function show(id){closeV();document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));document.body.classList.toggle('playing',id==='game');if(id==='menu')menuLoop()}

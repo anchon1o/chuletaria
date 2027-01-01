@@ -884,6 +884,95 @@
     "mq-cupula": "Cúpula",
     "mq-mihrab": "Mihrab"
    }
+  },
+  "circuito": {
+   "descricion": "Símbolos eléctricos: 8 tarxetas (pila, lámpada, interruptor, resistencia, motor, amperímetro, voltímetro, fusible)",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ci-pila": "Pila",
+    "ci-lamp": "Lámpada",
+    "ci-int": "Interruptor",
+    "ci-res": "Resistencia",
+    "ci-mot": "Motor",
+    "ci-amp": "Amperímetro",
+    "ci-vol": "Voltímetro",
+    "ci-fus": "Fusible"
+   },
+   "arquivo": "extra2.js"
+  },
+  "gotico": {
+   "descricion": "Fachada dunha catedral gótica: rosetón, arco oxival, arcobotantes, contrafortes, pináculos, vidreiras",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "go-roseton": "Rosetón",
+    "go-arco": "Arco oxival",
+    "go-arbo": "Arcobotante",
+    "go-contra": "Contraforte",
+    "go-pinaculo": "Pináculo",
+    "go-vidr": "Vidreira"
+   },
+   "arquivo": "extra2.js"
+  },
+  "romanico": {
+   "descricion": "Igrexa románica: arco de medio punto, tímpano, torre, xanelas, muro",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "rm-arco": "Arco de medio punto",
+    "rm-tim": "Tímpano",
+    "rm-torre": "Torre",
+    "rm-fies": "Xanela pequena",
+    "rm-muro": "Muro groso"
+   },
+   "arquivo": "extra2.js"
+  },
+  "pitagoras": {
+   "descricion": "Triángulo rectángulo con etiquetas: o.v=[cateto vertical, cateto horizontal, hipotenusa]; o.nov:1 sen etiquetas",
+   "opcions": "o.hl, o.v, o.nov",
+   "ids": {
+    "pi-hip": "Hipotenusa",
+    "pi-ca": "Cateto",
+    "pi-cb": "Cateto",
+    "pi-rec": "Ángulo recto"
+   },
+   "arquivo": "extra2.js"
+  },
+  "funcions": {
+   "descricion": "Gráficas: crecente, decrecente, constante, parábola",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "fu-cre": "Crecente",
+    "fu-dec": "Decrecente",
+    "fu-con": "Constante",
+    "fu-par": "Parábola"
+   },
+   "arquivo": "extra2.js"
+  },
+  "orquestra": {
+   "descricion": "Orquestra en semicírculo por seccións: corda, madeira, metal, percusión, director",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "or-corda": "Corda",
+    "or-madeira": "Vento-madeira",
+    "or-metal": "Vento-metal",
+    "or-perc": "Percusión",
+    "or-dir": "Director/a"
+   },
+   "arquivo": "extra2.js"
+  },
+  "rosa": {
+   "descricion": "Rosa dos ventos con 8 rumbos (ro-n, ro-ne, ro-e…)",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ro-n": "Norte",
+    "ro-s": "Sur",
+    "ro-e": "Leste",
+    "ro-o": "Oeste",
+    "ro-ne": "Nordés",
+    "ro-so": "Suroeste",
+    "ro-se": "Sueste",
+    "ro-no": "Noroeste"
+   },
+   "arquivo": "extra2.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
