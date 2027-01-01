@@ -1471,6 +1471,44 @@
     "cn-pub": "Pube: a metade (4)",
     "cn-xeo": "Xeonllos (6 cabezas)"
    }
+  },
+  "corazon": {
+   "descricion": "corazon: Aurícula dereita, Ventrículo dereito, Aurícula esquerda, Ventrículo esquerdo",
+   "ids": {
+    "hc-ad": "Aurícula dereita",
+    "hc-vd": "Ventrículo dereito",
+    "hc-ae": "Aurícula esquerda",
+    "hc-ve": "Ventrículo esquerdo"
+   }
+  },
+  "cerebro": {
+   "descricion": "cerebro: Lóbulo frontal, Lóbulo parietal, Lóbulo temporal, Lóbulo occipital",
+   "ids": {
+    "cb-fro": "Lóbulo frontal",
+    "cb-par": "Lóbulo parietal",
+    "cb-tem": "Lóbulo temporal",
+    "cb-occ": "Lóbulo occipital",
+    "cb-cer": "Cerebelo"
+   }
+  },
+  "redeneu": {
+   "descricion": "redeneu: Capa de entrada, Capa oculta, Capa de saída",
+   "ids": {
+    "rn-ent": "Capa de entrada",
+    "rn-oc": "Capa oculta",
+    "rn-sai": "Capa de saída"
+   }
+  },
+  "domus": {
+   "descricion": "domus: Entrada (vestibulum), Atrio, Impluvium, Cubiculum (cuarto)",
+   "ids": {
+    "do-ves": "Entrada (vestibulum)",
+    "do-atr": "Atrio",
+    "do-imp": "Impluvium",
+    "do-cub": "Cubiculum (cuarto)",
+    "do-tri": "Triclinio (comedor)",
+    "do-per": "Peristilo"
+   }
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"

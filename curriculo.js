@@ -113,6 +113,28 @@ const COURSES=[
 
 // Temas por avaliación [1ª, 2ª, 3ª]
 const TOP={
+// Optativas: D. 156/2022 (ESO), O. 13/02/2023, O. 09/08/2023
+"3eso/ccla":[["Grecia e Roma: espazo e historia"],["Sociedade e vida cotiá","Mitoloxía"],["Linguas e literatura","Arte e urbanismo"]],
+"4eso/ccla":[["Grecia e Roma: espazo e historia"],["Sociedade e vida cotiá","Mitoloxía"],["Linguas e literatura","Arte e urbanismo"]],
+"3eso/edix":[["Dispositivos e sistemas operativos"],["Contidos dixitais"],["Pensamento computacional","Ética e seguridade dixital"]],
+"3eso/orat":[["Retórica e persuasión"],["Estrutura e argumentos"],["Voz, corpo e emoción","O debate"]],
+"4eso/orat":[["Retórica e persuasión"],["Estrutura e argumentos"],["Voz, corpo e emoción","O debate"]],
+"3eso/le2":[["Parler au présent"],["Raconter au passé"],["Projets et ville"]],
+"3eso/cfin":[["Diñeiro e transaccións"],["Planificación e orzamento"],["Banca, riscos e rendemento","Educación para o consumo"]],
+"4eso/filo":[["A filosofía"],["A persoa e a socialización","Coñecemento e verdade"],["Realidade, liberdade e creatividade"]],
+"4eso/iasoc":[["Que é a intelixencia artificial"],["Fundamentos da IA"],["Impacto e tecnoloxías"]],
+"1bac/anat":[["Organización do corpo","Dixestivo e metabolismo"],["Circulatorio e respiratorio","Coordinación e regulación"],["Aparello locomotor e movemento"]],
+"1bac/antr":[["A antropoloxía como saber"],["Antropoloxía física"],["Antropoloxía sociocultural"]],
+"1bac/ccie":[["O Universo, a Terra e a vida"],["Saúde e biomedicina"],["Materiais, tecnoloxía e ambiente"]],
+"1bac/le21":[["Raconter au passé"],["Futur et hypothèses"],["Opinion et société"]],
+"1bac/litg":[["Narrativa"],["Poesía"],["Teatro, ensaio e outras artes"]],
+"1bac/tic1":[["Información e datos"],["Programación"],["Audiovisual e seguridade"]],
+"1bac/tint":[["Programación para a IA"],["Visión artificial"],["Linguaxe natural e aprendizaxe automática"]],
+"2bac/mest":[["Probabilidade e cadeas de Markov"],["Mostraxe e inferencia"],["Programación lineal e métodos numéricos"]],
+"2bac/psi":[["A psicoloxía e o cerebro"],["Procesos cognitivos"],["Personalidade e psicoloxía social"]],
+"2bac/le22":[["Grammaire avancée"],["Argumenter"],["Comprendre et rédiger"]],
+"2bac/tic2":[["Web: HTML e CSS"],["Obxectos e Git"],["Multimedia e ciberseguridade"]],
+"2bac/xhag":[["Xeografía de Galicia"],["Raíces e Idade Media"],["Do Antigo Réxime a hoxe"]],
 "1eso/bx":[["O universo e o sistema solar","A Terra: atmosfera, hidrosfera e xeosfera","Minerais e rochas"],["A célula","Os seres vivos e a súa clasificación","Microorganismos e fungos"],["As plantas","Animais vertebrados e invertebrados","Ecosistemas"]],
 "1eso/ef":[["Condición física e saúde","Quecemento"],["Xogos e deportes colectivos","Habilidades motrices"],["Expresión corporal","Actividades no medio natural"]],
 "1eso/epva":[["Elementos visuais: punto, liña e plano","A cor"],["Trazados xeométricos","Textura e composición"],["Comunicación visual","Linguaxe audiovisual e cómic"]],
