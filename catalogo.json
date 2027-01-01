@@ -1068,6 +1068,55 @@
     "cu-prisma": "Prisma"
    },
    "arquivo": "extra3.js"
+  },
+  "estratos": {
+   "descricion": "Corte xeolóxico con estratos, fósiles (trilobites, amonites), falla e dique",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "es-1": "Estrato máis antigo",
+    "es-2": "Estrato con trilobites",
+    "es-3": "Estrato con amonites",
+    "es-4": "Estrato máis moderno",
+    "es-falla": "Falla",
+    "es-dique": "Dique de magma"
+   },
+   "arquivo": "extra4.js"
+  },
+  "carbono": {
+   "descricion": "Moléculas orgánicas: metano, etano, eteno, etino, etanol, ácido etanoico",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "cb-metano": "Metano",
+    "cb-etano": "Etano",
+    "cb-eteno": "Eteno",
+    "cb-etino": "Etino",
+    "cb-etanol": "Etanol",
+    "cb-acido": "Ácido etanoico"
+   },
+   "arquivo": "extra4.js"
+  },
+  "forzas": {
+   "descricion": "Caixa con forzas: peso, normal, forza aplicada, rozamento",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "fz-peso": "Peso",
+    "fz-normal": "Normal",
+    "fz-forza": "Forza aplicada",
+    "fz-roz": "Rozamento"
+   },
+   "arquivo": "extra4.js"
+  },
+  "adn": {
+   "descricion": "Fragmento de ADN con bases; o.seq secuencia, o.q posición oculta",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ad-a": "Adenina",
+    "ad-t": "Timina",
+    "ad-c": "Citosina",
+    "ad-g": "Guanina",
+    "ad-esq": "Esqueleto: azucre e fosfato"
+   },
+   "arquivo": "extra4.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
