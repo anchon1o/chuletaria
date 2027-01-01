@@ -1180,6 +1180,85 @@
     "gn-3": "Máis alá de 2σ"
    },
    "arquivo": "extra5.js"
+  },
+  "mercado": {
+   "descricion": "Oferta e demanda: curvas, equilibrio, excedente e escaseza",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "mk-of": "Oferta",
+    "mk-de": "Demanda",
+    "mk-eq": "Equilibrio",
+    "mk-ex": "Excedente",
+    "mk-es": "Escaseza"
+   },
+   "arquivo": "extra6.js"
+  },
+  "escalaph": {
+   "descricion": "Escala de pH con cinco produtos da casa",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "pq-1": "Limón",
+    "pq-2": "Vinagre",
+    "pq-3": "Auga pura",
+    "pq-4": "Bicarbonato",
+    "pq-5": "Lixivia"
+   },
+   "arquivo": "extra6.js"
+  },
+  "ordes": {
+   "descricion": "Ordes gregas: dórica, xónica e corintia",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "od-dor": "Dórica",
+    "od-xon": "Xónica",
+    "od-cor": "Corintia"
+   },
+   "arquivo": "extra6.js"
+  },
+  "placas": {
+   "descricion": "Límites de placas: diverxente, subdución, colisión e transformante",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "pl-div": "Diverxente",
+    "pl-sub": "Converxente: subdución",
+    "pl-col": "Converxente: colisión",
+    "pl-tra": "Transformante"
+   },
+   "arquivo": "extra6.js"
+  },
+  "lente": {
+   "descricion": "Lente converxente con raios, focos e imaxe",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "lt-obx": "Obxecto",
+    "lt-lente": "Lente converxente",
+    "lt-foco": "Foco",
+    "lt-imaxe": "Imaxe"
+   },
+   "arquivo": "extra6.js"
+  },
+  "fago": {
+   "descricion": "Bacteriófago sobre unha bacteria",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "vi-cap": "Cápsida",
+    "vi-adn": "ADN",
+    "vi-cola": "Cola",
+    "vi-fib": "Fibras",
+    "vi-bac": "Bacteria"
+   },
+   "arquivo": "extra6.js"
+  },
+  "pila": {
+   "descricion": "Pila Daniell: ánodo, cátodo, ponte salina e fío",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "pd-an": "Ánodo (Zn)",
+    "pd-ca": "Cátodo (Cu)",
+    "pd-po": "Ponte salina",
+    "pd-fio": "Fío: electróns"
+   },
+   "arquivo": "extra6.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"

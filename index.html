@@ -196,7 +196,7 @@ h1,h2{font-family:Lexend,sans-serif;margin:0;line-height:1.05}
     <button class="ib" id="quit" aria-label="Menú"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <span class="clock" id="clock">2:30</span>
     <span id="xiz"><svg viewBox="0 0 34 26" width="34" height="26"><path class="on" d="M5 15q3-8 6 0t6 0t6 0t6 0"/><path class="off" d="M17 6v8M17 19.5v.2"/></svg></span>
-    <div class="sus"><svg viewBox="0 0 24 24"><path d="M2 12s4-6.5 10-6.5S22 12 22 12s-4 6.5-10 6.5S2 12 2 12z" fill="#fff" stroke="#24324a" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="#e76f51"/></svg><div class="bar"><i id="susBar"></i></div></div>
+    <div class="sus"><svg viewBox="0 0 24 24"><path d="M2 12s4-6.5 10-6.5S22 12 22 12s-4 6.5-10 6.5S2 12 2 12z" fill="#fff" stroke="#24324a" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="#e76f51"/></svg><div class="bar"><i id="susBar"></i></div><div class="avis" id="avis"></div></div>
     <span class="sp"></span>
     <button class="dbtn" id="delivB" data-t="deliver"></button>
     <button class="dbtn ff" id="ffB" hidden><svg viewBox="0 0 24 24"><path d="M4 6l8 6-8 6zM12 6l8 6-8 6z"/></svg><span data-t="finish"></span></button>
@@ -488,6 +488,7 @@ h1,h2{font-family:Lexend,sans-serif;font-weight:800;letter-spacing:-.01em}
 <script src="extra3.js"></script>
 <script src="extra4.js"></script>
 <script src="extra5.js"></script>
+<script src="extra6.js"></script>
 <script src="chuletas2.js"></script>
 <script src="aula.js"></script>
 <script>
@@ -500,7 +501,7 @@ gl:{tag:"Axuda a copiar… e acabarás aprendendo.",choose:"Escolle materia",sam
  ctrlP:"Móbil ou tableta (en vertical ou horizontal): <b>dedo esquerdo</b> no ollo = mirar ao profe · <b>dedo dereito</b> na man = pasar. Escoita o xiz: se para, coidado!",
  before:"Antes do exame",studyHint:"Le os apuntamentos. Na chuleta só caben 3: escolle ben.",toExam:"Ao exame!",
  exam:"Exame",chu:"Chuleta",book:"Libro",look:"Ollar",pass:"Pasar",sus:"Sospeita",ask:"Psst! A {n}!",thanks:"Grazas!",bah:"Bah…",page:"Páx.",
- noAns:"Primeiro marca ti a resposta",caught:"Ei, ti!",endOk:"Fin do exame",endKo:"Expulsión!",grade:"A túa nota",helped:"Axudas boas",mem:"De memoria",
+ noAns:"Primeiro marca ti a resposta",caught:"Ei, ti!",avis:["Primeiro aviso. Xa te ten fichado","Segundo aviso: quedou coa túa chuleta","Segundo aviso. Ao próximo, fóra"],endOk:"Fin do exame",endKo:"Expulsión!",grade:"A túa nota",helped:"Axudas boas",mem:"De memoria",
  correct:"Correcta",yours:"Ti",none:"sen responder",again:"Outra vez",menu:"Menú",rotate:"Xira o dispositivo para xogar",empty:"Non levas chuleta…",
  bio:"Bioloxía e Xeoloxía",fq:"Física e Química",xh:"Xeografía e Historia"},
 es:{tag:"Ayuda a copiar… y acabarás aprendiendo.",choose:"Elige asignatura",sample:"Banco de muestra: 3 asignaturas de ESO, 8 preguntas cada una.",
@@ -509,7 +510,7 @@ es:{tag:"Ayuda a copiar… y acabarás aprendiendo.",choose:"Elige asignatura",s
  ctrlP:"Móvil o tableta (en vertical u horizontal): <b>dedo izquierdo</b> en el ojo = mirar al profe · <b>dedo derecho</b> en la mano = pasar. Escucha la tiza: si para, ¡cuidado!",
  before:"Antes del examen",studyHint:"Lee los apuntes. En la chuleta solo caben 3: elige bien.",toExam:"¡Al examen!",
  exam:"Examen",chu:"Chuleta",book:"Libro",look:"Mirar",pass:"Pasar",sus:"Sospecha",ask:"¡Psst! ¡La {n}!",thanks:"¡Gracias!",bah:"Bah…",page:"Pág.",
- noAns:"Primero marca tú la respuesta",caught:"¡Eh, tú!",endOk:"Fin del examen",endKo:"¡Expulsión!",grade:"Tu nota",helped:"Ayudas buenas",mem:"De memoria",
+ noAns:"Primero marca tú la respuesta",caught:"¡Eh, tú!",avis:["Primer aviso. Ya te tiene fichado","Segundo aviso: se ha quedado tu chuleta","Segundo aviso. Al próximo, fuera"],endOk:"Fin del examen",endKo:"¡Expulsión!",grade:"Tu nota",helped:"Ayudas buenas",mem:"De memoria",
  correct:"Correcta",yours:"Tú",none:"sin responder",again:"Otra vez",menu:"Menú",rotate:"Gira el dispositivo para jugar",empty:"No llevas chuleta…",
  bio:"Biología y Geología",fq:"Física y Química",xh:"Geografía e Historia"},
 ca:{tag:"Ajuda a copiar… i acabaràs aprenent.",choose:"Tria assignatura",sample:"Banc de mostra: 3 assignatures d'ESO, 8 preguntes cadascuna.",
@@ -518,7 +519,7 @@ ca:{tag:"Ajuda a copiar… i acabaràs aprenent.",choose:"Tria assignatura",samp
  ctrlP:"Mòbil o tauleta (en vertical o horitzontal): <b>dit esquerre</b> a l'ull = mirar el profe · <b>dit dret</b> a la mà = passar. Escolta el guix: si para, compte!",
  before:"Abans de l'examen",studyHint:"Llegeix els apunts. A la xuleta només n'hi caben 3: tria bé.",toExam:"A l'examen!",
  exam:"Examen",chu:"Xuleta",book:"Llibre",look:"Mirar",pass:"Passar",sus:"Sospita",ask:"Psst! La {n}!",thanks:"Gràcies!",bah:"Bah…",page:"Pàg.",
- noAns:"Primer marca tu la resposta",caught:"Ei, tu!",endOk:"Fi de l'examen",endKo:"Expulsió!",grade:"La teva nota",helped:"Ajudes bones",mem:"De memòria",
+ noAns:"Primer marca tu la resposta",caught:"Ei, tu!",avis:["Primer avís. Ja et té clissat","Segon avís: s'ha quedat la teva xuleta","Segon avís. Al pròxim, fora"],endOk:"Fi de l'examen",endKo:"Expulsió!",grade:"La teva nota",helped:"Ajudes bones",mem:"De memòria",
  correct:"Correcta",yours:"Tu",none:"sense respondre",again:"Una altra",menu:"Menú",rotate:"Gira el dispositiu per jugar",empty:"No portes xuleta…",
  bio:"Biologia i Geologia",fq:"Física i Química",xh:"Geografia i Història"},
 eu:{tag:"Lagundu kopiatzen… eta ikasten bukatuko duzu.",choose:"Aukeratu ikasgaia",sample:"Lagin-bankua: DBHko 3 ikasgai, 8 galdera bakoitzak.",
@@ -527,7 +528,7 @@ eu:{tag:"Lagundu kopiatzen… eta ikasten bukatuko duzu.",choose:"Aukeratu ikasg
  ctrlP:"Mugikorra edo tableta (bertikalean edo horizontalean): <b>ezkerreko hatza</b> begian = irakasleari begiratu · <b>eskuineko hatza</b> eskuan = pasatu. Entzun klariona: gelditzen bada, kontuz!",
  before:"Azterketa aurretik",studyHint:"Irakurri apunteak. Txuletan 3 bakarrik sartzen dira: ondo aukeratu.",toExam:"Azterketara!",
  exam:"Azterketa",chu:"Txuleta",book:"Liburua",look:"Begiratu",pass:"Pasatu",sus:"Susmoa",ask:"Psst! {n}. galdera!",thanks:"Eskerrik asko!",bah:"Bah…",page:"Or.",
- noAns:"Lehenik markatu zuk erantzuna",caught:"Aizu, zu!",endOk:"Azterketaren amaiera",endKo:"Kanporatua!",grade:"Zure nota",helped:"Laguntza onak",mem:"Buruz",
+ noAns:"Lehenik markatu zuk erantzuna",caught:"Aizu, zu!",avis:["Lehen abisua. Begiz jota zaude","Bigarren abisua: zure txuleta kendu dizu","Bigarren abisua. Hurrengoan, kanpora"],endOk:"Azterketaren amaiera",endKo:"Kanporatua!",grade:"Zure nota",helped:"Laguntza onak",mem:"Buruz",
  correct:"Zuzena",yours:"Zuk",none:"erantzun gabe",again:"Berriro",menu:"Menua",rotate:"Biratu gailua jolasteko",empty:"Ez daukazu txuletarik…",
  bio:"Biologia eta Geologia",fq:"Fisika eta Kimika",xh:"Geografia eta Historia"}};
 
@@ -723,8 +724,8 @@ function startGame(){const qs=EX.pool;
  $('ffB').hidden=true;S={on:true,order:shuffle(qs.map((_,i)=>i)),opt:qs.map(o=>o.ty==='vf'?['v','f']:VIS.includes(o.ty)?[]:shuffle([1,2,3,4])),shuf:qs.map(o=>o.ty==='ord'||o.ty==='rel'?shuffle(QL(o)[1].map((_,i)=>i)):o.ty==='cls'?shuffle(QL(o)[2].map((_,i)=>i)):null),relSel:null,ans:qs.map(()=>null),cur:0,tab:'exam',page:0,flip:0,
   time:DUR,sus:0,eyes:false,passP:0,req:null,cool:4,log:[],asked:CH.map(()=>new Set()),mateChu:CH.map(()=>null),
   chu:chuPick==null?null:EX.pages[chuPick],delivered:false,
-  tch:{st:'board',t:5,fake:false},chalk:0,over:false,warned:false,snap:0,snapCd:0,streak:0,best:0,hb:0,hot:false};$('ped').className='';$('ped')._i=null;$('msg').className='';
- CH.forEach((_,i)=>setMate(i,'idle'));hideOvl();$('delivB').hidden=false;renderTabs();renderSheet();show('game');AU.title(sname(CUR.sub));AU.layout();last=performance.now();requestAnimationFrame(loop)}
+  tch:{st:'board',t:5,fake:false},chalk:0,over:false,warned:false,snap:0,snapCd:0,streak:0,best:0,hb:0,hot:false,av:0,alert:0,seenT:0};$('ped').className='';$('ped')._i=null;$('msg').className='';
+ CH.forEach((_,i)=>setMate(i,'idle'));hideOvl();drawAv();$('delivB').hidden=false;renderTabs();renderSheet();show('game');AU.title(sname(CUR.sub));AU.layout();last=performance.now();requestAnimationFrame(loop)}
 function q(i){return QL(EX.pool[i])}
 function renderTabs(){$('tabs').innerHTML=['exam','chu','book'].map(k=>`<button data-tab="${k}" class="${S.tab===k?'on':''} ${k!=='exam'?'risk':''}">${t(k)}</button>`).join('')}
 function setTab(k){if(S.tab===k&&k!=='exam')k='exam';S.tab=k;if(k!=='exam'&&S.req)S.req.help=true;if(k!=='exam')sfx.paper();S.passP=0;renderTabs();renderSheet()}
@@ -812,17 +813,28 @@ function pollPad(){const gp=navigator.getGamepads?[...navigator.getGamepads()].f
  else [0,1,2,3,4,5,14,15].forEach(edge)}
 
 // ---------- profe ----------
-function teacher(dt){const T_=S.tch,prog=1-S.time/DUR,lv=Math.min(1,S.sus/100);T_.t-=dt;
+// avisos: cada vez que te pilla sobe o mínimo de sospeita (25, 50), vén onda ti e durante un bo anaco non che quita ollo; ao terceiro, fóra
+const AV_MIN=25,AV_MAX=3;
+function pillado(){S.av++;S.seenT=0;S.alert=14;S.streak=0;S.passP=0;S.hot=false;inp.tPass=inp.kPass=false;S.sus=Math.max(S.sus,S.av*AV_MIN+18);sfx.bad();vib([60,40,90]);drawAv();
+ let m=0;if(S.av>=2){m=2;if(S.chu){S.chu=null;S.chuGiven=true;m=1}}
+ if(S.tab!=='exam'){S.tab='exam';renderTabs();renderSheet()}
+ if(S.av>=AV_MAX){S.sus=100;msg(t('caught'),'','bad');return}
+ msg(t('caught'),T[lang].avis[m],'bad');
+ if(S.tch.st!=='near'){S.tch.st='near';S.tch.t=rnd(2.5,3.5);sfx.steps()}
+ if(!S.eyes&&S.snapCd<=0){S.snap=1;S.snapCd=6;S.eyes=true}
+ CH.forEach((_,i)=>{if(i>1&&!(S.req&&S.req.who===i)){AU.mate(i,'scared');setTimeout(()=>S.on&&!(S.req&&S.req.who===i)&&AU.mate(i,'idle'),1500)}})}
+function drawAv(){$('avis').innerHTML=[1,2,3].map(i=>`<i class="${i<=S.av?'on':''}"></i>`).join('')}
+function teacher(dt){const T_=S.tch,prog=1-S.time/DUR,al=S.alert>0?1:0,lv=Math.min(1,S.sus/100+al*.25);T_.t-=dt;S.alert-=dt;
  if(T_.st==='board'||T_.st==='peek'){S.chalk-=dt;if(S.chalk<=0){sfx.chalk();S.chalk=rnd(.07,.2)}}
  // de reollo: sen deixar de escribir (a tiza segue soando); máis canto máis sospeita
- if(T_.st==='board'&&T_.t>1&&Math.random()<dt*(.03+lv*.45)){T_.st='peek';T_.rest=T_.t;T_.t=rnd(.9,1.5)-lv*.2;return}
+ if(T_.st==='board'&&T_.t>1&&Math.random()<dt*(.06+lv*.5)){T_.st='peek';T_.rest=T_.t;T_.t=rnd(.9,1.5)-lv*.2;return}
  if(T_.t>0)return;
  if(T_.st==='peek'){T_.st='board';T_.t=Math.max(.8,T_.rest||2)}
- else if(T_.st==='board'){T_.st='turn';T_.fake=Math.random()<.15+lv*.15;T_.t=Math.max(.45,rnd(.85,1.15)-prog*.25-lv*.3);if(Math.random()<.55)sfx.ehem()}
+ else if(T_.st==='board'){T_.st='turn';T_.fake=Math.random()<.15+lv*.1;T_.t=Math.max(.68,rnd(.9,1.2)-prog*.2-lv*.25);if(Math.random()<.55)sfx.ehem()}
  else if(T_.st==='turn'){if(T_.fake){T_.st='board';T_.t=rnd(3,5)-lv*1.5}else{T_.st='watch';T_.t=rnd(1.5,2.8)+lv*2.5}}
- else if(T_.st==='watch'){if(lv>.4&&Math.random()<lv){T_.st='near';T_.t=rnd(3,5)+lv*2;sfx.steps()}else{T_.st='back';T_.t=.35}}
+ else if(T_.st==='watch'){if(lv>.3&&Math.random()<lv){T_.st='near';T_.t=rnd(3,5)+lv*2;sfx.steps()}else{T_.st='back';T_.t=.35}}
  else if(T_.st==='near'){T_.st='back';T_.t=.6}
- else{T_.st='board';T_.t=Math.max(1.5,rnd(4,8.5)-prog*2-lv*3)}}
+ else{T_.st='board';T_.t=Math.max(1.8,rnd(3.6,7.4)-prog*1.6-lv*3)}}
 
 // ---------- pedidos ----------
 function newRequest(){const opts=[];CH.forEach((_,w)=>{const mc=S.mateChu[w];S.order.forEach((qi,n)=>{const o=EX.pool[qi];if(S.asked[w].has(n))return;if(mc&&mc.a===o.a&&mc.t===(o.t||0))return;opts.push([w,n])})});
@@ -837,7 +849,7 @@ function doPass(){const r=S.req,qi=S.order[r.n],o=EX.pool[qi];
   if(!ok&&!r.doubt&&!S.delivered){r.doubt=true;r.ans=ans;r.t=0;r.pat=24;S.passP=0;S.streak=0;inp.tPass=inp.kPass=false;sfx.grab();setMate(r.who,'doubt',t('sure'),'ask');renderSheet();return}
   S.log.push({who:r.who,qi,ans,ok,mem:!r.help,via:'ans'});setMate(r.who,ok?'happy':'sad',t(ok?'thanks':'bah'))}
  const L=S.log[S.log.length-1];sfx.grab();vib(30);
- if(L.ok){const cl=!S.hot&&S.tch.st!=='turn';S.streak++;S.best=Math.max(S.best,S.streak);if(cl)S.sus=Math.max(0,S.sus-6);sfx.good(S.streak);msg(t(cl?'clean':'close'),S.streak>1?t('streak',S.streak):'',cl?'':'close')}else S.streak=0;
+ if(L.ok){const cl=!S.hot&&S.tch.st!=='turn';S.streak++;S.best=Math.max(S.best,S.streak);if(cl)S.sus=Math.max(S.av*AV_MIN,S.sus-6);sfx.good(S.streak);msg(t(cl?'clean':'close'),S.streak>1?t('streak',S.streak):'',cl?'':'close')}else S.streak=0;
  idleLater(r.who);closeReq()}
 
 // ---------- bucle ----------
@@ -857,14 +869,13 @@ function loop(now){if(!S.on||S.over)return;const dt=Math.min(.05,(now-last)/1000
   if(S.tab==='exam')valid=answered(EX.pool[qi],S.ans[qi]);else if(S.tab==='chu'){valid=!!S.chu;need=1.6}
   if(want&&!valid&&!S.warned){toast('toast',S.tab==='book'?t('bookNoPass'):S.tab==='chu'?t('chuLost'):t('noAns'));S.warned=true}}
  if(!want)S.warned=false;
- if(want&&valid){S.passP+=dt/need;if(S.passP>=1)doPass()}else{S.passP=Math.max(0,S.passP-dt*1.9);if(!S.passP)S.hot=false}
+ if(want&&valid){S.passP+=dt/need;if(S.passP>=1)doPass()}else{S.passP=Math.max(0,S.passP-dt*3.6);if(!S.passP)S.hot=false}
  // sospeita: só te delata a man cando xa asoma (>8 %) ou ter fóra a chuleta ou o libro
  const risky=S.tab!=='exam'||S.passP>.08,f={watch:1,near:1,peek:.55,turn:.12,back:.12,board:0}[S.tch.st],seen=risky&&f===1;
  if(risky&&f>0){S.sus+=f*(S.snap>0?12:32)*dt;if(f>.5)S.hot=true;
-  if(seen&&!S.caughtSaid){sfx.bad();vib([60,40,90]);msg(t('caught'),'','bad');S.caughtSaid=true;S.streak=0;
-   if(!S.eyes&&S.snapCd<=0){S.snap=1;S.snapCd=6;S.eyes=true}
-   CH.forEach((_,i)=>{if(i>1&&!(S.req&&S.req.who===i)){AU.mate(i,'scared');setTimeout(()=>S.on&&!(S.req&&S.req.who===i)&&AU.mate(i,'idle'),1500)}})}}
- else{S.sus=Math.max(0,S.sus-(S.tch.st==='near'?2.5:6)*dt);if(f<1)S.caughtSaid=false}
+  // mirándote de fronte abóndalle un instante; de reollo, case un segundo
+  S.seenT+=dt*(seen?1:f>.5?.3:0);if(S.seenT>.32&&S.snap<=0)pillado()}
+ else{S.seenT=Math.max(0,S.seenT-dt*.5);S.sus=Math.max(S.av*AV_MIN,S.sus-(S.alert>0?1:S.tch.st==='near'?1.5:3.5)*dt)}
  if(S.sus>50){S.hb-=dt;if(S.hb<=0){sfx.heart();S.hb=1.15-S.sus/160}}
  // debuxo
  $('flash').classList.toggle('on',seen&&!S.eyes);$('game').classList.toggle('up',S.eyes);$('game').classList.toggle('snap',S.snap>.7);

@@ -347,7 +347,7 @@ B('2bac/lgl2',0,1,[
  {c:'Planificación de corpus ou de status?',g:['Corpus','Status'],i:[['ortografía e dicionario',0],['ensino e Administración en galego',1],['terminoloxía nova',0],['campañas de uso',1]],n:'Corpus = a lingua; status = o uso'},
  {r:'Une persoa e achega',p:[['Ramón Piñeiro','Galaxia e culturalismo'],['Castelao','Sempre en Galiza'],['Álvarez Blázquez','Edicións Castrelos, O Moucho'],['Francisco Fernández del Riego','Día das Letras Galegas']],n:''},
  ['As normas vixentes, da concordia, son de…','2003','1982','1971','1995','RAG e ILG'],
- {c:'Ambiental ou familiar?',g:['Transmisión familiar','Transmisión escolar'],i:[['lingua inicial',0],['neofalantes',1],['avós a netos',0],['contacto na aula',1]],n:''},
+ {c:'Como se transmite a lingua?',g:['Transmisión familiar','Transmisión escolar'],i:[['lingua inicial',0],['neofalantes',1],['avós a netos',0],['contacto na aula',1]],n:''},
  ['O Instituto da Lingua Galega naceu en…','1971','1906','1983','1950','Universidade de Santiago'],
  {v:'«Lingua propia» e «lingua oficial» significan o mesmo.',r:false,n:'Propia: orixinaria do territorio. Oficial: recoñecida por lei'}],
  ['O galego desde 1936 ata hoxe','Franquismo => represión · exilio · Galaxia 1950','Democracia => Constitución 1978 → Estatuto 1981 → Lei 1983','Norma => 1982 · reforma 2003','Situación => máis competencia, menos uso entre a mocidade','Planificación => corpus · status']);

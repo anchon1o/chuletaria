@@ -1983,6 +1983,406 @@
    "titulo": "Siglos XVIII y XIX",
    "data": "2027-01-01T13:46:56.000Z",
    "arquivo": "extra5.js"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 0,
+   "t": 0,
+   "titulo": "A célula",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/bio",
+   "a": 0,
+   "t": 0,
+   "titulo": "Biomoléculas",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 0,
+   "t": 0,
+   "titulo": "A actividade económica",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/edmn",
+   "a": 0,
+   "t": 0,
+   "titulo": "A empresa e o seu contorno",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 0,
+   "t": 0,
+   "titulo": "Campo gravitatorio",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Morfoloxía nominal",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/hart",
+   "a": 0,
+   "t": 0,
+   "titulo": "Arte grega, romana e medieval",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/lat2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Sintaxe e tradución",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Matemática financeira",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/macs2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Matrices e programación linear",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/qui",
+   "a": 0,
+   "t": 0,
+   "titulo": "Estrutura atómica e enlace",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 0,
+   "t": 1,
+   "titulo": "Histoloxía",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/bio",
+   "a": 1,
+   "t": 0,
+   "titulo": "Célula e metabolismo",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 0,
+   "t": 1,
+   "titulo": "O mercado",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/edmn",
+   "a": 1,
+   "t": 0,
+   "titulo": "Modelos de negocio e márketing",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 1,
+   "t": 0,
+   "titulo": "Campos eléctrico e magnético",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Morfoloxía verbal",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/hart",
+   "a": 1,
+   "t": 0,
+   "titulo": "Renacemento, Barroco e século XIX",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/lat2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Literatura latina",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Ecuacións e sistemas",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/macs2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Derivadas e integrais",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/qui",
+   "a": 1,
+   "t": 0,
+   "titulo": "Cinética, equilibrio e ácido-base",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 1,
+   "t": 0,
+   "titulo": "Fisioloxía vexetal",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/bio",
+   "a": 1,
+   "t": 1,
+   "titulo": "Xenética molecular",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 1,
+   "t": 0,
+   "titulo": "Macroeconomía",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/edmn",
+   "a": 2,
+   "t": 0,
+   "titulo": "Finanzas e contabilidade",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 1,
+   "t": 1,
+   "titulo": "Indución",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Sintaxe",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/hart",
+   "a": 2,
+   "t": 0,
+   "titulo": "Vangardas e arte actual",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/lat2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Pervivencia de Roma",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Funcións",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/macs2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Probabilidade e inferencia",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/qui",
+   "a": 2,
+   "t": 0,
+   "titulo": "Redox",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 1,
+   "t": 1,
+   "titulo": "Fisioloxía animal",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/bio",
+   "a": 2,
+   "t": 0,
+   "titulo": "Microbioloxía",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 1,
+   "t": 1,
+   "titulo": "Diñeiro e política monetaria",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 2,
+   "t": 0,
+   "titulo": "Ondas e óptica",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Tradución",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Límites e continuidade",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/qui",
+   "a": 2,
+   "t": 1,
+   "titulo": "Química orgánica",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 2,
+   "t": 0,
+   "titulo": "Estrutura da Terra e tectónica",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/bio",
+   "a": 2,
+   "t": 1,
+   "titulo": "Inmunoloxía",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 2,
+   "t": 0,
+   "titulo": "Comercio internacional",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 2,
+   "t": 1,
+   "titulo": "Física moderna",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Historia e cultura de Roma",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Estatística bidimensional",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 2,
+   "t": 1,
+   "titulo": "Ecosistemas e medio ambiente",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 2,
+   "t": 1,
+   "titulo": "Desequilibrios económicos",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Etimoloxía",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Probabilidade",
+   "data": "2027-01-01T14:28:32.000Z",
+   "arquivo": "extra6.js"
   }
  ],
  "cola": [
@@ -2101,18 +2501,6 @@
    "titulo": "Programa de condición física"
   },
   {
-   "k": "1bac/bxca",
-   "a": 0,
-   "t": 0,
-   "titulo": "A célula"
-  },
-  {
-   "k": "2bac/bio",
-   "a": 0,
-   "t": 0,
-   "titulo": "Biomoléculas"
-  },
-  {
    "k": "1eso/epva",
    "a": 0,
    "t": 0,
@@ -2227,12 +2615,6 @@
    "titulo": "Números naturais e divisibilidade"
   },
   {
-   "k": "1bac/eco",
-   "a": 0,
-   "t": 0,
-   "titulo": "A actividade económica"
-  },
-  {
    "k": "2bac/dtap2",
    "a": 0,
    "t": 0,
@@ -2257,12 +2639,6 @@
    "titulo": "Economía e emprendemento"
   },
   {
-   "k": "2bac/edmn",
-   "a": 0,
-   "t": 0,
-   "titulo": "A empresa e o seu contorno"
-  },
-  {
    "k": "4eso/matb",
    "a": 0,
    "t": 0,
@@ -2279,12 +2655,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Arte antiga e medieval"
-  },
-  {
-   "k": "2bac/fis",
-   "a": 0,
-   "t": 0,
-   "titulo": "Campo gravitatorio"
   },
   {
    "k": "4eso/tec",
@@ -2305,18 +2675,6 @@
    "titulo": "Sintaxe e tradución"
   },
   {
-   "k": "1bac/lat1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Morfoloxía nominal"
-  },
-  {
-   "k": "2bac/hart",
-   "a": 0,
-   "t": 0,
-   "titulo": "Arte grega, romana e medieval"
-  },
-  {
    "k": "1bac/lpm",
    "a": 0,
    "t": 0,
@@ -2333,18 +2691,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Literatura antiga e medieval"
-  },
-  {
-   "k": "2bac/lat2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Sintaxe e tradución"
-  },
-  {
-   "k": "1bac/macs1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Matemática financeira"
   },
   {
    "k": "1bac/mxer",
@@ -2365,12 +2711,6 @@
    "titulo": "Proceso creativo"
   },
   {
-   "k": "2bac/macs2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Matrices e programación linear"
-  },
-  {
    "k": "1bac/te1",
    "a": 0,
    "t": 0,
@@ -2387,12 +2727,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Linguaxe tridimensional"
-  },
-  {
-   "k": "2bac/qui",
-   "a": 0,
-   "t": 0,
-   "titulo": "Estrutura atómica e enlace"
   },
   {
    "k": "2bac/te2",
@@ -2483,18 +2817,6 @@
    "a": 0,
    "t": 1,
    "titulo": "Saúde e postura"
-  },
-  {
-   "k": "1bac/bxca",
-   "a": 0,
-   "t": 1,
-   "titulo": "Histoloxía"
-  },
-  {
-   "k": "2bac/bio",
-   "a": 1,
-   "t": 0,
-   "titulo": "Célula e metabolismo"
   },
   {
    "k": "1eso/epva",
@@ -2611,12 +2933,6 @@
    "titulo": "Números enteiros"
   },
   {
-   "k": "1bac/eco",
-   "a": 0,
-   "t": 1,
-   "titulo": "O mercado"
-  },
-  {
    "k": "2bac/dtap2",
    "a": 1,
    "t": 0,
@@ -2641,12 +2957,6 @@
    "titulo": "Organización da empresa"
   },
   {
-   "k": "2bac/edmn",
-   "a": 1,
-   "t": 0,
-   "titulo": "Modelos de negocio e márketing"
-  },
-  {
    "k": "4eso/matb",
    "a": 0,
    "t": 1,
@@ -2663,12 +2973,6 @@
    "a": 1,
    "t": 0,
    "titulo": "Arte moderna"
-  },
-  {
-   "k": "2bac/fis",
-   "a": 1,
-   "t": 0,
-   "titulo": "Campos eléctrico e magnético"
   },
   {
    "k": "4eso/tec",
@@ -2689,18 +2993,6 @@
    "titulo": "Literatura grega"
   },
   {
-   "k": "1bac/lat1",
-   "a": 0,
-   "t": 1,
-   "titulo": "Morfoloxía verbal"
-  },
-  {
-   "k": "2bac/hart",
-   "a": 1,
-   "t": 0,
-   "titulo": "Renacemento, Barroco e século XIX"
-  },
-  {
    "k": "1bac/lpm",
    "a": 0,
    "t": 1,
@@ -2717,18 +3009,6 @@
    "a": 1,
    "t": 0,
    "titulo": "Renacemento, Barroco e Ilustración"
-  },
-  {
-   "k": "2bac/lat2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Literatura latina"
-  },
-  {
-   "k": "1bac/macs1",
-   "a": 0,
-   "t": 1,
-   "titulo": "Ecuacións e sistemas"
   },
   {
    "k": "1bac/mxer",
@@ -2749,12 +3029,6 @@
    "titulo": "Desenvolvemento do proxecto"
   },
   {
-   "k": "2bac/macs2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Derivadas e integrais"
-  },
-  {
    "k": "1bac/te1",
    "a": 1,
    "t": 0,
@@ -2771,12 +3045,6 @@
    "a": 1,
    "t": 0,
    "titulo": "Materiais e técnicas"
-  },
-  {
-   "k": "2bac/qui",
-   "a": 1,
-   "t": 0,
-   "titulo": "Cinética, equilibrio e ácido-base"
   },
   {
    "k": "2bac/te2",
@@ -2867,18 +3135,6 @@
    "a": 1,
    "t": 0,
    "titulo": "Táctica en deportes colectivos"
-  },
-  {
-   "k": "1bac/bxca",
-   "a": 1,
-   "t": 0,
-   "titulo": "Fisioloxía vexetal"
-  },
-  {
-   "k": "2bac/bio",
-   "a": 1,
-   "t": 1,
-   "titulo": "Xenética molecular"
   },
   {
    "k": "1eso/epva",
@@ -2995,12 +3251,6 @@
    "titulo": "Fraccións e decimais"
   },
   {
-   "k": "1bac/eco",
-   "a": 1,
-   "t": 0,
-   "titulo": "Macroeconomía"
-  },
-  {
    "k": "2bac/dtap2",
    "a": 2,
    "t": 0,
@@ -3025,12 +3275,6 @@
    "titulo": "Finanzas e plan de negocio"
   },
   {
-   "k": "2bac/edmn",
-   "a": 2,
-   "t": 0,
-   "titulo": "Finanzas e contabilidade"
-  },
-  {
    "k": "4eso/matb",
    "a": 1,
    "t": 0,
@@ -3047,12 +3291,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Arte contemporánea"
-  },
-  {
-   "k": "2bac/fis",
-   "a": 1,
-   "t": 1,
-   "titulo": "Indución"
   },
   {
    "k": "4eso/tec",
@@ -3073,18 +3311,6 @@
    "titulo": "Pervivencia grega"
   },
   {
-   "k": "1bac/lat1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Sintaxe"
-  },
-  {
-   "k": "2bac/hart",
-   "a": 2,
-   "t": 0,
-   "titulo": "Vangardas e arte actual"
-  },
-  {
    "k": "1bac/lpm",
    "a": 1,
    "t": 0,
@@ -3101,18 +3327,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Romanticismo, Realismo e século XX"
-  },
-  {
-   "k": "2bac/lat2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Pervivencia de Roma"
-  },
-  {
-   "k": "1bac/macs1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Funcións"
   },
   {
    "k": "1bac/mxer",
@@ -3133,12 +3347,6 @@
    "titulo": "Presentación e difusión"
   },
   {
-   "k": "2bac/macs2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Probabilidade e inferencia"
-  },
-  {
    "k": "1bac/te1",
    "a": 1,
    "t": 1,
@@ -3155,12 +3363,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Proxectos escultóricos"
-  },
-  {
-   "k": "2bac/qui",
-   "a": 2,
-   "t": 0,
-   "titulo": "Redox"
   },
   {
    "k": "2bac/te2",
@@ -3217,18 +3419,6 @@
    "titulo": "Deportes de adversario"
   },
   {
-   "k": "1bac/bxca",
-   "a": 1,
-   "t": 1,
-   "titulo": "Fisioloxía animal"
-  },
-  {
-   "k": "2bac/bio",
-   "a": 2,
-   "t": 0,
-   "titulo": "Microbioloxía"
-  },
-  {
    "k": "1eso/lcl",
    "a": 1,
    "t": 0,
@@ -3277,12 +3467,6 @@
    "titulo": "Proporcionalidade e porcentaxes"
   },
   {
-   "k": "1bac/eco",
-   "a": 1,
-   "t": 1,
-   "titulo": "Diñeiro e política monetaria"
-  },
-  {
    "k": "1eso/td",
    "a": 2,
    "t": 0,
@@ -3301,12 +3485,6 @@
    "titulo": "Expresión"
   },
   {
-   "k": "2bac/fis",
-   "a": 2,
-   "t": 0,
-   "titulo": "Ondas e óptica"
-  },
-  {
    "k": "4eso/tec",
    "a": 2,
    "t": 1,
@@ -3319,34 +3497,16 @@
    "titulo": "Sintaxe"
   },
   {
-   "k": "1bac/lat1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Tradución"
-  },
-  {
    "k": "1bac/lpm",
    "a": 2,
    "t": 0,
    "titulo": "Creación e improvisación"
   },
   {
-   "k": "1bac/macs1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Límites e continuidade"
-  },
-  {
    "k": "1bac/te1",
    "a": 2,
    "t": 0,
    "titulo": "Sistemas de control"
-  },
-  {
-   "k": "2bac/qui",
-   "a": 2,
-   "t": 1,
-   "titulo": "Química orgánica"
   },
   {
    "k": "3eso/ef",
@@ -3383,18 +3543,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Montaxes expresivas"
-  },
-  {
-   "k": "1bac/bxca",
-   "a": 2,
-   "t": 0,
-   "titulo": "Estrutura da Terra e tectónica"
-  },
-  {
-   "k": "2bac/bio",
-   "a": 2,
-   "t": 1,
-   "titulo": "Inmunoloxía"
   },
   {
    "k": "1eso/lcl",
@@ -3439,12 +3587,6 @@
    "titulo": "Ecuacións de primeiro grao"
   },
   {
-   "k": "1bac/eco",
-   "a": 2,
-   "t": 0,
-   "titulo": "Comercio internacional"
-  },
-  {
    "k": "1eso/td",
    "a": 2,
    "t": 1,
@@ -3463,28 +3605,10 @@
    "titulo": "Medio natural"
   },
   {
-   "k": "2bac/fis",
-   "a": 2,
-   "t": 1,
-   "titulo": "Física moderna"
-  },
-  {
    "k": "1bac/gre1",
    "a": 2,
    "t": 0,
    "titulo": "Mitoloxía e cultura"
-  },
-  {
-   "k": "1bac/lat1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Historia e cultura de Roma"
-  },
-  {
-   "k": "1bac/macs1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Estatística bidimensional"
   },
   {
    "k": "1bac/te1",
@@ -3523,12 +3647,6 @@
    "titulo": "Medio natural"
   },
   {
-   "k": "1bac/bxca",
-   "a": 2,
-   "t": 1,
-   "titulo": "Ecosistemas e medio ambiente"
-  },
-  {
    "k": "1eso/lcl",
    "a": 1,
    "t": 2,
@@ -3565,12 +3683,6 @@
    "titulo": "Figuras planas: perímetros e áreas"
   },
   {
-   "k": "1bac/eco",
-   "a": 2,
-   "t": 1,
-   "titulo": "Desequilibrios económicos"
-  },
-  {
    "k": "4eso/matb",
    "a": 2,
    "t": 1,
@@ -3581,18 +3693,6 @@
    "a": 2,
    "t": 1,
    "titulo": "Léxico grego"
-  },
-  {
-   "k": "1bac/lat1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Etimoloxía"
-  },
-  {
-   "k": "1bac/macs1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Probabilidade"
   },
   {
    "k": "1eso/bx",

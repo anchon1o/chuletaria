@@ -193,3 +193,4 @@ body{background:#f7e3bf}
 #content{touch-action:pan-x pan-y}
 @media (orientation:portrait){#msg.bad{top:72px}.esq{overflow-x:auto}.esq>svg.map{min-width:560px}}
 #go{margin-left:auto}.chips:not(:has(.or)) .chip.dim{order:1}
+.sus{gap:6px}.avis{display:flex;gap:3px;flex:none}.avis i{width:9px;height:13px;border-radius:2.5px;background:#24324a22;transition:background .2s,transform .3s}.avis i.on{background:#f2b632;transform:rotate(8deg)}.avis i.on:last-child{background:var(--red)}
