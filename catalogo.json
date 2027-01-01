@@ -973,6 +973,101 @@
     "ro-no": "Noroeste"
    },
    "arquivo": "extra2.js"
+  },
+  "orgaos": {
+   "descricion": "Corpo humano con órganos: cerebro, pulmóns, corazón, fígado, estómago, intestinos, riles, vexiga",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "og-cerebro": "Cerebro",
+    "og-pulmon": "Pulmóns",
+    "og-corazon": "Corazón",
+    "og-figado": "Fígado",
+    "og-estomago": "Estómago",
+    "og-delgado": "Intestino delgado",
+    "og-groso": "Intestino groso",
+    "og-riles": "Riles",
+    "og-vexiga": "Vexiga"
+   },
+   "arquivo": "extra3.js"
+  },
+  "neurona": {
+   "descricion": "Neurona: dendritas, corpo, axón, botóns",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ne-dendritas": "Dendritas",
+    "ne-soma": "Corpo celular",
+    "ne-axon": "Axón",
+    "ne-botons": "Botóns terminais"
+   },
+   "arquivo": "extra3.js"
+  },
+  "volcan": {
+   "descricion": "Volcán en corte",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "vo-camara": "Cámara magmática",
+    "vo-cheminea": "Cheminea",
+    "vo-crater": "Cráter",
+    "vo-cono": "Cono volcánico",
+    "vo-coada": "Coada de lava",
+    "vo-nube": "Gases e cinza"
+   },
+   "arquivo": "extra3.js"
+  },
+  "rio": {
+   "descricion": "Perfil dun río: curso alto, medio, baixo, desembocadura",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ri-alto": "Curso alto",
+    "ri-medio": "Curso medio",
+    "ri-baixo": "Curso baixo",
+    "ri-foz": "Desembocadura"
+   },
+   "arquivo": "extra3.js"
+  },
+  "particulas": {
+   "descricion": "Modelo de partículas: sólido, líquido, gas",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ef-solido": "Sólido",
+    "ef-liquido": "Líquido",
+    "ef-gas": "Gas"
+   },
+   "arquivo": "extra3.js"
+  },
+  "enlace": {
+   "descricion": "Enlaces iónico, covalente e metálico",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "en-ionico": "Enlace iónico",
+    "en-covalente": "Enlace covalente",
+    "en-metalico": "Enlace metálico"
+   },
+   "arquivo": "extra3.js"
+  },
+  "trofica": {
+   "descricion": "Pirámide trófica (4 niveis)",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "tr-prod": "Produtores",
+    "tr-c1": "Consumidores primarios",
+    "tr-c2": "Consumidores secundarios",
+    "tr-c3": "Consumidores terciarios"
+   },
+   "arquivo": "extra3.js"
+  },
+  "corpos": {
+   "descricion": "Corpos xeométricos: cubo, cilindro, cono, esfera, pirámide, prisma",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "cu-cubo": "Cubo",
+    "cu-cilindro": "Cilindro",
+    "cu-cono": "Cono",
+    "cu-esfera": "Esfera",
+    "cu-piramide": "Pirámide",
+    "cu-prisma": "Prisma"
+   },
+   "arquivo": "extra3.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
