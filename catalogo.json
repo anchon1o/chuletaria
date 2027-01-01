@@ -1386,6 +1386,91 @@
     "tg-alt": "Altar de Dioniso"
    },
    "arquivo": "extra8.js"
+  },
+  "traccion": {
+   "descricion": "traccion: Zona elástica, Límite elástico, Zona plástica, Resistencia máxima",
+   "ids": {
+    "tr-ela": "Zona elástica",
+    "tr-lim": "Límite elástico",
+    "tr-pla": "Zona plástica",
+    "tr-max": "Resistencia máxima",
+    "tr-rot": "Rotura"
+   }
+  },
+  "lazo": {
+   "descricion": "lazo: Comparador, Regulador, Actuador, Proceso",
+   "ids": {
+    "lz-com": "Comparador",
+    "lz-reg": "Regulador",
+    "lz-act": "Actuador",
+    "lz-pla": "Proceso",
+    "lz-sen": "Sensor"
+   }
+  },
+  "pregas": {
+   "descricion": "pregas: Anticlinal, Sinclinal, Falla normal, Falla inversa",
+   "ids": {
+    "df-ant": "Anticlinal",
+    "df-sin": "Sinclinal",
+    "df-nor": "Falla normal",
+    "df-inv": "Falla inversa"
+   }
+  },
+  "gestalt": {
+   "descricion": "gestalt: Proximidade, Semellanza, Peche, Figura e fondo",
+   "ids": {
+    "gs-pro": "Proximidade",
+    "gs-sem": "Semellanza",
+    "gs-pec": "Peche",
+    "gs-fig": "Figura e fondo"
+   }
+  },
+  "esfera": {
+   "descricion": "esfera: Luz directa (brillo), Medio ton, Sombra propia, Luz reflectida",
+   "ids": {
+    "ec-luz": "Luz directa (brillo)",
+    "ec-med": "Medio ton",
+    "ec-pro": "Sombra propia",
+    "ec-ref": "Luz reflectida",
+    "ec-prx": "Sombra proxectada"
+   }
+  },
+  "conica": {
+   "descricion": "conica: Liña do horizonte, Punto de fuga, Liña de terra, Liña de fuga",
+   "ids": {
+    "pc-lh": "Liña do horizonte",
+    "pc-pf": "Punto de fuga",
+    "pc-lt": "Liña de terra",
+    "pc-fu": "Liña de fuga"
+   }
+  },
+  "tipo": {
+   "descricion": "tipo: Ascendente, Descendente, Remate (serif), Altura x",
+   "ids": {
+    "tf-asc": "Ascendente",
+    "tf-des": "Descendente",
+    "tf-rem": "Remate (serif)",
+    "tf-x": "Altura x",
+    "tf-oll": "Ollo da letra"
+   }
+  },
+  "luces3": {
+   "descricion": "luces3: Luz principal, Luz de recheo, Contraluz, Cámara",
+   "ids": {
+    "l3-key": "Luz principal",
+    "l3-fil": "Luz de recheo",
+    "l3-bac": "Contraluz",
+    "l3-cam": "Cámara"
+   }
+  },
+  "canon": {
+   "descricion": "canon: 1 cabeza, Embigo (3 cabezas), Pube: a metade (4), Xeonllos (6 cabezas)",
+   "ids": {
+    "cn-cab": "1 cabeza",
+    "cn-embi": "Embigo (3 cabezas)",
+    "cn-pub": "Pube: a metade (4)",
+    "cn-xeo": "Xeonllos (6 cabezas)"
+   }
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"

@@ -3191,6 +3191,461 @@
    "titulo": "Léxico grego",
    "data": "2027-01-01T15:12:44.000Z",
    "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/ae1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Historia das artes escénicas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/ae2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Teorías da interpretación",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/cav",
+   "a": 0,
+   "t": 0,
+   "titulo": "Fotografía",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/cxer",
+   "a": 0,
+   "t": 0,
+   "titulo": "Ciencia e método científico",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/da1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Percepción, encaixe e proporción",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/da2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Debuxo e forma",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/des",
+   "a": 0,
+   "t": 0,
+   "titulo": "Fundamentos do deseño",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/dtap1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Xeometría plana",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/dtap2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Sistemas de representación",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/eeae",
+   "a": 0,
+   "t": 0,
+   "titulo": "Economía e emprendemento",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 0,
+   "t": 0,
+   "titulo": "Planificación da actividade física",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/fart",
+   "a": 0,
+   "t": 0,
+   "titulo": "Arte antiga e medieval",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/mxer",
+   "a": 0,
+   "t": 0,
+   "titulo": "Números e álxebra na vida cotiá",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/part",
+   "a": 0,
+   "t": 0,
+   "titulo": "Proceso creativo",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/te1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Proxectos e materiais",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/mcart",
+   "a": 0,
+   "t": 0,
+   "titulo": "Movementos do século XIX",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/vol",
+   "a": 0,
+   "t": 0,
+   "titulo": "Linguaxe tridimensional",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/te2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Materiais e ensaios",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/tegp",
+   "a": 0,
+   "t": 0,
+   "titulo": "Técnicas secas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/xca",
+   "a": 0,
+   "t": 0,
+   "titulo": "Minerais, rochas e tectónica",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ae1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Expresión e interpretación",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/ae2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Dramaturxia",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/cav",
+   "a": 1,
+   "t": 0,
+   "titulo": "Cinema",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/cxer",
+   "a": 1,
+   "t": 0,
+   "titulo": "Sistemas biolóxicos e materia",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/da1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Claroscuro e cor",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/da2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Debuxo expresivo",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/des",
+   "a": 1,
+   "t": 0,
+   "titulo": "Deseño gráfico",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/dtap1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Sistemas de representación",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/dtap2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Perspectiva",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/eeae",
+   "a": 1,
+   "t": 0,
+   "titulo": "Organización da empresa",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 0,
+   "t": 1,
+   "titulo": "Saúde",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/fart",
+   "a": 1,
+   "t": 0,
+   "titulo": "Arte moderna",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/mxer",
+   "a": 1,
+   "t": 0,
+   "titulo": "Funcións e modelos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/part",
+   "a": 1,
+   "t": 0,
+   "titulo": "Desenvolvemento do proxecto",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/te1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Sistemas mecánicos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/mcart",
+   "a": 1,
+   "t": 0,
+   "titulo": "Vangardas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/vol",
+   "a": 1,
+   "t": 0,
+   "titulo": "Materiais e técnicas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/te2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Sistemas mecánicos e eléctricos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/tegp",
+   "a": 1,
+   "t": 0,
+   "titulo": "Técnicas húmidas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/xca",
+   "a": 1,
+   "t": 0,
+   "titulo": "Riscos xeolóxicos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ae1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Posta en escena",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/ae2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Proxecto escénico",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/cav",
+   "a": 2,
+   "t": 0,
+   "titulo": "Medios audiovisuais e publicidade",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/cxer",
+   "a": 2,
+   "t": 0,
+   "titulo": "Enerxía, Terra e sustentabilidade",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/da1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Debuxo do natural",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/da2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Proxecto gráfico",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/des",
+   "a": 2,
+   "t": 0,
+   "titulo": "Deseño de produto e espazos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/dtap1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Normalización e deseño",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/dtap2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Deseño e normalización",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/eeae",
+   "a": 2,
+   "t": 0,
+   "titulo": "Finanzas e plan de negocio",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 1,
+   "t": 0,
+   "titulo": "Deportes",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/fart",
+   "a": 2,
+   "t": 0,
+   "titulo": "Arte contemporánea",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/mxer",
+   "a": 2,
+   "t": 0,
+   "titulo": "Estatística e probabilidade",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/part",
+   "a": 2,
+   "t": 0,
+   "titulo": "Presentación e difusión",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/te1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Electricidade e electrónica",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/mcart",
+   "a": 2,
+   "t": 0,
+   "titulo": "Arte e cultura actual",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/vol",
+   "a": 2,
+   "t": 0,
+   "titulo": "Proxectos escultóricos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/te2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Automatización e control",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/tegp",
+   "a": 2,
+   "t": 0,
+   "titulo": "Técnicas mixtas e gravado",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "2bac/xca",
+   "a": 2,
+   "t": 0,
+   "titulo": "Recursos e impactos ambientais",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/da1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Proxectos gráficos",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 2,
+   "t": 0,
+   "titulo": "Expresión",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/te1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Sistemas de control",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 2,
+   "t": 1,
+   "titulo": "Medio natural",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1bac/te1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Programación",
+   "data": "2027-01-01"
   }
  ],
  "cola": [
@@ -3237,18 +3692,6 @@
    "titulo": "A Gallaecia romana"
   },
   {
-   "k": "1bac/ae1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Historia das artes escénicas"
-  },
-  {
-   "k": "2bac/ae2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Teorías da interpretación"
-  },
-  {
    "k": "1eso/bx",
    "a": 0,
    "t": 0,
@@ -3267,22 +3710,10 @@
    "titulo": "Elementos visuais: punto, liña e plano"
   },
   {
-   "k": "1bac/cav",
-   "a": 0,
-   "t": 0,
-   "titulo": "Fotografía"
-  },
-  {
    "k": "1eso/lcl",
    "a": 0,
    "t": 0,
    "titulo": "La comunicación"
-  },
-  {
-   "k": "2bac/cxer",
-   "a": 0,
-   "t": 0,
-   "titulo": "Ciencia e método científico"
   },
   {
    "k": "1eso/le",
@@ -3291,28 +3722,10 @@
    "titulo": "Present simple and continuous"
   },
   {
-   "k": "1bac/da1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Percepción, encaixe e proporción"
-  },
-  {
-   "k": "2bac/da2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Debuxo e forma"
-  },
-  {
    "k": "1eso/le2",
    "a": 0,
    "t": 0,
    "titulo": "Se présenter"
-  },
-  {
-   "k": "2bac/des",
-   "a": 0,
-   "t": 0,
-   "titulo": "Fundamentos do deseño"
   },
   {
    "k": "1eso/lgl",
@@ -3321,106 +3734,16 @@
    "titulo": "A comunicación"
   },
   {
-   "k": "1bac/dtap1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Xeometría plana"
-  },
-  {
    "k": "1eso/mat",
    "a": 0,
    "t": 0,
    "titulo": "Números naturais e divisibilidade"
   },
   {
-   "k": "2bac/dtap2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Sistemas de representación"
-  },
-  {
    "k": "1eso/td",
    "a": 0,
    "t": 0,
    "titulo": "O proceso tecnolóxico"
-  },
-  {
-   "k": "1bac/eeae",
-   "a": 0,
-   "t": 0,
-   "titulo": "Economía e emprendemento"
-  },
-  {
-   "k": "1bac/ef",
-   "a": 0,
-   "t": 0,
-   "titulo": "Planificación da actividade física"
-  },
-  {
-   "k": "2bac/fart",
-   "a": 0,
-   "t": 0,
-   "titulo": "Arte antiga e medieval"
-  },
-  {
-   "k": "1bac/mxer",
-   "a": 0,
-   "t": 0,
-   "titulo": "Números e álxebra na vida cotiá"
-  },
-  {
-   "k": "1bac/part",
-   "a": 0,
-   "t": 0,
-   "titulo": "Proceso creativo"
-  },
-  {
-   "k": "1bac/te1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Proxectos e materiais"
-  },
-  {
-   "k": "2bac/mcart",
-   "a": 0,
-   "t": 0,
-   "titulo": "Movementos do século XIX"
-  },
-  {
-   "k": "1bac/vol",
-   "a": 0,
-   "t": 0,
-   "titulo": "Linguaxe tridimensional"
-  },
-  {
-   "k": "2bac/te2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Materiais e ensaios"
-  },
-  {
-   "k": "2bac/tegp",
-   "a": 0,
-   "t": 0,
-   "titulo": "Técnicas secas"
-  },
-  {
-   "k": "2bac/xca",
-   "a": 0,
-   "t": 0,
-   "titulo": "Minerais, rochas e tectónica"
-  },
-  {
-   "k": "1bac/ae1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Expresión e interpretación"
-  },
-  {
-   "k": "2bac/ae2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Dramaturxia"
   },
   {
    "k": "1eso/bx",
@@ -3441,22 +3764,10 @@
    "titulo": "Textura e composición"
   },
   {
-   "k": "1bac/cav",
-   "a": 1,
-   "t": 0,
-   "titulo": "Cinema"
-  },
-  {
    "k": "1eso/lcl",
    "a": 0,
    "t": 1,
    "titulo": "Clases de palabras"
-  },
-  {
-   "k": "2bac/cxer",
-   "a": 1,
-   "t": 0,
-   "titulo": "Sistemas biolóxicos e materia"
   },
   {
    "k": "1eso/le",
@@ -3465,28 +3776,10 @@
    "titulo": "Family and routines"
   },
   {
-   "k": "1bac/da1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Claroscuro e cor"
-  },
-  {
-   "k": "2bac/da2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Debuxo expresivo"
-  },
-  {
    "k": "1eso/le2",
    "a": 0,
    "t": 1,
    "titulo": "Articles et genre"
-  },
-  {
-   "k": "2bac/des",
-   "a": 1,
-   "t": 0,
-   "titulo": "Deseño gráfico"
   },
   {
    "k": "1eso/lgl",
@@ -3495,106 +3788,16 @@
    "titulo": "Clases de palabras"
   },
   {
-   "k": "1bac/dtap1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Sistemas de representación"
-  },
-  {
    "k": "1eso/mat",
    "a": 0,
    "t": 1,
    "titulo": "Números enteiros"
   },
   {
-   "k": "2bac/dtap2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Perspectiva"
-  },
-  {
    "k": "1eso/td",
    "a": 1,
    "t": 0,
    "titulo": "Vistas e escalas"
-  },
-  {
-   "k": "1bac/eeae",
-   "a": 1,
-   "t": 0,
-   "titulo": "Organización da empresa"
-  },
-  {
-   "k": "1bac/ef",
-   "a": 0,
-   "t": 1,
-   "titulo": "Saúde"
-  },
-  {
-   "k": "2bac/fart",
-   "a": 1,
-   "t": 0,
-   "titulo": "Arte moderna"
-  },
-  {
-   "k": "1bac/mxer",
-   "a": 1,
-   "t": 0,
-   "titulo": "Funcións e modelos"
-  },
-  {
-   "k": "1bac/part",
-   "a": 1,
-   "t": 0,
-   "titulo": "Desenvolvemento do proxecto"
-  },
-  {
-   "k": "1bac/te1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Sistemas mecánicos"
-  },
-  {
-   "k": "2bac/mcart",
-   "a": 1,
-   "t": 0,
-   "titulo": "Vangardas"
-  },
-  {
-   "k": "1bac/vol",
-   "a": 1,
-   "t": 0,
-   "titulo": "Materiais e técnicas"
-  },
-  {
-   "k": "2bac/te2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Sistemas mecánicos e eléctricos"
-  },
-  {
-   "k": "2bac/tegp",
-   "a": 1,
-   "t": 0,
-   "titulo": "Técnicas húmidas"
-  },
-  {
-   "k": "2bac/xca",
-   "a": 1,
-   "t": 0,
-   "titulo": "Riscos xeolóxicos"
-  },
-  {
-   "k": "1bac/ae1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Posta en escena"
-  },
-  {
-   "k": "2bac/ae2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Proxecto escénico"
   },
   {
    "k": "1eso/bx",
@@ -3615,22 +3818,10 @@
    "titulo": "Comunicación visual"
   },
   {
-   "k": "1bac/cav",
-   "a": 2,
-   "t": 0,
-   "titulo": "Medios audiovisuais e publicidade"
-  },
-  {
    "k": "1eso/lcl",
    "a": 0,
    "t": 2,
    "titulo": "Los géneros literarios"
-  },
-  {
-   "k": "2bac/cxer",
-   "a": 2,
-   "t": 0,
-   "titulo": "Enerxía, Terra e sustentabilidade"
   },
   {
    "k": "1eso/le",
@@ -3639,28 +3830,10 @@
    "titulo": "Past simple"
   },
   {
-   "k": "1bac/da1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Debuxo do natural"
-  },
-  {
-   "k": "2bac/da2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Proxecto gráfico"
-  },
-  {
    "k": "1eso/le2",
    "a": 1,
    "t": 0,
    "titulo": "Présent des verbes en -er"
-  },
-  {
-   "k": "2bac/des",
-   "a": 2,
-   "t": 0,
-   "titulo": "Deseño de produto e espazos"
   },
   {
    "k": "1eso/lgl",
@@ -3669,94 +3842,16 @@
    "titulo": "Os xéneros literarios"
   },
   {
-   "k": "1bac/dtap1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Normalización e deseño"
-  },
-  {
    "k": "1eso/mat",
    "a": 1,
    "t": 0,
    "titulo": "Fraccións e decimais"
   },
   {
-   "k": "2bac/dtap2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Deseño e normalización"
-  },
-  {
    "k": "1eso/td",
    "a": 1,
    "t": 1,
    "titulo": "Estruturas"
-  },
-  {
-   "k": "1bac/eeae",
-   "a": 2,
-   "t": 0,
-   "titulo": "Finanzas e plan de negocio"
-  },
-  {
-   "k": "1bac/ef",
-   "a": 1,
-   "t": 0,
-   "titulo": "Deportes"
-  },
-  {
-   "k": "2bac/fart",
-   "a": 2,
-   "t": 0,
-   "titulo": "Arte contemporánea"
-  },
-  {
-   "k": "1bac/mxer",
-   "a": 2,
-   "t": 0,
-   "titulo": "Estatística e probabilidade"
-  },
-  {
-   "k": "1bac/part",
-   "a": 2,
-   "t": 0,
-   "titulo": "Presentación e difusión"
-  },
-  {
-   "k": "1bac/te1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Electricidade e electrónica"
-  },
-  {
-   "k": "2bac/mcart",
-   "a": 2,
-   "t": 0,
-   "titulo": "Arte e cultura actual"
-  },
-  {
-   "k": "1bac/vol",
-   "a": 2,
-   "t": 0,
-   "titulo": "Proxectos escultóricos"
-  },
-  {
-   "k": "2bac/te2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Automatización e control"
-  },
-  {
-   "k": "2bac/tegp",
-   "a": 2,
-   "t": 0,
-   "titulo": "Técnicas mixtas e gravado"
-  },
-  {
-   "k": "2bac/xca",
-   "a": 2,
-   "t": 0,
-   "titulo": "Recursos e impactos ambientais"
   },
   {
    "k": "1eso/bx",
@@ -3775,12 +3870,6 @@
    "a": 1,
    "t": 1,
    "titulo": "Food and town"
-  },
-  {
-   "k": "1bac/da1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Proxectos gráficos"
   },
   {
    "k": "1eso/le2",
@@ -3805,18 +3894,6 @@
    "a": 2,
    "t": 0,
    "titulo": "O ordenador e as redes"
-  },
-  {
-   "k": "1bac/ef",
-   "a": 2,
-   "t": 0,
-   "titulo": "Expresión"
-  },
-  {
-   "k": "1bac/te1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Sistemas de control"
   },
   {
    "k": "1eso/bx",
@@ -3859,18 +3936,6 @@
    "a": 2,
    "t": 1,
    "titulo": "Programación por bloques"
-  },
-  {
-   "k": "1bac/ef",
-   "a": 2,
-   "t": 1,
-   "titulo": "Medio natural"
-  },
-  {
-   "k": "1bac/te1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Programación"
   },
   {
    "k": "1eso/bx",
