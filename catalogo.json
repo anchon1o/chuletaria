@@ -1509,6 +1509,26 @@
     "do-tri": "Triclinio (comedor)",
     "do-per": "Peristilo"
    }
+  },
+  "grafo": {
+   "descricion": "grafo ponderado de 5 vértices (A-B 4, A-C 2, B-C 1, B-D 5, C-D 8, D-E 3)",
+   "ids": {
+    "gf-a": "A",
+    "gf-b": "B",
+    "gf-c": "C",
+    "gf-d": "D",
+    "gf-e": "E"
+   }
+  },
+  "solo": {
+   "descricion": "solo: O: follas e restos, A: humus, B: arxila e óxidos, C: rocha rota",
+   "ids": {
+    "so-o": "O: follas e restos",
+    "so-a": "A: humus",
+    "so-b": "B: arxila e óxidos",
+    "so-c": "C: rocha rota",
+    "so-r": "R: rocha nai"
+   }
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"

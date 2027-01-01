@@ -3814,21 +3814,198 @@
    "t": 2,
    "titulo": "Lírica e teatro",
    "data": "2027-01-01"
-  }
- ],
- "cola": [
+  },
   {
    "k": "1eso/xh",
    "a": 0,
    "t": 0,
-   "titulo": "Mapas e representación da Terra"
+   "titulo": "Mapas e representación da Terra",
+   "data": "2027-01-01"
   },
   {
    "k": "1eso/xh",
    "a": 1,
    "t": 0,
-   "titulo": "A Prehistoria"
+   "titulo": "A Prehistoria",
+   "data": "2027-01-01"
   },
+  {
+   "k": "1eso/xh",
+   "a": 2,
+   "t": 2,
+   "titulo": "A Gallaecia romana",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/epva",
+   "a": 0,
+   "t": 0,
+   "titulo": "Elementos visuais: punto, liña e plano",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/bx",
+   "a": 0,
+   "t": 2,
+   "titulo": "Minerais e rochas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/epva",
+   "a": 1,
+   "t": 1,
+   "titulo": "Textura e composición",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/lcl",
+   "a": 0,
+   "t": 1,
+   "titulo": "Clases de palabras",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le",
+   "a": 0,
+   "t": 1,
+   "titulo": "Family and routines",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le2",
+   "a": 0,
+   "t": 1,
+   "titulo": "Articles et genre",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/lgl",
+   "a": 0,
+   "t": 1,
+   "titulo": "Clases de palabras",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/mat",
+   "a": 0,
+   "t": 1,
+   "titulo": "Números enteiros",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/td",
+   "a": 1,
+   "t": 0,
+   "titulo": "Vistas e escalas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/bx",
+   "a": 1,
+   "t": 1,
+   "titulo": "Os seres vivos e a súa clasificación",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Présent des verbes en -er",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le",
+   "a": 1,
+   "t": 1,
+   "titulo": "Food and town",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le2",
+   "a": 1,
+   "t": 1,
+   "titulo": "La famille, la maison",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/mat",
+   "a": 1,
+   "t": 1,
+   "titulo": "Proporcionalidade e porcentaxes",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/bx",
+   "a": 2,
+   "t": 0,
+   "titulo": "As plantas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/lcl",
+   "a": 1,
+   "t": 1,
+   "titulo": "Ortografía: acentuación",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Le futur proche",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/lgl",
+   "a": 1,
+   "t": 1,
+   "titulo": "Ortografía",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/td",
+   "a": 2,
+   "t": 1,
+   "titulo": "Programación por bloques",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/bx",
+   "a": 2,
+   "t": 1,
+   "titulo": "Animais vertebrados e invertebrados",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/le2",
+   "a": 2,
+   "t": 1,
+   "titulo": "Les loisirs",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/mat",
+   "a": 2,
+   "t": 1,
+   "titulo": "Figuras planas: perímetros e áreas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/bx",
+   "a": 2,
+   "t": 2,
+   "titulo": "Ecosistemas",
+   "data": "2027-01-01"
+  },
+  {
+   "k": "1eso/lgl",
+   "a": 2,
+   "t": 1,
+   "titulo": "Variedades do galego",
+   "data": "2027-01-01"
+  }
+ ],
+ "cola": [
   {
    "k": "1eso/xh",
    "a": 1,
@@ -3836,22 +4013,10 @@
    "titulo": "Mesopotamia e Exipto"
   },
   {
-   "k": "1eso/xh",
-   "a": 2,
-   "t": 2,
-   "titulo": "A Gallaecia romana"
-  },
-  {
    "k": "1eso/bx",
    "a": 0,
    "t": 0,
    "titulo": "O universo e o sistema solar"
-  },
-  {
-   "k": "1eso/epva",
-   "a": 0,
-   "t": 0,
-   "titulo": "Elementos visuais: punto, liña e plano"
   },
   {
    "k": "1eso/le",
@@ -3872,70 +4037,10 @@
    "titulo": "Números naturais e divisibilidade"
   },
   {
-   "k": "1eso/bx",
-   "a": 0,
-   "t": 2,
-   "titulo": "Minerais e rochas"
-  },
-  {
-   "k": "1eso/epva",
-   "a": 1,
-   "t": 1,
-   "titulo": "Textura e composición"
-  },
-  {
-   "k": "1eso/lcl",
-   "a": 0,
-   "t": 1,
-   "titulo": "Clases de palabras"
-  },
-  {
-   "k": "1eso/le",
-   "a": 0,
-   "t": 1,
-   "titulo": "Family and routines"
-  },
-  {
-   "k": "1eso/le2",
-   "a": 0,
-   "t": 1,
-   "titulo": "Articles et genre"
-  },
-  {
-   "k": "1eso/lgl",
-   "a": 0,
-   "t": 1,
-   "titulo": "Clases de palabras"
-  },
-  {
-   "k": "1eso/mat",
-   "a": 0,
-   "t": 1,
-   "titulo": "Números enteiros"
-  },
-  {
-   "k": "1eso/td",
-   "a": 1,
-   "t": 0,
-   "titulo": "Vistas e escalas"
-  },
-  {
-   "k": "1eso/bx",
-   "a": 1,
-   "t": 1,
-   "titulo": "Os seres vivos e a súa clasificación"
-  },
-  {
    "k": "1eso/le",
    "a": 1,
    "t": 0,
    "titulo": "Past simple"
-  },
-  {
-   "k": "1eso/le2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Présent des verbes en -er"
   },
   {
    "k": "1eso/mat",
@@ -3950,94 +4055,1264 @@
    "titulo": "Estruturas"
   },
   {
-   "k": "1eso/le",
-   "a": 1,
-   "t": 1,
-   "titulo": "Food and town"
-  },
-  {
-   "k": "1eso/le2",
-   "a": 1,
-   "t": 1,
-   "titulo": "La famille, la maison"
-  },
-  {
-   "k": "1eso/mat",
-   "a": 1,
-   "t": 1,
-   "titulo": "Proporcionalidade e porcentaxes"
-  },
-  {
    "k": "1eso/td",
    "a": 2,
    "t": 0,
    "titulo": "O ordenador e as redes"
   },
   {
-   "k": "1eso/bx",
-   "a": 2,
-   "t": 0,
-   "titulo": "As plantas"
-  },
-  {
-   "k": "1eso/lcl",
-   "a": 1,
-   "t": 1,
-   "titulo": "Ortografía: acentuación"
-  },
-  {
-   "k": "1eso/le2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Le futur proche"
-  },
-  {
-   "k": "1eso/lgl",
-   "a": 1,
-   "t": 1,
-   "titulo": "Ortografía"
-  },
-  {
-   "k": "1eso/td",
-   "a": 2,
-   "t": 1,
-   "titulo": "Programación por bloques"
-  },
-  {
-   "k": "1eso/bx",
-   "a": 2,
-   "t": 1,
-   "titulo": "Animais vertebrados e invertebrados"
-  },
-  {
-   "k": "1eso/le2",
-   "a": 2,
-   "t": 1,
-   "titulo": "Les loisirs"
-  },
-  {
-   "k": "1eso/mat",
-   "a": 2,
-   "t": 1,
-   "titulo": "Figuras planas: perímetros e áreas"
-  },
-  {
-   "k": "1eso/bx",
-   "a": 2,
-   "t": 2,
-   "titulo": "Ecosistemas"
-  },
-  {
-   "k": "1eso/lgl",
-   "a": 2,
-   "t": 1,
-   "titulo": "Variedades do galego"
-  },
-  {
    "k": "1eso/lcl",
    "a": 2,
    "t": 2,
    "titulo": "Lírica y teatro"
+  },
+  {
+   "k": "1bac/anat",
+   "a": 0,
+   "t": 0,
+   "titulo": "Organización do corpo"
+  },
+  {
+   "k": "1bac/da1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Proxectos gráficos"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 2,
+   "t": 0,
+   "titulo": "Expresión"
+  },
+  {
+   "k": "3eso/ef",
+   "a": 1,
+   "t": 1,
+   "titulo": "Xogos tradicionais"
+  },
+  {
+   "k": "3eso/epva",
+   "a": 0,
+   "t": 0,
+   "titulo": "Percepción visual"
+  },
+  {
+   "k": "3eso/evce",
+   "a": 0,
+   "t": 0,
+   "titulo": "Autonomía persoal e ética"
+  },
+  {
+   "k": "4eso/eemp",
+   "a": 0,
+   "t": 0,
+   "titulo": "Necesidades e recursos"
+  },
+  {
+   "k": "4eso/ef",
+   "a": 0,
+   "t": 1,
+   "titulo": "Saúde e postura"
+  },
+  {
+   "k": "4eso/lat",
+   "a": 0,
+   "t": 0,
+   "titulo": "Alfabeto e pronuncia"
+  },
+  {
+   "k": "4eso/matb",
+   "a": 2,
+   "t": 1,
+   "titulo": "Xeometría analítica"
+  },
+  {
+   "k": "4eso/tec",
+   "a": 2,
+   "t": 1,
+   "titulo": "Tecnoloxía e sociedade"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 0,
+   "t": 0,
+   "titulo": "A célula"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Trazados fundamentais"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 0,
+   "t": 0,
+   "titulo": "A actividade económica"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 0,
+   "t": 0,
+   "titulo": "Que é a filosofía"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Alfabeto grego"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 0,
+   "t": 1,
+   "titulo": "Revolución Industrial"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Morfoloxía verbal"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Comunicación y texto"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Reported speech"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Historia da lingua"
+  },
+  {
+   "k": "1bac/lpm",
+   "a": 0,
+   "t": 1,
+   "titulo": "Lectura melódica"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Matemática financeira"
+  },
+  {
+   "k": "1bac/mat1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Estatística bidimensional"
+  },
+  {
+   "k": "1bac/te1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Programación"
+  },
+  {
+   "k": "2bac/bio",
+   "a": 2,
+   "t": 1,
+   "titulo": "Inmunoloxía"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 1,
+   "t": 0,
+   "titulo": "Campos eléctrico e magnético"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 0,
+   "t": 1,
+   "titulo": "Monarquía Hispánica"
+  },
+  {
+   "k": "2bac/lcl2",
+   "a": 0,
+   "t": 0,
+   "titulo": "El texto argumentativo"
+  },
+  {
+   "k": "2bac/mat2",
+   "a": 0,
+   "t": 1,
+   "titulo": "Sistemas de ecuacións"
+  },
+  {
+   "k": "2bac/qui",
+   "a": 2,
+   "t": 1,
+   "titulo": "Química orgánica"
+  },
+  {
+   "k": "2eso/ef",
+   "a": 1,
+   "t": 0,
+   "titulo": "Deportes de equipo"
+  },
+  {
+   "k": "2eso/fq",
+   "a": 0,
+   "t": 2,
+   "titulo": "Estados da materia"
+  },
+  {
+   "k": "2eso/lcl",
+   "a": 1,
+   "t": 0,
+   "titulo": "La oración simple"
+  },
+  {
+   "k": "2eso/le2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Pronoms COD"
+  },
+  {
+   "k": "2eso/lgl",
+   "a": 1,
+   "t": 0,
+   "titulo": "A oración simple"
+  },
+  {
+   "k": "2eso/mat",
+   "a": 2,
+   "t": 0,
+   "titulo": "Sistemas de ecuacións"
+  },
+  {
+   "k": "2eso/mus",
+   "a": 1,
+   "t": 1,
+   "titulo": "A voz"
+  },
+  {
+   "k": "2eso/td",
+   "a": 1,
+   "t": 1,
+   "titulo": "Enerxía"
+  },
+  {
+   "k": "2eso/xh",
+   "a": 2,
+   "t": 0,
+   "titulo": "Descubrimentos e Idade Moderna"
+  },
+  {
+   "k": "3eso/bx",
+   "a": 1,
+   "t": 2,
+   "titulo": "Saúde e enfermidade"
+  },
+  {
+   "k": "3eso/ccla",
+   "a": 1,
+   "t": 1,
+   "titulo": "Mitoloxía"
+  },
+  {
+   "k": "3eso/cfin",
+   "a": 2,
+   "t": 0,
+   "titulo": "Banca, riscos e rendemento"
+  },
+  {
+   "k": "3eso/edix",
+   "a": 2,
+   "t": 0,
+   "titulo": "Pensamento computacional"
+  },
+  {
+   "k": "3eso/fq",
+   "a": 0,
+   "t": 2,
+   "titulo": "Disolucións e concentración"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 0,
+   "t": 0,
+   "titulo": "Formación de palabras"
+  },
+  {
+   "k": "3eso/le",
+   "a": 0,
+   "t": 0,
+   "titulo": "Present perfect vs past simple"
+  },
+  {
+   "k": "3eso/lgl",
+   "a": 0,
+   "t": 1,
+   "titulo": "A oración simple"
+  },
+  {
+   "k": "3eso/mus",
+   "a": 2,
+   "t": 0,
+   "titulo": "Romanticismo"
+  },
+  {
+   "k": "3eso/orat",
+   "a": 2,
+   "t": 0,
+   "titulo": "Voz, corpo e emoción"
+  },
+  {
+   "k": "3eso/xh",
+   "a": 0,
+   "t": 0,
+   "titulo": "Sectores económicos"
+  },
+  {
+   "k": "4eso/bx",
+   "a": 1,
+   "t": 0,
+   "titulo": "Evolución"
+  },
+  {
+   "k": "4eso/ccla",
+   "a": 1,
+   "t": 1,
+   "titulo": "Mitoloxía"
+  },
+  {
+   "k": "4eso/expa",
+   "a": 2,
+   "t": 0,
+   "titulo": "Proxecto artístico"
+  },
+  {
+   "k": "4eso/filo",
+   "a": 1,
+   "t": 0,
+   "titulo": "A persoa e a socialización"
+  },
+  {
+   "k": "4eso/fopp",
+   "a": 1,
+   "t": 0,
+   "titulo": "Itinerarios formativos"
+  },
+  {
+   "k": "4eso/fq",
+   "a": 0,
+   "t": 0,
+   "titulo": "Formulación inorgánica"
+  },
+  {
+   "k": "4eso/lcl",
+   "a": 0,
+   "t": 0,
+   "titulo": "Relaciones semánticas"
+  },
+  {
+   "k": "4eso/le",
+   "a": 0,
+   "t": 1,
+   "titulo": "Modals of deduction"
+  },
+  {
+   "k": "4eso/lgl",
+   "a": 0,
+   "t": 1,
+   "titulo": "Textos xornalísticos"
+  },
+  {
+   "k": "4eso/mata",
+   "a": 0,
+   "t": 1,
+   "titulo": "Matemática financeira"
+  },
+  {
+   "k": "4eso/mus",
+   "a": 0,
+   "t": 0,
+   "titulo": "Música e medios de comunicación"
+  },
+  {
+   "k": "4eso/orat",
+   "a": 2,
+   "t": 0,
+   "titulo": "Voz, corpo e emoción"
+  },
+  {
+   "k": "4eso/xh",
+   "a": 0,
+   "t": 2,
+   "titulo": "A Revolución Industrial"
+  },
+  {
+   "k": "1bac/anat",
+   "a": 0,
+   "t": 1,
+   "titulo": "Dixestivo e metabolismo"
+  },
+  {
+   "k": "1bac/da1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Debuxo do natural"
+  },
+  {
+   "k": "1bac/ef",
+   "a": 2,
+   "t": 1,
+   "titulo": "Medio natural"
+  },
+  {
+   "k": "3eso/ef",
+   "a": 2,
+   "t": 0,
+   "titulo": "Expresión e ritmo"
+  },
+  {
+   "k": "3eso/epva",
+   "a": 2,
+   "t": 0,
+   "titulo": "Deseño gráfico"
+  },
+  {
+   "k": "3eso/evce",
+   "a": 0,
+   "t": 1,
+   "titulo": "Emocións e valores"
+  },
+  {
+   "k": "4eso/eemp",
+   "a": 2,
+   "t": 0,
+   "titulo": "O mercado de traballo"
+  },
+  {
+   "k": "4eso/ef",
+   "a": 1,
+   "t": 0,
+   "titulo": "Táctica en deportes colectivos"
+  },
+  {
+   "k": "4eso/lat",
+   "a": 1,
+   "t": 0,
+   "titulo": "Presente e imperfecto"
+  },
+  {
+   "k": "4eso/matb",
+   "a": 0,
+   "t": 1,
+   "titulo": "Polinomios e fraccións alxébricas"
+  },
+  {
+   "k": "4eso/tec",
+   "a": 2,
+   "t": 0,
+   "titulo": "Instalacións na vivenda"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 0,
+   "t": 1,
+   "titulo": "Histoloxía"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Polígonos"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 1,
+   "t": 0,
+   "titulo": "Macroeconomía"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 0,
+   "t": 1,
+   "titulo": "Coñecemento e verdade"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Morfoloxía nominal"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 1,
+   "t": 0,
+   "titulo": "Imperialismo e Primeira Guerra Mundial"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Tradución"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Oración compuesta"
+  },
+  {
+   "k": "1bac/le1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Essay writing"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Séculos Escuros e Rexurdimento"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Funcións"
+  },
+  {
+   "k": "2bac/fis",
+   "a": 1,
+   "t": 1,
+   "titulo": "Indución"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 1,
+   "t": 0,
+   "titulo": "Crise do Antigo Réxime"
+  },
+  {
+   "k": "2eso/ef",
+   "a": 1,
+   "t": 1,
+   "titulo": "Deportes de raqueta"
+  },
+  {
+   "k": "2eso/fq",
+   "a": 1,
+   "t": 0,
+   "titulo": "Mesturas e disolucións"
+  },
+  {
+   "k": "2eso/lcl",
+   "a": 2,
+   "t": 1,
+   "titulo": "Textos expositivos y argumentativos"
+  },
+  {
+   "k": "2eso/le2",
+   "a": 2,
+   "t": 0,
+   "titulo": "L'imparfait"
+  },
+  {
+   "k": "2eso/lgl",
+   "a": 1,
+   "t": 2,
+   "titulo": "A narrativa"
+  },
+  {
+   "k": "2eso/mus",
+   "a": 2,
+   "t": 0,
+   "titulo": "Música e tecnoloxía"
+  },
+  {
+   "k": "2eso/td",
+   "a": 2,
+   "t": 0,
+   "titulo": "Programación"
+  },
+  {
+   "k": "2eso/xh",
+   "a": 2,
+   "t": 2,
+   "titulo": "Poboación"
+  },
+  {
+   "k": "3eso/ccla",
+   "a": 2,
+   "t": 0,
+   "titulo": "Linguas e literatura"
+  },
+  {
+   "k": "3eso/cfin",
+   "a": 2,
+   "t": 1,
+   "titulo": "Educación para o consumo"
+  },
+  {
+   "k": "3eso/edix",
+   "a": 2,
+   "t": 1,
+   "titulo": "Ética e seguridade dixital"
+  },
+  {
+   "k": "3eso/fq",
+   "a": 2,
+   "t": 2,
+   "titulo": "Fontes de enerxía"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 0,
+   "t": 1,
+   "titulo": "Sujeto y predicado"
+  },
+  {
+   "k": "3eso/le",
+   "a": 0,
+   "t": 1,
+   "titulo": "Used to"
+  },
+  {
+   "k": "3eso/lgl",
+   "a": 0,
+   "t": 2,
+   "titulo": "Lírica galego-portuguesa"
+  },
+  {
+   "k": "3eso/mus",
+   "a": 2,
+   "t": 1,
+   "titulo": "Música do século XX e actual"
+  },
+  {
+   "k": "3eso/orat",
+   "a": 2,
+   "t": 1,
+   "titulo": "O debate"
+  },
+  {
+   "k": "4eso/bx",
+   "a": 1,
+   "t": 1,
+   "titulo": "Ecoloxía"
+  },
+  {
+   "k": "4eso/ccla",
+   "a": 2,
+   "t": 0,
+   "titulo": "Linguas e literatura"
+  },
+  {
+   "k": "4eso/filo",
+   "a": 1,
+   "t": 1,
+   "titulo": "Coñecemento e verdade"
+  },
+  {
+   "k": "4eso/fopp",
+   "a": 2,
+   "t": 0,
+   "titulo": "Mundo laboral"
+  },
+  {
+   "k": "4eso/fq",
+   "a": 0,
+   "t": 2,
+   "titulo": "Enlace químico"
+  },
+  {
+   "k": "4eso/lcl",
+   "a": 0,
+   "t": 1,
+   "titulo": "Oración compuesta: coordinación"
+  },
+  {
+   "k": "4eso/le",
+   "a": 1,
+   "t": 0,
+   "titulo": "Third conditional"
+  },
+  {
+   "k": "4eso/lgl",
+   "a": 1,
+   "t": 1,
+   "titulo": "Xeración Nós e vangardas"
+  },
+  {
+   "k": "4eso/mata",
+   "a": 1,
+   "t": 0,
+   "titulo": "Ecuacións e sistemas"
+  },
+  {
+   "k": "4eso/mus",
+   "a": 2,
+   "t": 0,
+   "titulo": "Música e tecnoloxía"
+  },
+  {
+   "k": "4eso/orat",
+   "a": 2,
+   "t": 1,
+   "titulo": "O debate"
+  },
+  {
+   "k": "4eso/xh",
+   "a": 1,
+   "t": 0,
+   "titulo": "Imperialismo"
+  },
+  {
+   "k": "1bac/anat",
+   "a": 1,
+   "t": 1,
+   "titulo": "Coordinación e regulación"
+  },
+  {
+   "k": "3eso/ef",
+   "a": 0,
+   "t": 0,
+   "titulo": "Planificación do adestramento"
+  },
+  {
+   "k": "3eso/epva",
+   "a": 0,
+   "t": 1,
+   "titulo": "Cor e simbolismo"
+  },
+  {
+   "k": "3eso/evce",
+   "a": 1,
+   "t": 0,
+   "titulo": "Dereitos humanos"
+  },
+  {
+   "k": "4eso/eemp",
+   "a": 2,
+   "t": 1,
+   "titulo": "O Estado e a economía"
+  },
+  {
+   "k": "4eso/ef",
+   "a": 1,
+   "t": 1,
+   "titulo": "Deportes de adversario"
+  },
+  {
+   "k": "4eso/lat",
+   "a": 1,
+   "t": 1,
+   "titulo": "3ª declinación"
+  },
+  {
+   "k": "4eso/matb",
+   "a": 2,
+   "t": 2,
+   "titulo": "Probabilidade"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 1,
+   "t": 0,
+   "titulo": "Fisioloxía vexetal"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Tanxencias"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 1,
+   "t": 1,
+   "titulo": "Diñeiro e política monetaria"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 1,
+   "t": 0,
+   "titulo": "Metafísica"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Morfoloxía verbal"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 1,
+   "t": 1,
+   "titulo": "Totalitarismos"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Historia e cultura de Roma"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Literatura medieval y renacentista"
+  },
+  {
+   "k": "1bac/lgl1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Comezos do século XX"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Límites e continuidade"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 1,
+   "t": 1,
+   "titulo": "Estado liberal"
+  },
+  {
+   "k": "2eso/ef",
+   "a": 2,
+   "t": 0,
+   "titulo": "Danza e expresión"
+  },
+  {
+   "k": "2eso/fq",
+   "a": 1,
+   "t": 2,
+   "titulo": "Reaccións químicas"
+  },
+  {
+   "k": "2eso/lgl",
+   "a": 2,
+   "t": 0,
+   "titulo": "Complementos verbais"
+  },
+  {
+   "k": "2eso/td",
+   "a": 2,
+   "t": 1,
+   "titulo": "Seguridade dixital"
+  },
+  {
+   "k": "3eso/ccla",
+   "a": 2,
+   "t": 1,
+   "titulo": "Arte e urbanismo"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 0,
+   "t": 2,
+   "titulo": "Literatura medieval"
+  },
+  {
+   "k": "3eso/le",
+   "a": 1,
+   "t": 0,
+   "titulo": "Passive voice"
+  },
+  {
+   "k": "3eso/lgl",
+   "a": 1,
+   "t": 1,
+   "titulo": "Os Séculos Escuros"
+  },
+  {
+   "k": "4eso/bx",
+   "a": 2,
+   "t": 0,
+   "titulo": "Tectónica de placas"
+  },
+  {
+   "k": "4eso/ccla",
+   "a": 2,
+   "t": 1,
+   "titulo": "Arte e urbanismo"
+  },
+  {
+   "k": "4eso/fq",
+   "a": 1,
+   "t": 0,
+   "titulo": "Reaccións e mol"
+  },
+  {
+   "k": "4eso/lcl",
+   "a": 1,
+   "t": 0,
+   "titulo": "Subordinación"
+  },
+  {
+   "k": "4eso/le",
+   "a": 1,
+   "t": 1,
+   "titulo": "Passive and causative"
+  },
+  {
+   "k": "4eso/lgl",
+   "a": 2,
+   "t": 0,
+   "titulo": "Literatura de posguerra"
+  },
+  {
+   "k": "4eso/mata",
+   "a": 2,
+   "t": 1,
+   "titulo": "Estatística e probabilidade"
+  },
+  {
+   "k": "4eso/mus",
+   "a": 2,
+   "t": 1,
+   "titulo": "Proxecto musical"
+  },
+  {
+   "k": "4eso/xh",
+   "a": 1,
+   "t": 2,
+   "titulo": "Entreguerras"
+  },
+  {
+   "k": "3eso/ef",
+   "a": 0,
+   "t": 1,
+   "titulo": "Primeiros auxilios"
+  },
+  {
+   "k": "3eso/epva",
+   "a": 1,
+   "t": 0,
+   "titulo": "Polígonos"
+  },
+  {
+   "k": "3eso/evce",
+   "a": 1,
+   "t": 1,
+   "titulo": "Igualdade e diversidade"
+  },
+  {
+   "k": "4eso/eemp",
+   "a": 0,
+   "t": 1,
+   "titulo": "Finanzas persoais"
+  },
+  {
+   "k": "4eso/ef",
+   "a": 2,
+   "t": 0,
+   "titulo": "Montaxes expresivas"
+  },
+  {
+   "k": "4eso/lat",
+   "a": 0,
+   "t": 1,
+   "titulo": "1ª e 2ª declinación"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 1,
+   "t": 1,
+   "titulo": "Fisioloxía animal"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Curvas técnicas"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 2,
+   "t": 0,
+   "titulo": "Comercio internacional"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 1,
+   "t": 1,
+   "titulo": "O ser humano"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Sintaxe"
+  },
+  {
+   "k": "1bac/hmc",
+   "a": 2,
+   "t": 0,
+   "titulo": "Segunda Guerra Mundial"
+  },
+  {
+   "k": "1bac/lat1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Etimoloxía"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Barroco"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Estatística bidimensional"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 1,
+   "t": 2,
+   "titulo": "Restauración"
+  },
+  {
+   "k": "2eso/fq",
+   "a": 2,
+   "t": 2,
+   "titulo": "A enerxía"
+  },
+  {
+   "k": "2eso/lgl",
+   "a": 2,
+   "t": 1,
+   "titulo": "Textos expositivos"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 1,
+   "t": 0,
+   "titulo": "Complementos del verbo"
+  },
+  {
+   "k": "3eso/le",
+   "a": 1,
+   "t": 1,
+   "titulo": "Relative clauses"
+  },
+  {
+   "k": "3eso/lgl",
+   "a": 1,
+   "t": 2,
+   "titulo": "O Rexurdimento"
+  },
+  {
+   "k": "4eso/lcl",
+   "a": 2,
+   "t": 0,
+   "titulo": "Modernismo y 98"
+  },
+  {
+   "k": "4eso/le",
+   "a": 2,
+   "t": 0,
+   "titulo": "Reported speech"
+  },
+  {
+   "k": "4eso/lgl",
+   "a": 2,
+   "t": 1,
+   "titulo": "Literatura actual"
+  },
+  {
+   "k": "4eso/xh",
+   "a": 2,
+   "t": 1,
+   "titulo": "A Guerra Fría"
+  },
+  {
+   "k": "3eso/ef",
+   "a": 1,
+   "t": 0,
+   "titulo": "Deportes colectivos"
+  },
+  {
+   "k": "3eso/epva",
+   "a": 1,
+   "t": 1,
+   "titulo": "Sistemas de representación"
+  },
+  {
+   "k": "3eso/evce",
+   "a": 2,
+   "t": 0,
+   "titulo": "Democracia e cidadanía"
+  },
+  {
+   "k": "4eso/ef",
+   "a": 2,
+   "t": 1,
+   "titulo": "Medio natural"
+  },
+  {
+   "k": "4eso/lat",
+   "a": 2,
+   "t": 0,
+   "titulo": "Historia e sociedade de Roma"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 2,
+   "t": 0,
+   "titulo": "Estrutura da Terra e tectónica"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Sistemas de representación"
+  },
+  {
+   "k": "1bac/eco",
+   "a": 2,
+   "t": 1,
+   "titulo": "Desequilibrios económicos"
+  },
+  {
+   "k": "1bac/filo",
+   "a": 2,
+   "t": 0,
+   "titulo": "Ética"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Mitoloxía e cultura"
+  },
+  {
+   "k": "1bac/lcl1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Siglos XVIII y XIX"
+  },
+  {
+   "k": "1bac/macs1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Probabilidade"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 2,
+   "t": 0,
+   "titulo": "II República e Guerra Civil"
+  },
+  {
+   "k": "2eso/lgl",
+   "a": 2,
+   "t": 2,
+   "titulo": "Poesía e teatro"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 1,
+   "t": 1,
+   "titulo": "Clases de oraciones"
+  },
+  {
+   "k": "3eso/le",
+   "a": 2,
+   "t": 0,
+   "titulo": "Second conditional"
+  },
+  {
+   "k": "4eso/le",
+   "a": 2,
+   "t": 1,
+   "titulo": "Phrasal verbs"
+  },
+  {
+   "k": "3eso/ef",
+   "a": 2,
+   "t": 1,
+   "titulo": "Medio natural"
+  },
+  {
+   "k": "3eso/epva",
+   "a": 2,
+   "t": 1,
+   "titulo": "Fotografía e cinema"
+  },
+  {
+   "k": "3eso/evce",
+   "a": 2,
+   "t": 1,
+   "titulo": "Desenvolvemento sustentable"
+  },
+  {
+   "k": "4eso/ef",
+   "a": 0,
+   "t": 0,
+   "titulo": "Programa de condición física"
+  },
+  {
+   "k": "4eso/lat",
+   "a": 2,
+   "t": 1,
+   "titulo": "Léxico latino no galego"
+  },
+  {
+   "k": "1bac/bxca",
+   "a": 2,
+   "t": 1,
+   "titulo": "Ecosistemas e medio ambiente"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Normalización"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Léxico grego"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 2,
+   "t": 1,
+   "titulo": "Franquismo"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 1,
+   "t": 2,
+   "titulo": "El Renacimiento"
+  },
+  {
+   "k": "2bac/hesp",
+   "a": 2,
+   "t": 2,
+   "titulo": "Transición e democracia"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 2,
+   "t": 0,
+   "titulo": "Textos argumentativos"
+  },
+  {
+   "k": "3eso/lcl",
+   "a": 2,
+   "t": 2,
+   "titulo": "El Barroco: Cervantes"
   }
  ]
 }
