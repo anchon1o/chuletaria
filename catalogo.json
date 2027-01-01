@@ -1308,6 +1308,84 @@
     "vd-cont": "Contador da auga"
    },
    "arquivo": "extra7.js"
+  },
+  "penta": {
+   "descricion": "Pentagrama en clave de sol con escala do4-do5",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "nt-c4": "Do",
+    "nt-d4": "Re",
+    "nt-e4": "Mi",
+    "nt-f4": "Fa",
+    "nt-g4": "Sol",
+    "nt-a4": "La",
+    "nt-b4": "Si",
+    "nt-c5": "Do agudo"
+   },
+   "arquivo": "extra8.js"
+  },
+  "armaduras": {
+   "descricion": "Seis armaduras: 1-3 sostidos e 1-3 bemois",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ar-s1": "Sol M / mi m",
+    "ar-s2": "Re M / si m",
+    "ar-s3": "La M / fa# m",
+    "ar-b1": "Fa M / re m",
+    "ar-b2": "Sib M / sol m",
+    "ar-b3": "Mib M / do m"
+   },
+   "arquivo": "extra8.js"
+  },
+  "voz": {
+   "descricion": "Aparato fonador en corte: nariz, padal, lingua, larinxe, pulmóns, diafragma",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "vz-nas": "Cavidade nasal",
+    "vz-pad": "Padal duro",
+    "vz-vel": "Padal brando",
+    "vz-lin": "Lingua",
+    "vz-lar": "Larinxe (cordas vogais)",
+    "vz-pul": "Pulmóns",
+    "vz-dia": "Diafragma"
+   },
+   "arquivo": "extra8.js"
+  },
+  "elipse": {
+   "descricion": "Elipse con focos, eixes e radios vectores",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "ep-foc": "Foco",
+    "ep-may": "Eixe maior",
+    "ep-men": "Eixe menor",
+    "ep-rad": "Radio vector"
+   },
+   "arquivo": "extra8.js"
+  },
+  "diedrico": {
+   "descricion": "Planos de proxección con un punto P",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "dd-pv": "Plano vertical",
+    "dd-ph": "Plano horizontal",
+    "dd-lt": "Liña de terra",
+    "dd-p": "Punto P",
+    "dd-p1": "Proxección horizontal",
+    "dd-p2": "Proxección vertical"
+   },
+   "arquivo": "extra8.js"
+  },
+  "teatrog": {
+   "descricion": "Teatro grego en planta",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "tg-cav": "Bancada (théatron)",
+    "tg-orq": "Orquestra",
+    "tg-esc": "Escena (skené)",
+    "tg-par": "Párodos (entrada do coro)",
+    "tg-alt": "Altar de Dioniso"
+   },
+   "arquivo": "extra8.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"

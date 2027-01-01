@@ -2847,6 +2847,350 @@
    "titulo": "Probabilidade",
    "data": "2027-01-01T14:55:10.000Z",
    "arquivo": "extra7.js"
+  },
+  {
+   "k": "1bac/am1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Ritmo, melodía e harmonía",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/am2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Formas musicais",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/ctv2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Técnica vocal avanzada",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/ctv1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Respiración e emisión",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Trazados fundamentais",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/dt2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Xeometría proxectiva e curvas",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 0,
+   "t": 0,
+   "titulo": "Alfabeto grego",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/gre2",
+   "a": 0,
+   "t": 0,
+   "titulo": "Sintaxe e tradución",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lpm",
+   "a": 0,
+   "t": 0,
+   "titulo": "Ritmo e métrica",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/hmd",
+   "a": 0,
+   "t": 0,
+   "titulo": "Antigüidade, Idade Media e Renacemento",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lun",
+   "a": 0,
+   "t": 0,
+   "titulo": "Literatura antiga e medieval",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/ldram",
+   "a": 0,
+   "t": 0,
+   "titulo": "Teatro grego e latino",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/am1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Formas musicais",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/am2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Estilos históricos",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/ctv2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Repertorio",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/ctv1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Repertorio coral",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Polígonos",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/dt2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Sistema diédrico",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 0,
+   "t": 1,
+   "titulo": "Morfoloxía nominal",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/gre2",
+   "a": 1,
+   "t": 0,
+   "titulo": "Literatura grega",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lpm",
+   "a": 0,
+   "t": 1,
+   "titulo": "Lectura melódica",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/hmd",
+   "a": 1,
+   "t": 0,
+   "titulo": "Barroco e Clasicismo",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lun",
+   "a": 1,
+   "t": 0,
+   "titulo": "Renacemento, Barroco e Ilustración",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/ldram",
+   "a": 1,
+   "t": 0,
+   "titulo": "Shakespeare, Molière e teatro clásico",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/am1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Análise auditiva",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/am2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Música do século XX e actual",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/ctv2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Concerto",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/ctv1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Interpretación en grupo",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Tanxencias",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/dt2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Axonometría e normalización",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 1,
+   "t": 0,
+   "titulo": "Morfoloxía verbal",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/gre2",
+   "a": 2,
+   "t": 0,
+   "titulo": "Pervivencia grega",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lpm",
+   "a": 1,
+   "t": 0,
+   "titulo": "Intervalos, escalas e acordes",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/hmd",
+   "a": 2,
+   "t": 0,
+   "titulo": "Romanticismo, século XX e danza",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lun",
+   "a": 2,
+   "t": 0,
+   "titulo": "Romanticismo, Realismo e século XX",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "2bac/ldram",
+   "a": 2,
+   "t": 0,
+   "titulo": "Teatro contemporáneo",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Curvas técnicas",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 1,
+   "t": 1,
+   "titulo": "Sintaxe",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/lpm",
+   "a": 2,
+   "t": 0,
+   "titulo": "Creación e improvisación",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Sistemas de representación",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 2,
+   "t": 0,
+   "titulo": "Mitoloxía e cultura",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/dt1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Normalización",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
+  },
+  {
+   "k": "1bac/gre1",
+   "a": 2,
+   "t": 1,
+   "titulo": "Léxico grego",
+   "data": "2027-01-01T15:12:44.000Z",
+   "arquivo": "extra8.js"
   }
  ],
  "cola": [
@@ -2911,18 +3255,6 @@
    "titulo": "O universo e o sistema solar"
   },
   {
-   "k": "1bac/am1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Ritmo, melodía e harmonía"
-  },
-  {
-   "k": "2bac/am2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Formas musicais"
-  },
-  {
    "k": "1eso/ef",
    "a": 0,
    "t": 1,
@@ -2941,22 +3273,10 @@
    "titulo": "Fotografía"
   },
   {
-   "k": "2bac/ctv2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Técnica vocal avanzada"
-  },
-  {
    "k": "1eso/lcl",
    "a": 0,
    "t": 0,
    "titulo": "La comunicación"
-  },
-  {
-   "k": "1bac/ctv1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Respiración e emisión"
   },
   {
    "k": "2bac/cxer",
@@ -2989,12 +3309,6 @@
    "titulo": "Se présenter"
   },
   {
-   "k": "1bac/dt1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Trazados fundamentais"
-  },
-  {
    "k": "2bac/des",
    "a": 0,
    "t": 0,
@@ -3011,12 +3325,6 @@
    "a": 0,
    "t": 0,
    "titulo": "Xeometría plana"
-  },
-  {
-   "k": "2bac/dt2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Xeometría proxectiva e curvas"
   },
   {
    "k": "1eso/mat",
@@ -3055,46 +3363,10 @@
    "titulo": "Arte antiga e medieval"
   },
   {
-   "k": "1bac/gre1",
-   "a": 0,
-   "t": 0,
-   "titulo": "Alfabeto grego"
-  },
-  {
-   "k": "2bac/gre2",
-   "a": 0,
-   "t": 0,
-   "titulo": "Sintaxe e tradución"
-  },
-  {
-   "k": "1bac/lpm",
-   "a": 0,
-   "t": 0,
-   "titulo": "Ritmo e métrica"
-  },
-  {
-   "k": "2bac/hmd",
-   "a": 0,
-   "t": 0,
-   "titulo": "Antigüidade, Idade Media e Renacemento"
-  },
-  {
-   "k": "1bac/lun",
-   "a": 0,
-   "t": 0,
-   "titulo": "Literatura antiga e medieval"
-  },
-  {
    "k": "1bac/mxer",
    "a": 0,
    "t": 0,
    "titulo": "Números e álxebra na vida cotiá"
-  },
-  {
-   "k": "2bac/ldram",
-   "a": 0,
-   "t": 0,
-   "titulo": "Teatro grego e latino"
   },
   {
    "k": "1bac/part",
@@ -3157,18 +3429,6 @@
    "titulo": "Minerais e rochas"
   },
   {
-   "k": "1bac/am1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Formas musicais"
-  },
-  {
-   "k": "2bac/am2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Estilos históricos"
-  },
-  {
    "k": "1eso/ef",
    "a": 1,
    "t": 1,
@@ -3187,22 +3447,10 @@
    "titulo": "Cinema"
   },
   {
-   "k": "2bac/ctv2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Repertorio"
-  },
-  {
    "k": "1eso/lcl",
    "a": 0,
    "t": 1,
    "titulo": "Clases de palabras"
-  },
-  {
-   "k": "1bac/ctv1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Repertorio coral"
   },
   {
    "k": "2bac/cxer",
@@ -3235,12 +3483,6 @@
    "titulo": "Articles et genre"
   },
   {
-   "k": "1bac/dt1",
-   "a": 0,
-   "t": 1,
-   "titulo": "Polígonos"
-  },
-  {
    "k": "2bac/des",
    "a": 1,
    "t": 0,
@@ -3257,12 +3499,6 @@
    "a": 1,
    "t": 0,
    "titulo": "Sistemas de representación"
-  },
-  {
-   "k": "2bac/dt2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Sistema diédrico"
   },
   {
    "k": "1eso/mat",
@@ -3301,46 +3537,10 @@
    "titulo": "Arte moderna"
   },
   {
-   "k": "1bac/gre1",
-   "a": 0,
-   "t": 1,
-   "titulo": "Morfoloxía nominal"
-  },
-  {
-   "k": "2bac/gre2",
-   "a": 1,
-   "t": 0,
-   "titulo": "Literatura grega"
-  },
-  {
-   "k": "1bac/lpm",
-   "a": 0,
-   "t": 1,
-   "titulo": "Lectura melódica"
-  },
-  {
-   "k": "2bac/hmd",
-   "a": 1,
-   "t": 0,
-   "titulo": "Barroco e Clasicismo"
-  },
-  {
-   "k": "1bac/lun",
-   "a": 1,
-   "t": 0,
-   "titulo": "Renacemento, Barroco e Ilustración"
-  },
-  {
    "k": "1bac/mxer",
    "a": 1,
    "t": 0,
    "titulo": "Funcións e modelos"
-  },
-  {
-   "k": "2bac/ldram",
-   "a": 1,
-   "t": 0,
-   "titulo": "Shakespeare, Molière e teatro clásico"
   },
   {
    "k": "1bac/part",
@@ -3403,18 +3603,6 @@
    "titulo": "Os seres vivos e a súa clasificación"
   },
   {
-   "k": "1bac/am1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Análise auditiva"
-  },
-  {
-   "k": "2bac/am2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Música do século XX e actual"
-  },
-  {
    "k": "1eso/ef",
    "a": 2,
    "t": 0,
@@ -3433,22 +3621,10 @@
    "titulo": "Medios audiovisuais e publicidade"
   },
   {
-   "k": "2bac/ctv2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Concerto"
-  },
-  {
    "k": "1eso/lcl",
    "a": 0,
    "t": 2,
    "titulo": "Los géneros literarios"
-  },
-  {
-   "k": "1bac/ctv1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Interpretación en grupo"
   },
   {
    "k": "2bac/cxer",
@@ -3481,12 +3657,6 @@
    "titulo": "Présent des verbes en -er"
   },
   {
-   "k": "1bac/dt1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Tanxencias"
-  },
-  {
    "k": "2bac/des",
    "a": 2,
    "t": 0,
@@ -3503,12 +3673,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Normalización e deseño"
-  },
-  {
-   "k": "2bac/dt2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Axonometría e normalización"
   },
   {
    "k": "1eso/mat",
@@ -3547,46 +3711,10 @@
    "titulo": "Arte contemporánea"
   },
   {
-   "k": "1bac/gre1",
-   "a": 1,
-   "t": 0,
-   "titulo": "Morfoloxía verbal"
-  },
-  {
-   "k": "2bac/gre2",
-   "a": 2,
-   "t": 0,
-   "titulo": "Pervivencia grega"
-  },
-  {
-   "k": "1bac/lpm",
-   "a": 1,
-   "t": 0,
-   "titulo": "Intervalos, escalas e acordes"
-  },
-  {
-   "k": "2bac/hmd",
-   "a": 2,
-   "t": 0,
-   "titulo": "Romanticismo, século XX e danza"
-  },
-  {
-   "k": "1bac/lun",
-   "a": 2,
-   "t": 0,
-   "titulo": "Romanticismo, Realismo e século XX"
-  },
-  {
    "k": "1bac/mxer",
    "a": 2,
    "t": 0,
    "titulo": "Estatística e probabilidade"
-  },
-  {
-   "k": "2bac/ldram",
-   "a": 2,
-   "t": 0,
-   "titulo": "Teatro contemporáneo"
   },
   {
    "k": "1bac/part",
@@ -3661,12 +3789,6 @@
    "titulo": "La famille, la maison"
   },
   {
-   "k": "1bac/dt1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Curvas técnicas"
-  },
-  {
    "k": "1eso/lgl",
    "a": 1,
    "t": 0,
@@ -3689,18 +3811,6 @@
    "a": 2,
    "t": 0,
    "titulo": "Expresión"
-  },
-  {
-   "k": "1bac/gre1",
-   "a": 1,
-   "t": 1,
-   "titulo": "Sintaxe"
-  },
-  {
-   "k": "1bac/lpm",
-   "a": 2,
-   "t": 0,
-   "titulo": "Creación e improvisación"
   },
   {
    "k": "1bac/te1",
@@ -3733,12 +3843,6 @@
    "titulo": "Le futur proche"
   },
   {
-   "k": "1bac/dt1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Sistemas de representación"
-  },
-  {
    "k": "1eso/lgl",
    "a": 1,
    "t": 1,
@@ -3761,12 +3865,6 @@
    "a": 2,
    "t": 1,
    "titulo": "Medio natural"
-  },
-  {
-   "k": "1bac/gre1",
-   "a": 2,
-   "t": 0,
-   "titulo": "Mitoloxía e cultura"
   },
   {
    "k": "1bac/te1",
@@ -3793,12 +3891,6 @@
    "titulo": "Les loisirs"
   },
   {
-   "k": "1bac/dt1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Normalización"
-  },
-  {
    "k": "1eso/lgl",
    "a": 1,
    "t": 2,
@@ -3809,12 +3901,6 @@
    "a": 2,
    "t": 1,
    "titulo": "Figuras planas: perímetros e áreas"
-  },
-  {
-   "k": "1bac/gre1",
-   "a": 2,
-   "t": 1,
-   "titulo": "Léxico grego"
   },
   {
    "k": "1eso/bx",
