@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="claude:search" content="Xogo educativo en primeira persona: es un alumno nun exame e axudas a copiar aos compañeiros mentres vixías ao profe. Organizado segundo o currículo galego da ESO e do Bacharelato (cursos, modalidades, materias, tres avaliacións, recuperacións e extraordinaria), con preguntas reais que se responden de memoria, coa chuleta ou buscando no libro. Ilustración vectorial plana dunha aula, tipografía clara; controis táctiles con dous dedos, teclado ou mando.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--desk:light-dark(#e6dccb,#231d19);--paper:#fbfaf3;--line:#d3dff1;--ink:#1f2f7a;--red:#d23a2e;--hi:#ffe45c;--board:#2d4535;--chalk:#eef2e4;--muted:#5a6190}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -53,18 +53,13 @@ h1,h2{font-family:Lexend,sans-serif;margin:0;line-height:1.05}
 @media (max-width:640px){#menu .paper{grid-template-columns:1fr}}
 </style>
 <section id="menu" class="screen on">
+  <svg id="aulaM" aria-hidden="true"></svg>
   <div class="paper">
     <div class="flag" id="flag"></div>
-    <div>
-      <h1>Chuletaria</h1>
-      <p class="tag" data-t="tag"></p>
-      <div class="ctrl" id="ctrl"></div>
-      <p class="note" data-t="sample"></p>
-    </div>
-    <div>
-      <h2 style="font-size:30px;margin:6px 0 8px" data-t="choose"></h2>
-      <div class="courses" id="courses"></div>
-    </div>
+    <h1>Chuletaria</h1>
+    <p class="tag" data-t="tag"></p>
+    <div class="courses" id="courses"></div>
+    <div class="ctrl" id="ctrl"></div>
   </div>
 </section>
 
@@ -128,7 +123,7 @@ h1,h2{font-family:Lexend,sans-serif;margin:0;line-height:1.05}
 .shake{animation:sh .3s}@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 </style>
 <section id="study" class="screen">
-  <header><h2 data-t="before"></h2><span class="hint" data-t="studyHint"></span></header>
+  <header><button class="back" id="stBack" aria-label="Atrás"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="stT"></h2><span class="hint" id="stH"></span></header>
   <div id="cards"></div>
   <footer><span id="cnt"></span><button class="btn" id="go" data-t="toExam"></button></footer>
 </section>
@@ -195,127 +190,29 @@ h1,h2{font-family:Lexend,sans-serif;margin:0;line-height:1.05}
 #flash.on{box-shadow:inset 0 0 0 12px var(--red)}
 #rot{display:none;position:fixed;inset:0;background:var(--desk);z-index:20;align-items:center;justify-content:center;font-size:26px;text-align:center;padding:20px}
 
-/* teacher states */
-#tBack,#tFront,#tQ,#tAlert{transition:opacity .08s}
-.t-board #tFront,.t-board #tQ,.t-board #tAlert{opacity:0}
-.t-turn #tFront,.t-turn #tAlert,.t-back #tFront,.t-back #tAlert{opacity:0}
-.t-turn #tBody{transform:scaleX(.55)}
-.t-watch #tBack,.t-watch #tQ{opacity:0}
-.t-watch:not(.angry) #tAlert{opacity:0}
-.t-back #tQ{opacity:0}
-#tBody{transform-box:fill-box;transform-origin:center;transition:transform .2s}
-#pupils{animation:look 2.2s ease-in-out infinite alternate}
-@keyframes look{0%{transform:translateX(-3px)}100%{transform:translateX(3px)}}
-#arm{transform-box:fill-box;transform-origin:5% 92%}
-.t-board #arm,.t-peek #arm{animation:write .7s ease-in-out infinite}
-@keyframes write{0%{transform:rotate(0)}25%{transform:rotate(-7deg) translateY(-1px)}50%{transform:rotate(-2deg)}75%{transform:rotate(-9deg) translateY(1px)}100%{transform:rotate(0)}}
-#tPeek{opacity:0;transition:opacity .12s}.t-peek #tPeek{opacity:1}
-.t-peek #tFront,.t-peek #tQ,.t-peek #tAlert{opacity:0}
-.t-near #tBack,.t-near #tQ{opacity:0}.t-near:not(.angry) #tAlert{opacity:0}
-.mate .mouth{transition:d .2s}
 </style>
 <section id="game" class="screen">
   <div id="hud">
     <button class="ib" id="quit" aria-label="Menú"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <span class="clock" id="clock">2:30</span>
-    <div class="sus"><span data-t="sus"></span><div class="bar"><i id="susBar"></i></div></div>
+    <span id="xiz"><svg viewBox="0 0 34 26" width="34" height="26"><path class="on" d="M5 15q3-8 6 0t6 0t6 0t6 0"/><path class="off" d="M17 6v8M17 19.5v.2"/></svg></span>
+    <div class="sus"><svg viewBox="0 0 24 24"><path d="M2 12s4-6.5 10-6.5S22 12 22 12s-4 6.5-10 6.5S2 12 2 12z" fill="#fff" stroke="#24324a" stroke-width="2"/><circle cx="12" cy="12" r="3.6" fill="#e76f51"/></svg><div class="bar"><i id="susBar"></i></div></div>
     <span class="sp"></span>
     <button class="dbtn" id="delivB" data-t="deliver"></button>
     <button class="dbtn ff" id="ffB" hidden><svg viewBox="0 0 24 24"><path d="M4 6l8 6-8 6zM12 6l8 6-8 6z"/></svg><span data-t="finish"></span></button>
     <button class="ib" id="pauseB" aria-label="Pausa"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button>
     <button class="ib" id="snd" aria-label="Son"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="sndW" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></button>
   </div>
-  <div class="side" id="sideL">
-    <div class="mate"><div class="bub" id="bub0"></div><svg viewBox="0 0 120 130" id="mate0"></svg></div>
-    <button class="big" id="eyes" aria-label="Ollar"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span data-t="look"></span></button>
-    <div class="lbl"></div>
-  </div>
-  <div class="mid">
-  <div class="front" id="front"></div>
-  <div class="view">
-    <div id="pauseO"><b data-t="pause"></b><button class="btn" id="resume" data-t="resume"></button></div>
-    <div class="world" id="world">
-      <div class="pane class">
-        <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" id="room">
-<defs>
- <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7d1"/><stop offset="1" stop-color="#e7d6b8"/></linearGradient>
- <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#355f52"/><stop offset="1" stop-color="#284b41"/></linearGradient>
- <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ec"/><stop offset="1" stop-color="#e6f3f4"/></linearGradient>
- <radialGradient id="ao" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#24324a" stop-opacity=".25"/><stop offset="1" stop-color="#24324a" stop-opacity="0"/></radialGradient>
- <clipPath id="bodyClip"><path d="M-34 222C-36 174-28 148 0 146C28 148 36 174 34 222Z"/></clipPath>
-</defs>
-<rect width="400" height="220" fill="url(#wall)"/>
-<rect y="150" width="400" height="70" fill="#dcc7a4"/>
-<!-- ventá -->
-<g transform="translate(8 26)"><rect width="40" height="90" rx="3" fill="#fbf8f0"/><rect x="4" y="4" width="32" height="82" fill="url(#sky)"/><path d="M20 4v82M4 45h32" stroke="#fbf8f0" stroke-width="3"/><path d="M6 70q6-8 12-2t14-4v22H6z" fill="#9cc7a0" opacity=".7"/></g>
-<!-- encerado -->
-<rect x="58" y="16" width="284" height="104" rx="4" fill="#b07a46"/>
-<rect x="63" y="21" width="274" height="94" rx="2" fill="url(#board)"/>
-<g stroke="#eef2e4" stroke-linecap="round" fill="none" opacity=".75" stroke-width="1.6">
- <path d="M80 60h70M80 74c14-4 30 4 46 0M80 88h58"/>
- <path d="M220 38c7 0 7 12 0 12M236 36v18M246 45h20M276 38l12 14M288 38l-12 14M220 70h80M220 86c20-5 40 5 60-2"/>
-</g>
-<text x="80" y="46" font-family="Lexend,sans-serif" font-weight="700" font-size="17" fill="#eef2e4" opacity=".85">EXAME</text>
-<rect x="70" y="113" width="260" height="4" rx="2" fill="#8a5a31"/>
-<rect x="96" y="110" width="10" height="3" rx="1" fill="#fbf8f0"/>
-<!-- reloxo -->
-<g transform="translate(372 40)"><circle r="16" fill="#fbf8f0" stroke="#24324a" stroke-width="2.5"/><g stroke="#24324a" stroke-linecap="round"><path d="M0-11v3M11 0h-3M0 11v-3M-11 0h3" stroke-width="1.5"/><path id="hMin" d="M0 0V-9" stroke-width="2"/><path id="hSec" d="M0 0L6 6" stroke="#e76f51" stroke-width="1.2"/></g><circle r="1.6" fill="#24324a"/></g>
-<!-- profe -->
-<g id="teacher" transform="translate(200 0)">
- <ellipse cx="0" cy="222" rx="40" ry="6" fill="url(#ao)"/>
- <g id="tBody">
-  <path d="M-34 222C-36 174-28 148 0 146C28 148 36 174 34 222Z" fill="#2a9d8f"/>
-  <g clip-path="url(#bodyClip)"><path d="M10 140C26 160 30 190 26 230H60V140Z" fill="#21857a"/></g>
-  <rect x="-6" y="130" width="12" height="18" rx="4" fill="#dfa883"/>
-  <g id="tBack">
-   <path d="M-12 148l12 16 12-16" fill="#21857a"/>
-   <g id="arm"><path d="M22 156C34 140 38 122 34 104" stroke="#2a9d8f" stroke-width="10" stroke-linecap="round" fill="none"/>
-   <circle cx="34" cy="100" r="5.5" fill="#f2c9a5"/><rect x="32" y="91" width="4" height="7" rx="1" fill="#fbf8f0"/></g>
-   <ellipse cx="0" cy="114" rx="20" ry="22" fill="#4a3226"/>
-   <path d="M-14 104c6-8 22-8 28 0" stroke="#5e4234" stroke-width="3" fill="none" stroke-linecap="round"/>
-   <circle cx="0" cy="92" r="9" fill="#5e4234"/>
-   <g id="tPeek"><path d="M-20 106C-23 118-20 128-12 134C-6 136-1 133 1 128C0 116-6 106-14 101z" fill="#f2c9a5"/><path d="M-21 116l-5 6 5 2z" fill="#e8b48f"/>
-    <ellipse cx="-11" cy="115" rx="3.6" ry="4" fill="#fff"/><circle cx="-12.4" cy="115.6" r="2.2" fill="#24324a"/><circle cx="-11.6" cy="114.6" r=".7" fill="#fff"/>
-    <path d="M-18 109.5h12v11h-12z" stroke="#24324a" stroke-width="1.3" fill="none"/><path id="tPBrow" d="M-18 106l11 2" stroke="#4a3226" stroke-width="2" stroke-linecap="round"/><path d="M-12 128q4 1 7-1" stroke="#a5523e" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
-  </g>
-  <g id="tFront">
-   <path d="M-10 146l10 14 10-14z" fill="#fbf8f0"/>
-   <ellipse cx="-20" cy="116" rx="3.5" ry="5" fill="#e8b48f"/><ellipse cx="20" cy="116" rx="3.5" ry="5" fill="#e8b48f"/>
-   <ellipse cx="0" cy="114" rx="20" ry="22" fill="#f2c9a5"/>
-   <path d="M-20 112c-2-22 40-22 40 0c-4-9-12-13-20-13s-16 4-20 13z" fill="#4a3226"/>
-   <circle cx="0" cy="92" r="8" fill="#4a3226"/>
-   <circle cx="-11" cy="124" r="4" fill="#e8907a" opacity=".35"/><circle cx="11" cy="124" r="4" fill="#e8907a" opacity=".35"/>
-   <ellipse cx="-7.5" cy="116" rx="4.2" ry="4.6" fill="#fff"/><ellipse cx="7.5" cy="116" rx="4.2" ry="4.6" fill="#fff"/>
-   <g id="pupils"><circle cx="-7.5" cy="117" r="2.4" fill="#24324a"/><circle cx="7.5" cy="117" r="2.4" fill="#24324a"/><circle cx="-6.6" cy="116" r=".8" fill="#fff"/><circle cx="8.4" cy="116" r=".8" fill="#fff"/></g>
-   <g fill="none" stroke="#24324a" stroke-width="1.3"><rect x="-13.5" y="110.5" width="11" height="11" rx="4"/><rect x="2.5" y="110.5" width="11" height="11" rx="4"/><path d="M-2.5 115h5"/></g>
-   <path id="tBrow" d="M-13 106q5-2 10 0M3 106q5-2 10 0" stroke="#4a3226" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-   <path id="tMouth" d="M-5 128q5 3 10 0" stroke="#a5523e" stroke-width="2" fill="none" stroke-linecap="round"/>
-  </g>
- </g>
- <g id="tQ"><circle cx="34" cy="84" r="10" fill="#e9c46a"/><text x="34" y="89" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="14" fill="#24324a">?</text></g>
-<g id="tAlert"><circle cx="34" cy="84" r="10" fill="#e76f51"/><text x="34" y="89" text-anchor="middle" font-family="Lexend,sans-serif" font-weight="800" font-size="14" fill="#fff">!</text></g>
-</g>
-<!-- mesa do profe -->
-<g id="tdesk"><rect x="120" y="176" width="160" height="10" rx="3" fill="#b9814d"/><rect x="126" y="186" width="148" height="40" fill="#a56f40"/><rect x="250" y="164" width="18" height="12" rx="2" fill="#e76f51"/><rect x="232" y="168" width="20" height="8" rx="1" fill="#3f7fbf"/><circle cx="142" cy="170" r="6" fill="#d94b3b"/><path d="M142 164q2-4 5-4" stroke="#5a8f4a" stroke-width="1.5" fill="none"/></g>
-<!-- cabezas da fila de diante -->
-<g id="fheads"><g><path d="M-6 222c0-22 18-32 40-32s40 10 40 32z" fill="#3f7fbf"/><circle cx="34" cy="182" r="20" fill="#7b4b2a"/><path d="M14 180c4-14 36-14 40 0" stroke="#8d5a35" stroke-width="3" fill="none"/></g>
-<g><path d="M330 222c0-22 18-32 40-32s40 10 40 32z" fill="#e9c46a"/><circle cx="370" cy="182" r="20" fill="#d8b25a"/><path d="M352 172c6 20 30 22 36 0" stroke="#c59b44" stroke-width="3" fill="none"/></g></g></svg>
-        <div class="toast" id="tSay"></div>
-      </div>
-      <div class="pane sheet paper" style="border-radius:0">
-        <div class="tabs" id="tabs"></div>
-        <div id="content"></div>
-        <div class="toast" id="toast"></div>
-      </div>
-    </div>
-  </div>
-  </div>
-  <div class="side" id="sideR">
-    <div class="mate"><div class="bub" id="bub1"></div><svg viewBox="0 0 120 130" id="mate1"></svg></div>
-    <button class="big" id="pass" aria-label="Pasar"><div class="ring" id="ring"></div><svg viewBox="0 0 24 24"><path d="M7 12V5.5a1.5 1.5 0 0 1 3 0V11M10 10V4a1.5 1.5 0 0 1 3 0v7M13 10.5V5a1.5 1.5 0 0 1 3 0v7M16 11V8a1.5 1.5 0 0 1 3 0v6c0 4-3 7-7 7s-6-2-8-5l-1.5-2.5a1.5 1.5 0 0 1 2.6-1.5L7 15"/></svg><span data-t="pass"></span></button>
-    <div class="lbl"></div>
-  </div>
+  <svg id="aula" aria-hidden="true"></svg>
+  <div id="desk"><svg id="lapis" viewBox="0 0 190 60"><path d="M14 30L150 30" stroke="#3a1f14" stroke-opacity=".28" stroke-width="15" stroke-linecap="round" transform="translate(3 7)"/><path d="M26 22H146V36H26Z" fill="#e3a63c"/><path d="M26 31H146V36H26Z" fill="#bd8124"/><path d="M26 22L6 29L26 36Z" fill="#f3dcb4"/><path d="M13 26.5L6 29L13 31.5Z" fill="#24324a"/><path d="M146 22h9v14h-9z" fill="#c9ccd4"/><path d="M155 22h8q6 0 6 7t-6 7h-8z" fill="#e76f51"/></svg><div class="sheetw"><div class="tabs" id="tabs"></div><div id="content"></div><div class="toast" id="toast"></div></div></div>
+  <div id="ped"><div class="pb"></div><div class="pc"></div><div class="pt"><i></i></div></div>
+  <button class="big" id="eyes" aria-label="Ollar"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span data-t="look"></span></button>
+  <button class="big" id="pass" aria-label="Pasar"><div class="ring" id="ring"></div><svg viewBox="0 0 24 24"><path d="M7 12V5.5a1.5 1.5 0 0 1 3 0V11M10 10V4a1.5 1.5 0 0 1 3 0v7M13 10.5V5a1.5 1.5 0 0 1 3 0v7M16 11V8a1.5 1.5 0 0 1 3 0v6c0 4-3 7-7 7s-6-2-8-5l-1.5-2.5a1.5 1.5 0 0 1 2.6-1.5L7 15"/></svg><span data-t="pass"></span></button>
+  <div id="notaD"></div>
+  <div id="msg"></div>
+  <div id="pauseO"></div>
 </section>
+<div id="chuV"></div>
 <style id="look">
 /* ESTILO "plano amable · aula": crema + tinta azul pizarra, verde azulado, coral, mostaza; sen contorno negro; Lexend */
 :root{--desk:#f4ecdd;--paper:#fffdf8;--ink:#24324a;--red:#e76f51;--hi:#f2d27a;--teal:#2a9d8f;--muted:#6b7488;--line:#e8e1d4}
@@ -571,10 +468,11 @@ h1,h2{font-family:Lexend,sans-serif;font-weight:800;letter-spacing:-.01em}
     <h1 id="endT"></h1>
     <div class="sum" id="sum"></div>
     <div id="review"></div>
-    <div class="endb"><button class="btn alt" id="toMenu" data-t="backSubj"></button><button class="btn" id="again" data-t="again"></button></div>
+    <div class="endb"><button class="btn alt" id="redo" data-t="redo"></button><button class="btn alt" id="toMenu" data-t="backSubj"></button><button class="btn" id="again" data-t="again"></button></div>
   </div>
 </section>
 
+<link rel="stylesheet" href="aula.css">
 <script src="figs.js"></script>
 <script src="chuletas.js"></script>
 <script src="mapas_datos.js"></script>
@@ -586,6 +484,8 @@ h1,h2{font-family:Lexend,sans-serif;font-weight:800;letter-spacing:-.01em}
 <script src="xeo.js"></script>
 <script src="figq.js"></script>
 <script src="extra.js"></script>
+<script src="chuletas2.js"></script>
+<script src="aula.js"></script>
 <script>
 {
 // ---------- textos ----------
@@ -648,7 +548,12 @@ eu:{choose:"Aukeratu maila",sample:"Galiziako curriculumaren egitura (LOMLOE). G
  soon:"Laster",pend:"Hurrengo ikasturterako gainditu gabe",prep:"Prestatzen ({n} galdera)",noTopics:"Gaiak zehazteke",passed:"Gaindituta",failed:"Gainditu gabe",backSubj:"Ikasgaira itzuli",
  noExtra:"DBHn ez dago ezohikorik: berreskuratzen ez duzuna gainditu gabe geratzen da.",bacExtra:"Azken nota 5era iristen ez bada, ekaineko ezohikoa duzu (ikasgai osoa sartzen da).",
  topicsNote:"Gai orientagarriak: ikastetxe bakoitzak bere programazioan banatzen ditu.",legend:"● galderekin · ○ prestatzen",mod:"Modalitatea",pause:"Pausa",resume:"Jarraitu",deliver:"Entregatu",deliverQ:"Azterketa entregatu? Ezingo dituzu erantzunak aldatu.",cancel:"Utzi",delivered:"Azterketa entregatuta. Lagunei laguntzen jarraituko duzu?",keep:"Laguntzen jarraitu",finish:"Amaitu",deliveredTag:"Entregatuta",bookNoPass:"Liburua irekita ezin duzu ezer pasatu",noUse:"Honek ez dit balio…",chuLost:"Txuletarik gabe geratu zara",studyHint:"Egin zure txuleta: aukeratu liburuko gai bat. Gainerakoa, liburura.",clsHint:"Ukitu fitxa bat taldez aldatzeko",chuNone:"txuletarik gabe"}};
-for(const l in T2)Object.assign(T[l],T2[l]);
+const T3={
+gl:{clean:"Limpo!",close:"Por pouco!",streak:"{n} seguidas",sure:"Seguro?…",learn:"Estudar",learnH:"Abre cada chuleta, tápaa e proba a lembrala.",hide:"Tapar e lembrar",showA:"Ver todo",take:"Levar esta",drop:"Deixala",redo:"Repetir as falladas",review:"Repasar",allOk:"Todo ben! Nada que repasar.",okn:"{n} ben",practice:"Repaso",best:"Mellor racha",space:"Espazo",hold:"(mantén premido)",mark:"marcar",stL:"Stick esq. ↑",stR:"Stick der."},
+es:{clean:"¡Limpio!",close:"¡Por poco!",streak:"{n} seguidas",sure:"¿Seguro?…",learn:"Estudiar",learnH:"Abre cada chuleta, tápala y prueba a recordarla.",hide:"Tapar y recordar",showA:"Ver todo",take:"Llevar esta",drop:"Dejarla",redo:"Repetir las falladas",review:"Repasar",allOk:"¡Todo bien! Nada que repasar.",okn:"{n} bien",practice:"Repaso",best:"Mejor racha",space:"Espacio",hold:"(mantén pulsado)",mark:"marcar",stL:"Stick izq. ↑",stR:"Stick der."},
+ca:{clean:"Net!",close:"Per poc!",streak:"{n} seguides",sure:"Segur?…",learn:"Estudiar",learnH:"Obre cada xuleta, tapa-la i prova de recordar-la.",hide:"Tapar i recordar",showA:"Veure-ho tot",take:"Portar aquesta",drop:"Deixar-la",redo:"Repetir les fallades",review:"Repassar",allOk:"Tot bé! Res a repassar.",okn:"{n} bé",practice:"Repàs",best:"Millor ratxa",space:"Espai",hold:"(mantén premut)",mark:"marcar",stL:"Stick esq. ↑",stR:"Stick dret"},
+eu:{clean:"Garbi!",close:"Ia-ia!",streak:"{n} jarraian",sure:"Ziur?…",learn:"Ikasi",learnH:"Ireki txuleta bakoitza, estali eta saiatu gogoratzen.",hide:"Estali eta gogoratu",showA:"Ikusi dena",take:"Hau eraman",drop:"Utzi",redo:"Huts egindakoak errepikatu",review:"Errepasatu",allOk:"Dena ondo! Ez dago errepasatzekorik.",okn:"{n} ondo",practice:"Errepasoa",best:"Bolada onena",space:"Zuriunea",hold:"(eduki sakatuta)",mark:"markatu",stL:"Ezk. sticka ↑",stR:"Esk. sticka"}};
+for(const l in T2)Object.assign(T[l],T2[l],T3[l]);
 
 const FLAG={gl:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><path d="M0 0h5l25 16v4h-5L0 4z" fill="#0b8fd0"/></svg>',
 es:'<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#c60b1e"/><rect y="5" width="30" height="10" fill="#ffc400"/></svg>',
@@ -669,12 +574,13 @@ let AC=null,NB=null;
 function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();const n=AC.sampleRate;NB=AC.createBuffer(1,n,n);const d=NB.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC}
 function noise(dur,f,q,g,type='bandpass'){if(muted||!AC)return;const s=AC.createBufferSource();s.buffer=NB;const fl=AC.createBiquadFilter();fl.type=type;fl.frequency.value=f;fl.Q.value=q;const gn=AC.createGain();const n=AC.currentTime;gn.gain.setValueAtTime(g,n);gn.gain.exponentialRampToValueAtTime(.0001,n+dur);s.connect(fl).connect(gn).connect(AC.destination);s.start(n,Math.random()*.5,dur+.05)}
 function tone(f,dur,g,type='sine',delay=0){if(muted||!AC)return;const o=AC.createOscillator(),gn=AC.createGain(),n=AC.currentTime+delay;o.type=type;o.frequency.value=f;gn.gain.setValueAtTime(0,n);gn.gain.linearRampToValueAtTime(g,n+.02);gn.gain.exponentialRampToValueAtTime(.0001,n+dur);o.connect(gn).connect(AC.destination);o.start(n);o.stop(n+dur+.05)}
-const sfx={chalk:()=>noise(rnd(.04,.11),rnd(2500,4200),3,.05),ehem:()=>{tone(150,.12,.18,'triangle');tone(120,.18,.18,'triangle',.16)},psst:()=>noise(.35,6000,1,.07,'highpass'),paper:()=>noise(.25,1800,.8,.08),steps:()=>{[0,.32,.64,.96].forEach(d=>tone(65,.12,.28,'sine',d))},bad:()=>{tone(220,.25,.15,'square');tone(160,.35,.15,'square',.2)},tick:()=>tone(880,.05,.05)};
+const sfx={chalk:()=>noise(rnd(.04,.11),rnd(2500,4200),3,.05),ehem:()=>{tone(150,.12,.18,'triangle');tone(120,.18,.18,'triangle',.16)},psst:()=>noise(.35,6000,1,.07,'highpass'),paper:()=>noise(.25,1800,.8,.08),steps:()=>{[0,.32,.64,.96].forEach(d=>tone(65,.12,.28,'sine',d))},bad:()=>{tone(220,.25,.15,'square');tone(160,.35,.15,'square',.2)},tick:()=>tone(880,.05,.05),good:n=>{[0,4,7,12].slice(0,2+Math.min(2,n)).forEach((k,i)=>tone(523*2**(k/12),.16,.09,'triangle',i*.07))},heart:()=>{tone(58,.12,.3);tone(50,.14,.24,'sine',.16)},grab:()=>{noise(.12,2600,1,.1);tone(420,.07,.06,'triangle')}};
 
 // ---------- menú ----------
 function applyLang(){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
  const pad=navigator.getGamepads&&[...navigator.getGamepads()].some(Boolean),touch=matchMedia('(pointer:coarse)').matches;
- $('ctrl').innerHTML=[['ctrlP',touch],['ctrlK',!touch&&!pad],['ctrlT',pad]].map(([k,me])=>`<p class="${me?'me':''}">${T[lang][k]}</p>`).join('');
+ const IE='<svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',IH='<svg viewBox="0 0 24 24">'+$('pass').querySelector('svg').innerHTML+'</svg>',kb=x=>`<kbd>${x}</kbd>`;
+ $('ctrl').innerHTML=`<span>${IE}${pad?kb(t('stL')):touch?'':kb(t('space'))}${t('look')}</span><span>${IH}${pad?kb(t('stR')):touch?'':kb('F')}${t('pass')}</span><span>${t('hold')}</span>${touch||pad?'':`<span>${kb('1–4')}${t('mark')}</span>`}`;
  $('courses').innerHTML=COURSES.map(c=>`<button data-c="${c.id}">${esc(c.name[LI()])}<small>${countC(c)}</small></button>`).join('');
  drawFlag();if(S.on)renderSheet();if($('course').classList.contains('on'))drawCourse();if($('subject').classList.contains('on'))drawSubject();}
 function drawFlag(){const f=$('flag');f.innerHTML=`<button aria-label="${lang}" data-l="${lang}">${FLAG[lang]}</button>`+Object.keys(FLAG).filter(l=>l!==lang).map(l=>`<button class="more" aria-label="${l}" data-l="${l}">${FLAG[l]}</button>`).join('')}
@@ -720,17 +626,17 @@ function drawSubject(){const k=CUR.key,c=COURSES.find(x=>x.id===CUR.c),tp=TOP[k]
  $('avals').innerHTML=[0,1,2].map(i=>{const n=nQ(k,i),b=g?best(g,i):null,can=n>=MINQ;
   return `<div class="av"><h3>${t('aval',i+1)}${b!=null?`<b class="${b>=5?'ok':''}">${fmt(b)}</b>`:''}</h3>
   <ul>${tp?tp[i].map(x=>`<li>${esc(x)}</li>`).join(''):`<li>${t('noTopics')}</li>`}</ul>
-  ${can?`<button class="btn" data-a="${i}" data-kind="a">${t('exam')}</button>`:`<span class="prep">${t('prep',n)}</span>`}
-  ${can&&b!=null&&b<5?`<button class="btn alt" data-a="${i}" data-kind="r">${t('recup')}</button>`:''}</div>`}).join('');
+  ${can?`<div class="avb"><button class="btn alt" data-a="${i}" data-kind="l">${t('learn')}</button><button class="btn" data-a="${i}" data-kind="a">${t('exam')}</button>${b!=null&&b<5?`<button class="btn alt" data-a="${i}" data-kind="r">${t('recup')}</button>`:''}</div>`:`<span class="prep">${n?t('prep',n):t('soon')}</span>`}</div>`}).join('');
  const f=finalOf(k);let h='';
  if(f!=null){h+=`<span>${t('final')}</span><b class="${f>=5?'ok':''}">${fmt(f)}</b><span>${f>=5?t('passed'):c.bac?t('failed'):t('pend')}</span>`;
   if(f<5&&c.bac&&nQ(k)>=MINQ)h+=`<button class="btn" data-a="-1" data-kind="x">${t('extra')}</button>`}
  h+=`<span class="legend" style="flex-basis:100%">${c.bac?t('bacExtra'):t('noExtra')}</span>`;$('fin').innerHTML=h}
 function examFrom(e){const b=e.target.closest('button[data-kind]');if(!b)return;ac();const a=+b.dataset.a,kind=b.dataset.kind;
- const pool=a<0?BANK[CUR.key].flat():BANK[CUR.key][a];const V_=['hot','ord','rel','mix','cls'],vis=shuffle(pool.filter(o=>V_.includes(o.ty))).slice(0,6);EX={key:CUR.key,a,kind,pool:shuffle(vis.concat(shuffle(pool.filter(o=>!V_.includes(o.ty))).slice(0,8-vis.length)))};startStudy()}
+ EX={key:CUR.key,a,kind,pool:pickPool(a)};startStudy()}
+function pickPool(a){const pool=a<0?BANK[CUR.key].flat():BANK[CUR.key][a];const V_=['hot','ord','rel','mix','cls'],vis=shuffle(pool.filter(o=>V_.includes(o.ty))).slice(0,6);return shuffle(vis.concat(shuffle(pool.filter(o=>!V_.includes(o.ty))).slice(0,8-vis.length)))}
 $('avals').addEventListener('click',examFrom);$('fin').addEventListener('click',examFrom);
 let EX=null;
-function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));document.body.classList.toggle('playing',id==='game')}
+function show(id){closeV();document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===id));document.body.classList.toggle('playing',id==='game');if(id==='menu')menuLoop()}
 
 // ---------- estudo: chuleta = un tema enteiro sacado do libro ----------
 let S={on:false},chuPick=null;
@@ -757,46 +663,53 @@ function bookPages(){const avs=EX.a<0?[0,1,2]:[EX.a],tp=TOP[EX.key],out=[];
  return out}
 // chuleta curta: frase do tema + esquema debuxado, ou filas «etiqueta → dato», ou (sen datos) 4 apuntamentos recortados
 const short=f=>{const m=f.match(/^.*?[.;](?=\s|$)/);return (m?m[0]:f).replace(/[.;]$/,'')};
-function chuHead(p){const sb=chuSub(p.ck,lang);return `<b class="ctit">${esc(p.title)}</b>${sb?`<i class="csub">${esc(sb)}</i>`:''}`}
-function chuBody(p){if(p.esq)return `<div class="esq">${p.esq(lang)}</div>`;const r=chuRows(p.ck,lang);if(r)return r;return `<div class="crows">${p.facts.slice(0,4).map(f=>`<div class="crow"><span>${esc(short(f))}</span></div>`).join('')}</div>`}
-function startStudy(){chuPick=null;EX.pages=bookPages();
- $('cards').innerHTML=EX.pages.map((p,i)=>`<button class="card topic" data-i="${i}">${chuHead(p)}${chuBody(p)}</button>`).join('');
+// un dato convértese en pezas: «a · b» = fichas, «a → b → c» = pasos, fórmulas resaltadas
+const forma=x=>{const e=esc(x);return /^[^a-záéíóúñç]{0,3}[\wº²³()/+\-−·×÷√∆ΔπλΩ ,.]{0,18}=[^a-záéíóúñç]*[^.]{0,22}$/i.test(x)&&!/[a-záéíóúñ]{5,}/i.test(x)?`<i class="f">${e}</i>`:e};
+function valor(v){const st=v.split(' → ');if(st.length>2&&!v.includes(' · '))return {w:1,h:st.map(x=>`<i class="s">${esc(x)}</i>`).join('→')};
+ let ps=v.split(' · ');if(ps.length<2||/\d · \d/.test(v)&&!/[a-z]{3}/i.test(v))ps=[v];
+ if(ps.length===1){const cs=v.split(', ');if(cs.length>3&&cs.every(c=>c.length<24)&&!/[:;(]/.test(v))ps=cs}
+ return ps.length>1?{w:v.length>58,h:ps.map(x=>`<i class="p">${forma(x)}</i>`).join('')}:{w:v.length>70,h:forma(v)}}
+const cel=(l,v)=>{const q=valor(v);return `<div class="cel${q.w?' w':''}">${l?`<b>${esc(l)}</b>`:''}<div>${q.h}</div></div>`};
+function chuHead(p){let sb=chuSub(p.ck,lang);if(sb===p.title)sb='';return `<b class="ctit">${esc(p.title)}</b>${sb?`<i class="csub">${esc(sb)}</i>`:''}`}
+function chuBody(p){if(p.esq)return `<div class="esq">${p.esq(lang)}</div>`;const c=CHU[p.ck];
+ return `<div class="cels">${c?c.r.map(([l,v])=>cel(cpick(l,lang),cpick(v,lang))).join(''):p.facts.slice(0,4).map(f=>{const s=short(f),m=s.match(/^(.{3,26}?)(?::| = ) ?(.+)$/);return m?cel(m[1],m[2]):cel('',s)}).join('')}</div>`}
+// o libro: esquema ou táboa de celas, e debaixo os datos soltos en puntos (ou en táboa se son «a · b · c»)
+function bookBody(pg){const tb=pg.facts.filter(f=>f.split(' · ').length>2),ls=pg.facts.filter(f=>!tb.includes(f)),T_=tb.length>2;
+ const li=(T_?ls:pg.facts).map(f=>{const s=esc(f).replace(/\.$/,''),m=s.match(/^([^:.]{3,34}):\s(.+)$/);return `<li>${m?`<b>${m[1]}</b>: ${m[2]}`:s}</li>`}).join('');
+ return `${pg.esq||CHU[pg.ck]?chuBody(pg):''}${T_?`<table>${tb.map(f=>`<tr>${f.replace(/\.$/,'').split(' · ').map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</table>`:''}${li?`<ul>${li}</ul>`:''}`}
+function startStudy(){chuPick=null;EX.pages=bookPages();const L=EX.kind==='l';$('stT').textContent=t(L?'learn':'before');$('stH').textContent=t(L?'learnH':'studyHint');$('cnt').hidden=L;
+ $('cards').innerHTML=EX.pages.map((p,i)=>`<button class="card topic" data-i="${i}"><span class="n">${i+1}</span>${chuHead(p)}</button>`).join('');
  updCnt();show('study')}
-function updCnt(){$('cnt').textContent=t('chu')+': '+(chuPick==null?t('chuNone'):EX.pages[chuPick].title)}
-$('cards').addEventListener('click',e=>{const c=e.target.closest('.card');if(!c)return;const i=+c.dataset.i;
- document.querySelectorAll('#cards .card').forEach(x=>x.classList.remove('sel'));
- if(chuPick===i)chuPick=null;else{chuPick=i;c.classList.add('sel');sfx.paper()}updCnt()});
-$('go').addEventListener('click',()=>{ac();startGame()});
+function updCnt(){$('cnt').textContent=t('chu')+': '+(chuPick==null?t('chuNone'):EX.pages[chuPick].title);document.querySelectorAll('#cards .card').forEach((c,i)=>c.classList.toggle('sel',i===chuPick))}
+$('cards').addEventListener('click',e=>{const c=e.target.closest('.card');if(c){sfx.paper();openV(+c.dataset.i)}});
+$('go').addEventListener('click',()=>{ac();if(EX.kind==='l'){EX.kind='a';EX.pool=pickPool(EX.a);startStudy()}else startGame()});
+$('stBack').addEventListener('click',()=>{drawSubject();show('subject')});
+// visor: a chuleta enteira, para ler, tapar e lembrar, ou levar ao exame
+let V={i:0,tapa:false};
+function closeV(){$('chuV').classList.remove('on')}
+function openV(i,tapa){V={i,tapa:!!tapa};const p=EX.pages[i],ex=$('study').classList.contains('on')&&EX.kind!=='l',n=EX.pages.length;
+ $('chuV').innerHTML=`<div class="pp chu${V.tapa?' tapa':''}"><button class="x" data-v="x" aria-label="×">×</button>${chuHead(p)}${chuBody(p)}</div><div class="bb">${n>1?'<button class="btn alt ar" data-v="-1">◀</button>':''}<button class="btn alt" data-v="t">${t(V.tapa?'showA':'hide')}</button>${ex?`<button class="btn" data-v="k">${t(chuPick===i?'drop':'take')}</button>`:''}${n>1?'<button class="btn alt ar" data-v="1">▶</button>':''}</div>`;$('chuV').classList.add('on')}
+$('chuV').addEventListener('click',e=>{const c=e.target.closest('.tapa .cel,.tapa .esq');if(c){c.classList.toggle('v');sfx.tick();return}
+ const b=e.target.closest('[data-v]');if(!b){if(!e.target.closest('.pp'))closeV();return}const v=b.dataset.v;
+ if(v==='x')closeV();else if(v==='t')openV(V.i,!V.tapa);else if(v==='k'){chuPick=chuPick===V.i?null:V.i;sfx.paper();updCnt();closeV()}else{sfx.paper();openV((V.i+ +v+EX.pages.length)%EX.pages.length,V.tapa)}});
 
 // ---------- compañeiros ----------
 // 0 esquerda, 1 dereita, 2 diante-esquerda, 3 diante, 4 diante-dereita
-const CH=[{hair:'#7b4b2a',shirt:'#e76f51',st:'short'},{hair:'#2b2233',shirt:'#8b5fb0',st:'pony'},{hair:'#d8b25a',shirt:'#3f7fbf',st:'bun'},{hair:'#2a1f1d',shirt:'#e9c46a',st:'curly'},{hair:'#a0522d',shirt:'#6a994e',st:'long'}];
+const CH=GENTE;
 const DIR=[[-1,0],[1,0],[-.7,-.7],[0,-1],[.7,-.7]];
-function hairBack(c){const h=c.hair;return c.st==='long'?`<path d="M46 50c-6 14-6 30 0 40h48c6-10 6-26 0-40z" fill="${h}"/>`:c.st==='pony'?`<path d="M46 46c-10 6-12 24-6 34c2-10 4-20 10-26z" fill="${h}"/>`:''}
-function hairFront(c){const h=c.hair;
- if(c.st==='curly')return `<g fill="${h}"><circle cx="50" cy="44" r="8"/><circle cx="57" cy="35" r="8"/><circle cx="68" cy="31" r="8.5"/><circle cx="80" cy="34" r="8"/><circle cx="89" cy="43" r="7.5"/></g>`;
- if(c.st==='bun')return `<circle cx="70" cy="28" r="9" fill="${h}"/><path d="M48 52c-2-24 42-26 44-2c-8-8-14-10-22-10s-14 2-22 12z" fill="${h}"/>`;
- if(c.st==='pony')return `<path d="M44 52c-4-26 46-30 50-4c-8-8-22-12-32-10c-6 2-12 8-18 14z" fill="${h}"/>`;
- if(c.st==='long')return `<path d="M46 54c-4-28 48-30 48 0c-6-12-14-16-24-16s-18 4-24 16z" fill="${h}"/>`;
- return `<path d="M46 50c-4-24 44-28 48-2c-6-6-12-8-18-6c-8-6-20-4-30 8z" fill="${h}"/>`}
-function face(c,mood,look){const down=mood==='idle'?3:0;
- const eyes=mood==='happy'?`<path d="M62 54q3-4 6 0M74 54q3-4 6 0" stroke="#24324a" stroke-width="2" fill="none" stroke-linecap="round"/>`:
- `<ellipse cx="65" cy="54" rx="3.8" ry="4.2" fill="#fff"/><ellipse cx="77" cy="54" rx="3.8" ry="4.2" fill="#fff"/><circle cx="${65+look}" cy="${54+down}" r="2.3" fill="#24324a"/><circle cx="${77+look}" cy="${54+down}" r="2.3" fill="#24324a"/>${mood==='idle'?'<path d="M61 51.5q4-2 8 0M73 51.5q4-2 8 0" stroke="#f2c9a5" stroke-width="3.4"/>':`<circle cx="${66+look}" cy="53" r=".8" fill="#fff"/><circle cx="${78+look}" cy="53" r=".8" fill="#fff"/>`}`;
- const brow=mood==='sad'?'M61 46l7 2M74 48l7-2':'M61 47q4-2 8 0M73 47q4-2 8 0';
- const mouth=mood==='happy'?'<path d="M66 65q5 5 10 0z" fill="#a5523e"/>':mood==='sad'?'<path d="M66 67q5-4 10 0" stroke="#a5523e" stroke-width="2" fill="none" stroke-linecap="round"/>':mood==='ask'?'<ellipse cx="72" cy="66" rx="3" ry="2.4" fill="#a5523e"/>':'<path d="M67 66h8" stroke="#a5523e" stroke-width="2" stroke-linecap="round"/>';
- return `${hairBack(c)}<rect x="64" y="70" width="12" height="14" rx="4" fill="#dfa883"/><ellipse cx="70" cy="54" rx="22" ry="24" fill="#f2c9a5"/><ellipse cx="49" cy="56" rx="4" ry="6" fill="#e8b48f"/><ellipse cx="91" cy="56" rx="4" ry="6" fill="#e8b48f"/>
- ${hairFront(c)}<circle cx="62" cy="63" r="3.5" fill="#e8907a" opacity=".35"/><circle cx="82" cy="63" r="3.5" fill="#e8907a" opacity=".35"/>${eyes}<path d="${brow}" stroke="${c.hair}" stroke-width="2" fill="none" stroke-linecap="round"/>${mouth}`}
-function sideSVG(i,mood){const c=CH[i],sh=c.shirt,look=mood==='ask'||mood==='happy'?3:0;
- const arm=mood==='ask'?`<path d="M82 104C94 94 96 82 92 72" stroke="${sh}" stroke-width="12" stroke-linecap="round" fill="none"/><ellipse cx="90" cy="66" rx="7" ry="8" fill="#f2c9a5"/>`:`<path d="M86 102C98 106 106 110 112 116" stroke="${sh}" stroke-width="12" stroke-linecap="round" fill="none"/>`;
- return `<g ${i?'transform="translate(120 0) scale(-1 1)"':''}><g transform="translate(-14 -6) scale(1.2)"><path d="M30 124c0-30 14-44 38-44s36 14 36 44z" fill="${sh}"/><path d="M30 124c0-12 2-20 6-26 6 10 20 14 34 14s26-4 32-12c2 6 2 14 2 24z" fill="#000" opacity=".1"/>${face(c,mood,look)}${arm}</g>
- <rect x="0" y="112" width="120" height="18" fill="#c98d55"/><rect x="0" y="112" width="120" height="3" fill="#dba56c"/></g>`}
-function frontSVG(i,mood){const c=CH[i],h=c.hair;
- if(mood==='idle')return `<path d="M14 60c0-14 12-20 26-20s26 6 26 20z" fill="${c.shirt}"/><circle cx="40" cy="26" r="17" fill="${h}"/>${c.st==='bun'?`<circle cx="40" cy="8" r="7" fill="${h}"/>`:''}${c.st==='curly'?`<g fill="${h}"><circle cx="25" cy="22" r="7"/><circle cx="55" cy="22" r="7"/><circle cx="40" cy="11" r="8"/></g>`:''}${c.st==='long'?`<path d="M23 26c-2 12 0 20 4 26h26c4-6 6-14 4-26z" fill="${h}"/>`:''}<ellipse cx="22" cy="28" rx="2.5" ry="4" fill="#e8b48f"/><ellipse cx="58" cy="28" rx="2.5" ry="4" fill="#e8b48f"/>`;
- const hand=mood==='ask'?`<ellipse cx="${i===2?62:i===4?18:60}" cy="40" rx="6" ry="7" fill="#f2c9a5"/>`:'';
- return `<path d="M14 60c0-14 12-20 26-20s26 6 26 20z" fill="${c.shirt}"/><g transform="translate(-23 -20) scale(.9)">${face(c,mood,0)}</g>${hand}`}
-function setMate(i,mood,text,cls){$('mate'+i).innerHTML=i<2?sideSVG(i,mood):frontSVG(i,mood);$('bub'+i).innerHTML=text?`<div class="${cls||''}">${esc(text)}${cls==='ask'?'<i id="pat'+i+'"></i>':''}</div>`:''}
-$('front').innerHTML=[2,3,4].map(i=>`<div class="seat" data-p="${i}"><svg viewBox="0 0 80 60" id="mate${i}"></svg><div class="bub sb" id="bub${i}"></div></div>`).join('');
-function idleLater(who){setTimeout(()=>S.on&&!S.over&&(!S.req||S.req.who!==who)&&setMate(who,'idle'),1600)}
+const AU=Aula($('aula')),AM=Aula($('aulaM'),{menu:1});AM.title('Chuletaria');AM.fix(.74);
+const relay=()=>{if($('game').classList.contains('on'))AU.layout();if($('menu').classList.contains('on'))AM.layout()};addEventListener('resize',relay);
+let mLast=0,mS={st:'board',t:3};
+function menuLoop(){AM.layout();cancelAnimationFrame(menuLoop.r);const f=n=>{if(!$('menu').classList.contains('on'))return;const dt=Math.min(.05,(n-mLast)/1000);mLast=n;mS.t-=dt;
+ if(mS.t<0){const nx={board:Math.random()<.5?'peek':'turn',peek:'board',turn:'watch',watch:'board'}[mS.st];if(nx==='watch')[2,3,4].forEach(i=>AM.mate(i,'idle'));else if(nx==='board'){const w=2+(Math.random()*3|0);[2,3,4].forEach(i=>AM.mate(i,i===w?'happy':'idle'))}mS={st:nx,t:{board:rnd(3,5),peek:1.1,turn:.7,watch:1.8}[nx]}}
+ AM.draw(mS.st,dt,{sus:0,pass:0});menuLoop.r=requestAnimationFrame(f)};menuLoop.r=requestAnimationFrame(f)}
+// tarxeta de quen pide (vista da mesa) e a mesma persoa na aula
+function setMate(i,mood,text,cls){AU.mate(i,mood,text);const p=$('ped');if(mood==='idle'){if(p._i===i){p.classList.remove('on');p._i=null}return}
+ if(mood==='scared'||S.req&&S.req.who!==i)return;p._i=i;p.className='on '+(i===1||i>2?'r ':'')+(cls==='ask'?'ask':'say');p.querySelector('.pb').textContent=text||'…';p.querySelector('.pc').innerHTML=`<svg viewBox="-60 -72 120 ${innerHeight<431?120:126}">${busto(i,mood,[0,1.5])}</svg>`}
+function idleLater(who){setTimeout(()=>S.on&&!S.over&&(!S.req||S.req.who!==who)&&setMate(who,'idle'),1700)}
+function msg(a,b,c){const m=$('msg');m.className=c||'';m.innerHTML=esc(a)+(b?`<small>${esc(b)}</small>`:'');void m.offsetWidth;m.classList.add('go')}
+const vib=p=>{try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}};
+$('notaD').innerHTML=NOTA;
 
 // ---------- xogo ----------
 const DUR=240;
@@ -804,19 +717,19 @@ function startGame(){const qs=EX.pool;
  $('ffB').hidden=true;S={on:true,order:shuffle(qs.map((_,i)=>i)),opt:qs.map(o=>o.ty==='vf'?['v','f']:VIS.includes(o.ty)?[]:shuffle([1,2,3,4])),shuf:qs.map(o=>o.ty==='ord'||o.ty==='rel'?shuffle(QL(o)[1].map((_,i)=>i)):o.ty==='cls'?shuffle(QL(o)[2].map((_,i)=>i)):null),relSel:null,ans:qs.map(()=>null),cur:0,tab:'exam',page:0,flip:0,
   time:DUR,sus:0,eyes:false,passP:0,req:null,cool:4,log:[],asked:CH.map(()=>new Set()),mateChu:CH.map(()=>null),
   chu:chuPick==null?null:EX.pages[chuPick],delivered:false,
-  tch:{st:'board',t:5,x:200,tx:200,fake:false,nz:0,front:false},chalk:0,over:false,warned:false};
- CH.forEach((_,i)=>setMate(i,'idle'));hideOvl();$('room').insertBefore($('teacher'),$('tdesk'));$('delivB').hidden=false;renderTabs();renderSheet();show('game');last=performance.now();requestAnimationFrame(loop)}
+  tch:{st:'board',t:5,fake:false},chalk:0,over:false,warned:false,snap:0,snapCd:0,streak:0,best:0,hb:0,hot:false};$('ped').className='';$('ped')._i=null;$('msg').className='';
+ CH.forEach((_,i)=>setMate(i,'idle'));hideOvl();$('delivB').hidden=false;renderTabs();renderSheet();show('game');AU.title(sname(CUR.sub));AU.layout();last=performance.now();requestAnimationFrame(loop)}
 function q(i){return QL(EX.pool[i])}
 function renderTabs(){$('tabs').innerHTML=['exam','chu','book'].map(k=>`<button data-tab="${k}" class="${S.tab===k?'on':''} ${k!=='exam'?'risk':''}">${t(k)}</button>`).join('')}
 function setTab(k){if(S.tab===k&&k!=='exam')k='exam';S.tab=k;if(k!=='exam'&&S.req)S.req.help=true;if(k!=='exam')sfx.paper();S.passP=0;renderTabs();renderSheet()}
-function renderSheet(){closeZoom();if(!S.on)return;const c=$('content');
+function renderSheet(){closeZoom();if(!S.on)return;const c=$('content');c.className='c-'+S.tab;
  if(S.tab==='exam'){const qi=S.order[S.cur],o=EX.pool[qi],Q=q(qi),rq=S.req?S.req.n:-1;
   c.innerHTML=`<div class="nums">${S.order.map((x,n)=>`<button data-n="${n}" class="${n===S.cur?'cur':''} ${answered(EX.pool[x],S.ans[x])?'done':''} ${n===rq?'req':''}">${n+1}</button>`).join('')}${S.delivered?`<span class="dtag">${t('deliveredTag')}</span>`:''}</div>
   <div class="qa t-${o.ty||'test'}${o.fig&&!o.ty?' wf':''}${['taboa','mundo'].includes(o.fig)?' wide':''}"><div class="qt"><small>${S.cur+1}.</small>${o.ty==='vf'?`<em>${VFQ[qLang(o)]}</em> `:''}${esc(Q[0])}</div>
   ${bodyOf(qi)}</div>`}
  else if(S.tab==='chu'){c.innerHTML=S.chu?`<div class="chu">${chuHead(S.chu)}${chuBody(S.chu)}</div>`:`<div class="chu"><p>${t(S.chuGiven?'chuLost':'empty')}</p></div>`}
  else{const P_=EX.pages,n=P_.length,p=Math.min(S.page,n-1),pg=P_[p];c.innerHTML=`<div class="book ${S.flip>0?'flip':''}"><h3><span>${esc(pg.title)}</span><span>${t('page')} ${p+1}/${n}</span></h3>
-  <div class="bk">${pg.esq?`<div class="esq">${pg.esq(lang)}</div>`:''}${pg.facts.map(f=>`<p>${esc(f)}</p>`).join('')}</div>
+  <div class="bk">${bookBody(pg)}</div>
   <div class="nav"><button data-pg="-1" aria-label="anterior">◀</button><button data-pg="1" aria-label="seguinte">▶</button></div></div>`}}
 function bodyOf(qi){const o=EX.pool[qi],Q=q(qi),a=S.ans[qi];
  if(o.ty==='hot'){let svg=FIG[o.fig](lang,o.fo||{});if(a&&a.ids[0])svg=svg.split(`data-id="${a.ids[0]}"`).join(`data-id="${a.ids[0]}" data-sel="1"`);if(a)svg=svg.replace(/<\/svg>$/,`<circle class="pin" cx="${a.x.toFixed(1)}" cy="${a.y.toFixed(1)}" r="6" fill="#24324a" stroke="#fff" stroke-width="2.5"/></svg>`);return `<div class="fig">${svg}</div><button class="zoomB" data-zoom="1" aria-label="zoom"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`}
@@ -836,7 +749,7 @@ function figTap(fig,e,qi){const svg=fig.querySelector('svg'),pt=svg.createSVGPoi
 // ampliar a figura dentro da columna central (sen tapar os botóns de mirar e pasar)
 function closeZoom(){const z=document.getElementById('zoomO');if(z)z.remove()}
 function openZoom(){closeZoom();const qi=S.order[S.cur],f=$('content').querySelector('.fig');if(!f)return;const z=document.createElement('div');z.id='zoomO';
- z.innerHTML=`<div class="zt">${esc(q(qi)[0])}</div><div class="fig">${f.innerHTML}</div><button class="zx" aria-label="x">×</button>`;document.querySelector('#game .mid').appendChild(z);
+ z.innerHTML=`<div class="zt">${esc(q(qi)[0])}</div><div class="fig">${f.innerHTML}</div><button class="zx" aria-label="x">×</button>`;document.querySelector('.sheetw').appendChild(z);
  z.addEventListener('click',e=>{if(e.target.closest('.zx')){closeZoom();return}const fg=e.target.closest('.fig');if(fg&&S.tab==='exam'){figTap(fg,e,qi);closeZoom()}})}
 $('content').addEventListener('click',e=>{const qi=S.order&&S.order[S.cur];
  const fig=e.target.closest('.fig');if(fig&&S.tab==='exam'){figTap(fig,e,qi);return}
@@ -894,59 +807,67 @@ function pollPad(){const gp=navigator.getGamepads?[...navigator.getGamepads()].f
 
 // ---------- profe ----------
 function teacher(dt){const T_=S.tch,prog=1-S.time/DUR,lv=Math.min(1,S.sus/100);T_.t-=dt;
- if(T_.st==='board'||T_.st==='peek'){T_.x+=(T_.tx-T_.x)*dt*1.5;S.chalk-=dt;if(S.chalk<=0){sfx.chalk();S.chalk=rnd(.07,.2)}}
- if(T_.st==='near')T_.x+=(200-T_.x)*(1-Math.exp(-2*dt));
- T_.nz+=((T_.st==='near'?1:0)-T_.nz)*(1-Math.exp(-3*dt));
+ if(T_.st==='board'||T_.st==='peek'){S.chalk-=dt;if(S.chalk<=0){sfx.chalk();S.chalk=rnd(.07,.2)}}
  // de reollo: sen deixar de escribir (a tiza segue soando); máis canto máis sospeita
  if(T_.st==='board'&&T_.t>1&&Math.random()<dt*(.03+lv*.45)){T_.st='peek';T_.rest=T_.t;T_.t=rnd(.9,1.5)-lv*.2;return}
  if(T_.t>0)return;
  if(T_.st==='peek'){T_.st='board';T_.t=Math.max(.8,T_.rest||2)}
  else if(T_.st==='board'){T_.st='turn';T_.fake=Math.random()<.15+lv*.15;T_.t=Math.max(.45,rnd(.85,1.15)-prog*.25-lv*.3);if(Math.random()<.55)sfx.ehem()}
- else if(T_.st==='turn'){if(T_.fake){T_.st='board';T_.t=rnd(3,5)-lv*1.5;T_.tx=rnd(90,310)}else{T_.st='watch';T_.t=rnd(1.5,2.8)+lv*2.5}}
+ else if(T_.st==='turn'){if(T_.fake){T_.st='board';T_.t=rnd(3,5)-lv*1.5}else{T_.st='watch';T_.t=rnd(1.5,2.8)+lv*2.5}}
  else if(T_.st==='watch'){if(lv>.4&&Math.random()<lv){T_.st='near';T_.t=rnd(3,5)+lv*2;sfx.steps()}else{T_.st='back';T_.t=.35}}
  else if(T_.st==='near'){T_.st='back';T_.t=.6}
- else{T_.st='board';T_.t=Math.max(1.5,rnd(4,8.5)-prog*2-lv*3);T_.tx=rnd(90,310)}}
+ else{T_.st='board';T_.t=Math.max(1.5,rnd(4,8.5)-prog*2-lv*3)}}
 
 // ---------- pedidos ----------
 function newRequest(){const opts=[];CH.forEach((_,w)=>{const mc=S.mateChu[w];S.order.forEach((qi,n)=>{const o=EX.pool[qi];if(S.asked[w].has(n))return;if(mc&&mc.a===o.a&&mc.t===(o.t||0))return;opts.push([w,n])})});
  if(!opts.length){S.cool=4;return}const [who,n]=opts[Math.random()*opts.length|0];S.asked[who].add(n);
  S.req={who,n,t:0,pat:30,help:S.tab!=='exam'};S.warned=false;sfx.psst();setMate(who,'ask',t('ask',n+1),'ask');if(S.tab==='exam')renderSheet()}
-function closeReq(){S.req=null;S.passP=0;S.cool=rnd(6,10);renderSheet()}
+function closeReq(){S.req=null;S.hot=false;S.passP=0;S.cool=rnd(6,10);renderSheet()}
 function doPass(){const r=S.req,qi=S.order[r.n],o=EX.pool[qi];
  if(S.tab==='chu'){const ok=S.chu.a===o.a&&S.chu.t===(o.t||0);S.mateChu[r.who]=S.chu;S.chu=null;S.chuGiven=true;
   S.log.push({who:r.who,qi,ok,via:'chu'});sfx.paper();toast('toast',t('chuLost'));setMate(r.who,ok?'happy':'sad',ok?t('thanks'):t('noUse'))}
- else{const ans=S.ans[qi],ok=isOk(o,ans);S.log.push({who:r.who,qi,ans,ok,mem:!r.help,via:'ans'});sfx.paper();setMate(r.who,'happy',t('thanks'))}
+ else{const ans=S.ans[qi],ok=isOk(o,ans);
+  // se a resposta está mal, o compañeiro dubida unha vez: ocasión de mirar a chuleta ou o libro e corrixir
+  if(!ok&&!r.doubt&&!S.delivered){r.doubt=true;r.ans=ans;r.t=0;r.pat=24;S.passP=0;S.streak=0;inp.tPass=inp.kPass=false;sfx.grab();setMate(r.who,'doubt',t('sure'),'ask');renderSheet();return}
+  S.log.push({who:r.who,qi,ans,ok,mem:!r.help,via:'ans'});setMate(r.who,ok?'happy':'sad',t(ok?'thanks':'bah'))}
+ const L=S.log[S.log.length-1];sfx.grab();vib(30);
+ if(L.ok){const cl=!S.hot&&S.tch.st!=='turn';S.streak++;S.best=Math.max(S.best,S.streak);if(cl)S.sus=Math.max(0,S.sus-6);sfx.good(S.streak);msg(t(cl?'clean':'close'),S.streak>1?t('streak',S.streak):'',cl?'':'close')}else S.streak=0;
  idleLater(r.who);closeReq()}
 
 // ---------- bucle ----------
 let last=0;
 function loop(now){if(!S.on||S.over)return;const dt=Math.min(.05,(now-last)/1000);last=now;
  if(S.paused){requestAnimationFrame(loop);return}
- pollPad();
- S.eyes=inp.tEyes||inp.kEyes||inp.pEyes;
+ pollPad();S.snap-=dt;S.snapCd-=dt;
+ S.eyes=inp.tEyes||inp.kEyes||inp.pEyes||S.snap>0;
  S.time-=dt;teacher(dt);
  if(S.flip>0){S.flip-=dt;if(S.flip<=0)renderSheet()}
  if(!S.req){S.cool-=dt;if(S.cool<=0)newRequest()}
- else{S.req.t+=dt;const p=$('pat'+S.req.who);if(p)p.style.width=(100*(1-S.req.t/S.req.pat))+'%';
-  if(S.req.t>=S.req.pat){const w=S.req.who;S.log.push({who:w,qi:S.order[S.req.n],miss:true});setMate(w,'sad',t('bah'));idleLater(w);closeReq()}}
+ else{S.req.t+=dt;const p=$('ped').querySelector('.pt i'),k=1-S.req.t/S.req.pat;p.style.width=(100*k)+'%';p.className=k<.3?'low':'';
+  if(S.req.t>=S.req.pat){const w=S.req.who;S.streak=0;S.log.push(S.req.doubt?{who:w,qi:S.order[S.req.n],ans:S.req.ans,ok:false,via:'ans'}:{who:w,qi:S.order[S.req.n],miss:true});setMate(w,'sad',t('bah'));idleLater(w);closeReq()}}
  // pasar: no exame pásase a resposta; na chuleta, a chuleta enteira; co libro, nada
- const want=inp.tPass||inp.kPass||inp.pPass;let valid=false,need=1.1;
+ const want=(inp.tPass||inp.kPass||inp.pPass)&&S.snap<=0;let valid=false,need=1.1;
  if(S.req){const qi=S.order[S.req.n];
   if(S.tab==='exam')valid=answered(EX.pool[qi],S.ans[qi]);else if(S.tab==='chu'){valid=!!S.chu;need=1.6}
   if(want&&!valid&&!S.warned){toast('toast',S.tab==='book'?t('bookNoPass'):S.tab==='chu'?t('chuLost'):t('noAns'));S.warned=true}}
  if(!want)S.warned=false;
- if(want&&valid){S.passP+=dt/need;if(S.passP>=1)doPass()}else S.passP=0;
- // sospeita
- const risky=S.tab!=='exam'||S.passP>0,f={watch:1,near:1,peek:.55,turn:.12,back:.12,board:0}[S.tch.st];
- if(risky&&f>0){S.sus+=f*32*dt;if(f===1&&!S.caughtSaid){toast('tSay',t('caught'));sfx.bad();S.caughtSaid=true}}else{S.sus=Math.max(0,S.sus-(S.tch.st==='near'?2.5:6)*dt);if(f<1)S.caughtSaid=false}
- $('flash').classList.toggle('on',risky&&f===1);
+ if(want&&valid){S.passP+=dt/need;if(S.passP>=1)doPass()}else{S.passP=Math.max(0,S.passP-dt*1.9);if(!S.passP)S.hot=false}
+ // sospeita: só te delata a man cando xa asoma (>8 %) ou ter fóra a chuleta ou o libro
+ const risky=S.tab!=='exam'||S.passP>.08,f={watch:1,near:1,peek:.55,turn:.12,back:.12,board:0}[S.tch.st],seen=risky&&f===1;
+ if(risky&&f>0){S.sus+=f*(S.snap>0?12:32)*dt;if(f>.5)S.hot=true;
+  if(seen&&!S.caughtSaid){sfx.bad();vib([60,40,90]);msg(t('caught'),'','bad');S.caughtSaid=true;S.streak=0;
+   if(!S.eyes&&S.snapCd<=0){S.snap=1;S.snapCd=6;S.eyes=true}
+   CH.forEach((_,i)=>{if(i>1&&!(S.req&&S.req.who===i)){AU.mate(i,'scared');setTimeout(()=>S.on&&!(S.req&&S.req.who===i)&&AU.mate(i,'idle'),1500)}})}}
+ else{S.sus=Math.max(0,S.sus-(S.tch.st==='near'?2.5:6)*dt);if(f<1)S.caughtSaid=false}
+ if(S.sus>50){S.hb-=dt;if(S.hb<=0){sfx.heart();S.hb=1.15-S.sus/160}}
  // debuxo
- $('world').classList.toggle('up',S.eyes);
- $('eyes').classList.toggle('on',S.eyes);$('pass').classList.toggle('on',want&&valid);$('pass').classList.toggle('no',!S.req||S.tab==='book');
- $('ring').style.setProperty('--p',S.passP);
- $('susBar').style.width=Math.min(100,S.sus)+'%';
- const r=$('room');r.setAttribute('class','t-'+S.tch.st+(S.sus>50?' angry':''));const T_=S.tch,nz=T_.nz;$('teacher').setAttribute('transform',`translate(${T_.x.toFixed(1)} ${(-nz*34).toFixed(1)}) scale(${(1+nz*.4).toFixed(3)})`);const fr=nz>.15;if(fr!==T_.front){T_.front=fr;r.insertBefore($('teacher'),fr?$('fheads'):$('tdesk'))}
- $('tMouth').setAttribute('d',S.sus>50?'M-5 130q5-3 10 0':'M-5 128q5 3 10 0');$('tBrow').setAttribute('d',S.sus>50?'M-13 104l10 3M3 107l10-3':'M-13 106q5-2 10 0M3 106q5-2 10 0');$('hMin').setAttribute('transform','rotate('+((1-S.time/DUR)*360).toFixed(1)+')');$('hSec').setAttribute('transform','rotate('+((DUR-S.time)*6).toFixed(0)+')');
+ $('flash').classList.toggle('on',seen&&!S.eyes);$('game').classList.toggle('up',S.eyes);$('game').classList.toggle('snap',S.snap>.7);
+ $('eyes').classList.toggle('on',S.eyes);const pb=$('pass');pb.classList.toggle('on',want&&valid);pb.classList.toggle('no',!S.req||!valid);pb.classList.toggle('go',!!S.req&&valid&&!want);
+ $('ring').style.setProperty('--p',S.passP);$('susBar').style.width=Math.min(100,S.sus)+'%';
+ $('xiz').classList.toggle('par',S.tch.st!=='board'&&S.tch.st!=='peek');
+ AU.draw(S.tch.st,dt,{sus:S.sus,pass:S.passP,who:S.req?S.req.who:null,risk:seen});
+ const nd=$('notaD');if(S.passP>.01&&S.req){if(!S.pp){const a=$('pass').getBoundingClientRect(),b=$('ped').querySelector('.pc').getBoundingClientRect(),l=innerWidth>innerHeight&&b.left<innerWidth/2;S.pp=[l?innerWidth*.5:a.left+a.width*.2,l?innerHeight+30:a.top+a.height*.1,b.left+b.width*(l?.9:.62),b.top+b.height*.72]}
+  const [x0,y0,x1,y1]=S.pp,q=S.passP*S.passP*(3-2*S.passP),tr=want?0:Math.sin(now/35)*1.5;nd.style.visibility='';nd.style.transform=`translate(${(x0+(x1-x0)*q+tr).toFixed(1)}px,${(y0+(y1-y0)*q-Math.sin(q*3.14)*26).toFixed(1)}px) rotate(${(-30*q-6).toFixed(1)}deg)`;nd.style.display='block'}else{S.pp=null;nd.style.display='none'}
  const s=Math.max(0,Math.ceil(S.time));$('clock').textContent=(s/60|0)+':'+String(s%60).padStart(2,'0');$('clock').style.color=s<=15?'var(--red)':'';
  if(S.sus>=100)return end(true);if(S.time<=0)return end(false);
  requestAnimationFrame(loop)}
@@ -955,21 +876,24 @@ function loop(now){if(!S.on||S.over)return;const dt=Math.min(.05,(now-last)/1000
 function end(expelled){S.over=true;S.on=false;$('flash').classList.remove('on');for(const k in inp)inp[k]=false;if(expelled)sfx.bad();
  const qs=EX.pool,good=S.order.filter(i=>isOk(EX.pool[i],S.ans[i])).length,grade=(good/qs.length*10).toFixed(1).replace('.0',''),passes=S.log.filter(l=>!l.miss),ok=passes.filter(l=>l.ok).length,mem=passes.filter(l=>l.mem).length;
  const num=expelled?0:Math.round(good/qs.length*100)/10,gg=gr(EX.key);
- if(EX.kind==='x')gg.x=Math.max(gg.x??0,num);else{const arr=EX.kind==='r'?gg.r:gg.a;arr[EX.a]=Math.max(arr[EX.a]??0,num)}saveG();
- const lab=EX.kind==='x'?t('extra'):(EX.kind==='r'?t('recup')+' · ':'')+(EX.a>=0?t('aval',EX.a+1):'');
+ if(EX.kind==='p'){}else if(EX.kind==='x')gg.x=Math.max(gg.x??0,num);else{const arr=EX.kind==='r'?gg.r:gg.a;arr[EX.a]=Math.max(arr[EX.a]??0,num)}saveG();
+ const lab=EX.kind==='p'?t('practice'):EX.kind==='x'?t('extra'):(EX.kind==='r'?t('recup')+' · ':'')+(EX.a>=0?t('aval',EX.a+1):'');
  $('endT').textContent=(expelled?t('endKo'):t('endOk'))+' · '+lab;$('endT').style.color=expelled?'var(--red)':'';
- $('sum').innerHTML=`<div>${t('grade')}<b>${fmt(num)}</b></div><div>${t('helped')}<b>${ok}/${S.log.length}</b></div><div>${t('mem')}<b>${mem}</b></div>`;
- $('review').innerHTML=S.order.map((i,n)=>{const o=EX.pool[i],Q=q(i),a=S.ans[i],ok=isOk(o,a);return `<div class="rv"><span class="mk ${ok?'ok':'ko'}">${ok?'✓':'✗'}</span>
-  <span>${n+1}. ${o.ty==='vf'?`<em>${VFQ[qLang(o)]}</em> `:''}${esc(Q[0])}</span><span><b class="ok">${t('correct')}: ${esc(corrText(o))}</b>${!ok?` · ${t('yours')}: ${a==null?t('none'):esc(ansText(o,a))}`:''}</span><small>${esc(factOf(o))}</small></div>`}).join('');
+ $('sum').innerHTML=`<div class="${num<5?'ko':''}">${t('grade')}<b>${fmt(num)}</b></div><div>${t('helped')}<b>${ok}/${S.log.length}</b></div><div>${t('best')}<b>${S.best}</b></div>`;
+ // o que fallaches, agrupado por tema e coa súa chuleta a man
+ const bad=S.order.filter(i=>!isOk(EX.pool[i],S.ans[i])),okl=S.order.filter(i=>!bad.includes(i)),Qt=(o,i)=>(o.ty==='vf'?VFQ[qLang(o)]+' ':'')+q(i)[0];EX.bad=bad.map(i=>EX.pool[i]);$('redo').hidden=!bad.length;
+ $('review').innerHTML=(bad.length?EX.pages.map((p,pi)=>{const L=bad.filter(i=>EX.pool[i].a===p.a&&(EX.pool[i].t||0)===p.t);return L.length?`<div class="rg"><header><b>${esc(p.title)}</b><button class="btn" data-rv="${pi}">${t('review')}</button></header>${L.map(i=>`<p>${esc(Qt(EX.pool[i],i))}<b>${esc(corrText(EX.pool[i]))}</b></p>`).join('')}</div>`:''}).join(''):`<div class="rg"><b>${t('allOk')}</b></div>`)+
+  (okl.length?`<details class="okl"><summary>✓ ${t('okn',okl.length)}</summary>${okl.map(i=>`<p>${esc(Qt(EX.pool[i],i))} <b>${esc(corrText(EX.pool[i]))}</b></p>`).join('')}</details>`:'');
  setTimeout(()=>show('end'),expelled?700:200)}
-$('again').addEventListener('click',()=>startStudy());
+$('again').addEventListener('click',()=>{if(EX.kind==='p')EX.kind=EX.k0;EX.pool=pickPool(EX.a);startStudy()});
+$('redo').addEventListener('click',()=>{if(EX.kind!=='p')EX.k0=EX.kind;EX.kind='p';EX.pool=shuffle(EX.bad);startStudy()});
+$('review').addEventListener('click',e=>{const b=e.target.closest('[data-rv]');if(b){sfx.paper();openV(+b.dataset.rv)}});
 $('toMenu').addEventListener('click',()=>{drawSubject();show('subject')});
 $('quit').addEventListener('click',()=>{S.on=false;S.over=true;$('flash').classList.remove('on');drawSubject();show('subject')});
 function drawSnd(){$('sndW').style.display=muted?'none':''}
 $('snd').addEventListener('click',()=>{muted=!muted;store.set('mute',muted?'1':'0');drawSnd()});
 drawSnd();applyLang();
-// en vertical vese a aula enteira (sen recortar os lados)
-{const mq=matchMedia('(orientation:portrait)'),fit=()=>$('room').setAttribute('preserveAspectRatio',mq.matches?'xMidYMax meet':'xMidYMid slice');mq.addEventListener?mq.addEventListener('change',fit):mq.addListener(fit);fit()}
+menuLoop();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(relay);
 }
 
 </script>
