@@ -1259,6 +1259,55 @@
     "pd-fio": "Fío: electróns"
    },
    "arquivo": "extra6.js"
+  },
+  "portas": {
+   "descricion": "Portas lóxicas: AND, OR, NOT, NAND",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "pt-and": "Porta AND",
+    "pt-or": "Porta OR",
+    "pt-not": "Porta NOT",
+    "pt-nand": "Porta NAND"
+   },
+   "arquivo": "extra7.js"
+  },
+  "vistas": {
+   "descricion": "Peza en L con alzado, planta e perfil",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "vs-alz": "Alzado",
+    "vs-pla": "Planta",
+    "vs-per": "Perfil",
+    "vs-peza": "Peza"
+   },
+   "arquivo": "extra7.js"
+  },
+  "musculos": {
+   "descricion": "Corpo de fronte con músculos principais",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "mu-del": "Deltoides",
+    "mu-pec": "Pectoral",
+    "mu-bic": "Bíceps",
+    "mu-abd": "Abdominais",
+    "mu-cua": "Cuádriceps",
+    "mu-tib": "Tibial"
+   },
+   "arquivo": "extra7.js"
+  },
+  "vivenda": {
+   "descricion": "Casa en corte con instalacións",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "vd-cadro": "Cadro eléctrico",
+    "vd-cald": "Caldeira",
+    "vd-rad": "Radiador",
+    "vd-sif": "Sifón",
+    "vd-bai": "Baixante",
+    "vd-sol": "Panel solar",
+    "vd-cont": "Contador da auga"
+   },
+   "arquivo": "extra7.js"
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
