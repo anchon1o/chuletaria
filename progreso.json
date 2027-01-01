@@ -105,64 +105,67 @@
    "t": 1,
    "titulo": "Past continuous",
    "data": "2026-12-25T09:50:00+01:00"
-  }
- ],
- "cola": [
+  },
   {
    "k": "1bac/fq",
    "a": 0,
    "t": 0,
    "titulo": "Formulación",
-   "prioridade": "estrea 1 xan"
+   "data": "2026-12-25T17:55:00+01:00"
   },
   {
    "k": "2bac/hesp",
    "a": 0,
    "t": 0,
    "titulo": "Hispania romana, Al-Ándalus e reinos cristiáns",
-   "prioridade": "estrea 1 xan"
+   "data": "2026-12-26T01:55:00+01:00"
   },
   {
    "k": "4eso/bx",
    "a": 0,
    "t": 0,
    "titulo": "Célula e ciclo celular",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-26T09:55:00+01:00"
   },
   {
    "k": "3eso/bx",
    "a": 0,
    "t": 0,
    "titulo": "Células e tecidos",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-26T17:55:00+01:00"
   },
   {
    "k": "1bac/mat1",
    "a": 0,
    "t": 0,
    "titulo": "Reais e complexos",
-   "prioridade": "estrea 1 xan"
+   "data": "2026-12-27T01:50:00+01:00"
   },
   {
    "k": "2bac/mat2",
    "a": 0,
    "t": 0,
    "titulo": "Matrices e determinantes",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-27T09:55:00+01:00"
   },
   {
    "k": "4eso/xh",
    "a": 0,
    "t": 0,
    "titulo": "A Ilustración",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-27T17:55:00+01:00"
   },
   {
    "k": "3eso/mat",
    "a": 0,
    "t": 0,
    "titulo": "Racionais e reais",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-28T01:55:00+01:00"
   },
   {
    "k": "1bac/lgl1",
@@ -170,7 +173,8 @@
    "t": 0,
    "titulo": "Texto e discurso",
    "prioridade": "estrea 1 xan",
-   "lingua": "gl"
+   "lingua": "gl",
+   "data": "2026-12-28T09:46:00+01:00"
   },
   {
    "k": "2bac/lgl2",
@@ -178,14 +182,16 @@
    "t": 0,
    "titulo": "Comentario de texto",
    "prioridade": "estrea 1 xan",
-   "lingua": "gl"
+   "lingua": "gl",
+   "data": "2026-12-28T17:55:00+01:00"
   },
   {
    "k": "4eso/mata",
    "a": 0,
    "t": 0,
    "titulo": "Números reais e porcentaxes",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-29T01:55:00+01:00"
   },
   {
    "k": "3eso/lgl",
@@ -193,7 +199,8 @@
    "t": 0,
    "titulo": "Formación de palabras",
    "prioridade": "estrea 1 xan",
-   "lingua": "gl"
+   "lingua": "gl",
+   "data": "2026-12-29T09:55:00+01:00"
   },
   {
    "k": "1bac/le1",
@@ -201,7 +208,8 @@
    "t": 0,
    "titulo": "Tenses review",
    "prioridade": "estrea 1 xan",
-   "lingua": "en"
+   "lingua": "en",
+   "data": "2026-12-29T17:50:00+01:00"
   },
   {
    "k": "2bac/le2",
@@ -209,7 +217,8 @@
    "t": 0,
    "titulo": "Advanced grammar",
    "prioridade": "estrea 1 xan",
-   "lingua": "en"
+   "lingua": "en",
+   "data": "2026-12-30T01:55:00+01:00"
   },
   {
    "k": "4eso/lgl",
@@ -217,45 +226,54 @@
    "t": 0,
    "titulo": "Oración composta",
    "prioridade": "estrea 1 xan",
-   "lingua": "gl"
+   "lingua": "gl",
+   "data": "2026-12-30T09:55:00+01:00"
   },
   {
    "k": "1bac/hmc",
    "a": 0,
    "t": 0,
    "titulo": "Antigo Réxime e revolucións liberais",
-   "prioridade": "estrea 1 xan"
+   "prioridade": "estrea 1 xan",
+   "data": "2026-12-30T17:55:00+01:00"
   },
   {
    "k": "2eso/le2",
    "a": 0,
    "t": 1,
-   "titulo": "Les vêtements"
+   "titulo": "Les vêtements",
+   "data": "2026-12-31T01:55:00+01:00"
   },
   {
    "k": "2eso/mat",
    "a": 0,
    "t": 1,
-   "titulo": "Fraccións e raíces"
+   "titulo": "Fraccións e raíces",
+   "data": "2026-12-31T09:55:00+01:00"
   },
   {
    "k": "2eso/mus",
    "a": 0,
    "t": 1,
-   "titulo": "Notación e ritmo"
+   "titulo": "Notación e ritmo",
+   "data": "2026-12-31T17:55:00+01:00"
   },
   {
    "k": "2eso/td",
    "a": 0,
    "t": 1,
-   "titulo": "Mecanismos: pancas e poleas"
+   "titulo": "Mecanismos: pancas e poleas",
+   "data": "2027-01-01T01:55:00+01:00"
   },
   {
    "k": "2eso/xh",
    "a": 0,
    "t": 1,
-   "titulo": "O Islam e Al-Ándalus"
-  },
+   "titulo": "O Islam e Al-Ándalus",
+   "data": "2027-01-01T09:55:00+01:00"
+  }
+ ],
+ "cola": [
   {
    "k": "2eso/ef",
    "a": 1,

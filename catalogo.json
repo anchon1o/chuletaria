@@ -681,6 +681,209 @@
     "tm-prescont": "Present continuous",
     "tm-future": "Future (will)"
    }
+  },
+  "mitose": {
+   "descricion": "Fases da mitose e citocinese: 6 tarxetas (mi-interfase, mi-profase, mi-metafase, mi-anafase, mi-telofase, mi-citocinese). Sen o.lbl só se ve o debuxo (para «que fase é?»); o.lbl nome e pista. o.hl marca unha; o.ids=[…] mostra só esas. Serve para 4º ESO e 1º Bach bioloxía",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "mi-interfase": "Interfase",
+    "mi-profase": "Profase",
+    "mi-metafase": "Metafase",
+    "mi-anafase": "Anafase",
+    "mi-telofase": "Telofase",
+    "mi-citocinese": "Citocinese"
+   }
+  },
+  "tecidos": {
+   "descricion": "Tecidos humanos ao microscopio: 6 tarxetas circulares (te-epitelial, te-conxuntivo, te-oseo, te-sanguineo, te-muscular, te-nervioso). Sen o.lbl só se ve o debuxo (para «que tecido é?»); o.lbl nome e función. o.hl marca unha; o.ids=[…] mostra só esas. Serve para 1º e 3º ESO bioloxía (niveis de organización, corpo humano)",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "te-epitelial": "Tecido epitelial",
+    "te-conxuntivo": "Tecido conxuntivo",
+    "te-oseo": "Tecido óseo",
+    "te-sanguineo": "Tecido sanguíneo",
+    "te-muscular": "Tecido muscular",
+    "te-nervioso": "Tecido nervioso"
+   }
+  },
+  "complexo": {
+   "descricion": "Plano complexo (de Gauss) de −4 a 4: 6 afixos tocables con letra (cp-a 3+2i, cp-b 3−2i conxugado, cp-c −3−2i oposto, cp-d −2+3i = i·A, cp-e 4i imaxinario puro, cp-f −4 real) e os eixos (cp-re, cp-im). Serve para complexos de 1º BAC (afixo, conxugado, oposto, módulo, rotación por i) e vectores. o.hl marca un; o.lbl mostra o número; o.vec:1 vector desde a orixe ao marcado; o.ids=[…] só eses puntos",
+   "opcions": "o.hl, o.lbl, o.vec, o.ids",
+   "ids": {
+    "cp-a": "A = 3 + 2i",
+    "cp-b": "B = 3 − 2i",
+    "cp-c": "C = −3 − 2i",
+    "cp-d": "D = −2 + 3i",
+    "cp-e": "E = 4i",
+    "cp-f": "F = −4",
+    "cp-re": "Eixo real",
+    "cp-im": "Eixo imaxinario"
+   }
+  },
+  "matriz": {
+   "descricion": "Matriz cadrada 3×3 A = (2 1 3; 0 −1 4; 5 2 1), |A| = 17, traza 2. Celas tocables mx-ij. Serve para matrices e determinantes (2º BAC): elementos aij, diagonal, transposta, menores e adxuntos. o.v=[9 valores] cambia os números; o.hl id ou [ids] marca celas; o.diag:1 sombrea a diagonal principal; o.tache:\"mx-ij\" risca a súa fila e columna (menor complementario); o.lbl subíndices aij; o.nome letra da matriz",
+   "opcions": "o.v, o.hl, o.diag, o.tache, o.lbl, o.nome",
+   "ids": {
+    "mx-11": "a11 (fila 1, columna 1) = 2",
+    "mx-12": "a12 (fila 1, columna 2) = 1",
+    "mx-13": "a13 (fila 1, columna 3) = 3",
+    "mx-21": "a21 (fila 2, columna 1) = 0",
+    "mx-22": "a22 (fila 2, columna 2) = -1",
+    "mx-23": "a23 (fila 2, columna 3) = 4",
+    "mx-31": "a31 (fila 3, columna 1) = 5",
+    "mx-32": "a32 (fila 3, columna 2) = 2",
+    "mx-33": "a33 (fila 3, columna 3) = 1"
+   }
+  },
+  "poderes": {
+   "descricion": "Separación de poderes (Montesquieu) como edificio: tres columnas (po-lex lexislativo, po-exe executivo, po-xud xudicial) sobre a base po-pobo (soberanía nacional). Sen o.lbl só iconas (lei, goberno, balanza); o.lbl nomes e función. Serve para Ilustración, revolucións liberais, constitucións e Constitución de 1978. o.hl marca un ou [varios]",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "po-lex": "Poder lexislativo",
+    "po-exe": "Poder executivo",
+    "po-xud": "Poder xudicial",
+    "po-pobo": "Soberanía nacional (o pobo)"
+   }
+  },
+  "conxuntos": {
+   "descricion": "Conxuntos numéricos aniñados ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ e irracionais 𝕀 como rectángulos. Tocar unha zona = conxunto máis pequeno que contén o número (cx-z = enteiro non natural, cx-q = racional non enteiro). Serve para 1º-4º ESO e 1º BAC (clasificar números). o.hl id ou [ids]; o.lbl nomes; o.nums:1 exemplos en cada zona (5, 0, −3, −12, ½, 0,33…, −2,75, √2, π, 0,1010…)",
+   "opcions": "o.hl, o.lbl, o.nums",
+   "ids": {
+    "cx-n": "Naturais (ℕ)",
+    "cx-z": "Enteiros (ℤ) non naturais",
+    "cx-q": "Racionais (ℚ) non enteiros",
+    "cx-i": "Irracionais (𝕀)",
+    "cx-r": "Reais (ℝ) (marco exterior)"
+   }
+  },
+  "comunica": {
+   "descricion": "Esquema da comunicación: emisor, receptor, mensaxe, canle, código e contexto (referente). Os nomes dos elementos vense sempre. Serve para calquera lingua: elementos da comunicación e funcións da linguaxe (expresiva→emisor, apelativa→receptor, poética→mensaxe, fática→canle, metalingüística→código, referencial→contexto). o.hl marca un; o.fn (ou o.lbl) amosa a función asociada a cada elemento (chuleta)",
+   "opcions": "o.hl, o.fn/o.lbl",
+   "ids": {
+    "cm-emisor": "Emisor",
+    "cm-receptor": "Receptor",
+    "cm-mensaxe": "Mensaxe",
+    "cm-canle": "Canle",
+    "cm-codigo": "Código",
+    "cm-contexto": "Contexto (referente)"
+   }
+  },
+  "estrutura": {
+   "descricion": "Estrutura dun texto segundo a posición da tese: 4 tarxetas (et-dedutiva tese ao inicio, et-indutiva tese ao final, et-encadrada inicio e final, et-paralela sen tese, ideas ao mesmo nivel). Sen o.lbl só se ven os bloques (tese en coral). Serve para comentario de texto en lingua galega e castelá. o.hl marca unha; o.lbl nomes e nota",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "et-dedutiva": "Estrutura dedutiva",
+    "et-indutiva": "Estrutura indutiva",
+    "et-encadrada": "Estrutura encadrada",
+    "et-paralela": "Estrutura paralela"
+   }
+  },
+  "intervalos": {
+   "descricion": "Intervalos na recta real: 6 tarxetas (iv-pecho [−2,3], iv-aberto (−2,3), iv-semid [−2,3), iv-semie (−2,3], iv-maior (1,+∞), iv-menoreq (−∞,1]) con punto cheo/baleiro e frecha ao infinito. Sen o.lbl só o debuxo (para «toca [a,b)» ou «x > 1»); o.lbl mostra a notación. Serve para números reais (3º-4º ESO, 1º BAC) e inecuacións. o.hl marca unha; o.ids=[…] só esas",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "iv-pecho": "Intervalo pechado [−2, 3]",
+    "iv-aberto": "Intervalo aberto (−2, 3)",
+    "iv-semid": "Semiaberto [−2, 3)",
+    "iv-semie": "Semiaberto (−2, 3]",
+    "iv-maior": "Semirrecta (1, +∞)",
+    "iv-menoreq": "Semirrecta (−∞, 1]"
+   }
+  },
+  "condicionais": {
+   "descricion": "Condicionais de inglés (tipos 0, 1, 2 e 3) en 4 tarxetas con icona: bucle (verdade xeral), frecha cara a un punto (futuro real), nube (imaxinario), reloxo cara atrás (pasado irreal). Serve para todos os temas de condicionais (le). o.hl marca unha; o.lbl mostra a estrutura (If + …); o.ids=[…] mostra só esas",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "cd-zero": "Zero conditional",
+    "cd-first": "First conditional",
+    "cd-second": "Second conditional",
+    "cd-third": "Third conditional"
+   }
+  },
+  "oracions": {
+   "descricion": "Clasificación da oración composta: título, tres columnas (xustaposición; coordinación con copulativa, adversativa, disxuntiva, distributiva e explicativa; subordinación con substantiva, adxectiva/de relativo e adverbial). Serve para lingua galega e castelá (sintaxe de 3º-4º ESO e Bacharelato). o.hl marca unha; o.lbl mostra os nexos para a chuleta",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "oc-xustaposta": "Xustaposición",
+    "oc-coord": "Coordinación",
+    "oc-subord": "Subordinación",
+    "oc-copulativa": "Coordinada copulativa",
+    "oc-adversativa": "Coordinada adversativa",
+    "oc-disxuntiva": "Coordinada disxuntiva",
+    "oc-distributiva": "Coordinada distributiva",
+    "oc-explicativa": "Coordinada explicativa",
+    "oc-substantiva": "Subordinada substantiva",
+    "oc-adxectiva": "Subordinada adxectiva (de relativo)",
+    "oc-adverbial": "Subordinada adverbial"
+   }
+  },
+  "roupa": {
+   "descricion": "Roupa: 9 tarxetas con pezas debuxadas (ro-tshirt camiseta, ro-pull xersei, ro-veste chaqueta, ro-pantalon, ro-jupe saia, ro-robe vestido, ro-chaussures zapatos, ro-bonnet gorro de la, ro-echarpe bufanda). Sen etiquetas por defecto (para «toca…»). Serve para vocabulario de roupa en francés (le2), inglés (le) e linguas de primaria/1º ESO, e para cores e concordancia. o.hl marca unha ou [varias]; o.lbl nome na lingua da interface; o.lang:\"fr\"|\"en\" nome en francés (con artigo) ou inglés; o.ids=[…] mostra só esas; o.cor={id:\"#hex\"} cambia a cor dunha peza",
+   "opcions": "o.hl, o.lbl, o.lang, o.ids, o.cor",
+   "ids": {
+    "ro-tshirt": "Camiseta",
+    "ro-pull": "Xersei",
+    "ro-veste": "Chaqueta",
+    "ro-pantalon": "Pantalón",
+    "ro-jupe": "Saia",
+    "ro-robe": "Vestido",
+    "ro-chaussures": "Zapatos",
+    "ro-bonnet": "Gorro de la",
+    "ro-echarpe": "Bufanda"
+   }
+  },
+  "fraccions": {
+   "descricion": "Modelos de fracción en 6 tarxetas debuxadas (partes turquesa = fracción): fr-12 círculo 1/2, fr-34 círculo 3/4, fr-23 barra 2/3, fr-46 barra 4/6 (equivalente a 2/3), fr-58 rectángulo 5/8, fr-25 barra 2/5. Sen etiquetas por defecto. o.hl marca unha; o.lbl mostra a fracción; o.ids=[…] mostra só esas. Serve para fraccións, equivalencia, comparar, decimais e porcentaxes (1º-2º ESO)",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "fr-12": "1/2",
+    "fr-34": "3/4",
+    "fr-23": "2/3",
+    "fr-46": "4/6",
+    "fr-58": "5/8",
+    "fr-25": "2/5"
+   }
+  },
+  "notas": {
+   "descricion": "Figuras musicais en 8 tarxetas (nf-redonda, nf-branca, nf-negra, nf-corchea, nf-semicorchea, nf-brancap branca con puntiño, nf-negrap negra con puntiño, nf-silnegra silencio de negra). Sen etiquetas por defecto (para «que figura é?»). o.hl marca unha; o.lbl nome; o.val:1 duración en tempos (negra = 1); o.ids=[…] mostra só esas. Serve para música (notación, ritmo, compases) en 1º-2º ESO",
+   "opcions": "o.hl, o.lbl, o.val, o.ids",
+   "ids": {
+    "nf-redonda": "Redonda",
+    "nf-branca": "Branca",
+    "nf-negra": "Negra",
+    "nf-corchea": "Corchea",
+    "nf-semicorchea": "Semicorchea",
+    "nf-brancap": "Branca con puntiño",
+    "nf-negrap": "Negra con puntiño",
+    "nf-silnegra": "Silencio de negra"
+   }
+  },
+  "mecanismos": {
+   "descricion": "Máquinas simples e transmisión en 8 tarxetas debuxadas: pancas de 1º, 2º e 3º grao (fulcro turquesa, F forza coral, R resistencia mostaza), polea fixa, polea móbil, polipasto, engrenaxe e poleas con correa. Sen etiquetas por defecto (para «que mecanismo é?»). o.hl marca unha; o.lbl nome; o.ids=[…] mostra só esas (p.ex. só as pancas). Serve para Tecnoloxía (mecanismos, transmisión de movemento) e Física (forzas, máquinas) en ESO",
+   "opcions": "o.hl, o.lbl, o.ids",
+   "ids": {
+    "mc-panca1": "Panca de 1º grao",
+    "mc-panca2": "Panca de 2º grao",
+    "mc-panca3": "Panca de 3º grao",
+    "mc-poleafixa": "Polea fixa",
+    "mc-poleamobil": "Polea móbil",
+    "mc-polipasto": "Polipasto",
+    "mc-engrenaxe": "Engrenaxe",
+    "mc-correa": "Poleas con correa"
+   }
+  },
+  "mesquita": {
+   "descricion": "Mesquita hispanomusulmá en corte: minarete, patio con laranxeiras, fonte das ablucións, sala de oración con arcos de ferradura (un destacado, mq-arco), cúpula e mihrab. Serve para o Islam, al-Ándalus e a arte islámica (2º ESO). o.hl marca un; o.lbl nomes",
+   "opcions": "o.hl, o.lbl",
+   "ids": {
+    "mq-minarete": "Minarete",
+    "mq-patio": "Patio (sahn)",
+    "mq-fonte": "Fonte das ablucións",
+    "mq-sala": "Sala de oración",
+    "mq-arco": "Arco de ferradura",
+    "mq-cupula": "Cúpula",
+    "mq-mihrab": "Mihrab"
+   }
   }
  },
  "bandeiras_dispoñibles": "fe-xx: fr,it,ie,be,ro,de,nl,lu,at,hu,bg,ru,lt,ee,lv,pl,ua,se,no,dk,fi,is,ch,gr,cz,pt,es,gb,tr · fa01–fa17 (comunidades)"
